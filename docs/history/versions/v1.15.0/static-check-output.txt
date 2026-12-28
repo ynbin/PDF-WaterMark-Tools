@@ -1,0 +1,6 @@
+command: python3 extract inline scripts + node --check
+scripts: 13
+external script src: []
+external link href: []
+external css url: []
+node_check_fail=0

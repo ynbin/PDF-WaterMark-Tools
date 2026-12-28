@@ -1,0 +1,195 @@
+{
+  "title": "PDF水印工具每日自主升级",
+  "timezone": "Asia/Shanghai",
+  "first_run": "2026-11-29T23:00:00+08:00",
+  "planned_runs": 7,
+  "schedule_type": "rrule",
+  "schedule": "DTSTART:20261206T230000\nRRULE:FREQ=DAILY;COUNT=7",
+  "baseline_version": "v1.5.0",
+  "current_version": "v1.28.0",
+  "latest_version": "v1.28.0",
+  "manual_run_completed": true,
+  "candidate_minimum": 5,
+  "candidate_pool_preferred_minimum": 8,
+  "selected_scheme_count": 5,
+  "candidate_selection": "AI 自主评分并选择最优 5 个方案，在当次一个版本内组合实施、验证和归档",
+  "project_dir": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "working_html": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版/pdf-watermark-tool.html",
+  "html_naming_rule": "AI 生成的工作主文件固定为 pdf-watermark-tool.html；版本化 HTML 固定为 pdf-watermark-tool_v<version>.html，使用英文小写字母、数字、连字符和下划线。不得再生成中文文件名的新 HTML。v1.5 用户原始基线保留 图片型PDF水印工具_离线版_v1.5.html 原名，作为不可变历史基线。",
+  "delivery_source_rule": "每次 present_files 交付 HTML 时，source 必须使用项目根目录下的英文版本化副本 pdf-watermark-tool_v<version>.html，不得使用无版本号的工作主文件作为交付 source；present_files 的 name 也必须包含完整版本号。工作主文件仅作为下一次升级基线。",
+  "version_readme_rule": "每个成功版本必须生成严格全角括号文件名 readme-（v<version>）.md（例如 v1.11.0 对应 readme-（v1.11.0）.md），同时保存到项目根目录和 upgrade-versions/versions/v<version>/，并在 present_files 中与版本化 HTML、验证报告一起交付；README 内容须与方案、实施记录、验证报告、manifest 和 run-log 一致。失败、blocked 或回滚版本不生成成功版 README。",
+  "version_readme_backfill": {
+    "completed_at": "2026-12-01T07:35:00+08:00",
+    "versions": [
+      "v1.6.0",
+      "v1.7.0",
+      "v1.8.0",
+      "v1.9.0",
+      "v1.10.0"
+    ],
+    "root_dir": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+    "archive_dir": "upgrade-versions/versions/v<version>/",
+    "note": "已按用户要求补齐 v1.5 之后所有已成功版本；v1.6.0/v1.7.0 按当时规则如实记录为候选选 1，不倒填为五选五。"
+  },
+  "html_rename_backfill": {
+    "completed_at": "2026-12-01T07:53:57+08:00",
+    "working_html": {
+      "old": "图片型PDF水印工具_离线版.html",
+      "new": "pdf-watermark-tool.html"
+    },
+    "versioned_html": {
+      "v1.6.0": "pdf-watermark-tool_v1.6.0.html",
+      "v1.7.0": "pdf-watermark-tool_v1.7.0.html",
+      "v1.8.0": "pdf-watermark-tool_v1.8.0.html",
+      "v1.9.0": "pdf-watermark-tool_v1.9.0.html",
+      "v1.10.0": "pdf-watermark-tool_v1.10.0.html"
+    },
+    "preserved_baseline": "图片型PDF水印工具_离线版_v1.5.html",
+    "note": "仅重命名 AI 生成产物，文件内容和 SHA-256 不变；历史版本目录中的旧路径记录保留为审计信息。"
+  },
+  "baseline_html": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版/图片型PDF水印工具_离线版_v1.5.html",
+  "version_store": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版/upgrade-versions",
+  "auto_decisions": true,
+  "user_confirmation_policy": "常规方案、创意、技术选型、界面细节和取舍由 AI 自主完成；仅生产部署、强制推送、删除用户数据、支付、凭据或其他不可逆外部操作需要暂停。",
+  "final_review": "第 7 次运行完成后生成一周升级总结、最终 HTML、版本索引和回滚说明，并通过文件交付能力呈现；HTML 交付 source 必须使用根目录英文版本化副本“pdf-watermark-tool_v<version>.html”，present_files name 必须包含完整版本号。",
+  "last_manual_run_at": "2026-12-06T16:14:46+08:00",
+  "last_manual_run_version": "v1.21.0",
+  "last_scheduled_run_at": "2026-12-12T23:36:09+08:00",
+  "last_scheduled_run_version": "v1.28.0",
+  "completed_triggers": 7,
+  "last_completed_trigger_number": 7,
+  "manual_security_upgrade": {
+    "version": "v1.16.0",
+    "triggered_at": "2026-12-06T01:00:00+08:00",
+    "completed_at": "2026-12-06T01:36:35+08:00",
+    "reason": "用户报告 PDF 未加密；诊断为 v1.5 起从未实现写入加密，经用户同意后手动安全增强",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7 次定时触发已在 v1.15.0 收官。"
+  },
+  "manual_random_password_upgrade": {
+    "version": "v1.17.0",
+    "triggered_at": "2026-12-06T02:08:45+08:00",
+    "completed_at": "2026-12-06T02:20:37+08:00",
+    "reason": "用户要求新增每文件随机密码（16-18位含大小写/数字/符号、不记录）；澄清120s未响应后按方案B（工具零持久化+当次详情显示+用户主动导出CSV清单）手动升级",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7次定时触发已在v1.15.0收官。字面严格销毁式不显示模式未实现（会致成品永久无法打开），留待用户明确要求后另起补丁版本。"
+  },
+  "manual_mobile_security_upgrade": {
+    "version": "v1.18.0",
+    "triggered_at": "2026-12-06T03:40:00+08:00",
+    "completed_at": "2026-12-06T04:09:02+08:00",
+    "reason": "手机端反馈加密PDF可免密编辑/另存、移动浅色无效、占位符双扩展名；自主决策修复3个bug并加固加密，代码深度重构拆至v1.19",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7次定时触发已在v1.15.0收官。"
+  },
+  "manual_random_owner_semantics_upgrade": {
+    "version": "v1.19.0",
+    "triggered_at": "2026-12-06T14:17:00+08:00",
+    "completed_at": "2026-12-06T14:39:55+08:00",
+    "reason": "用户反馈 random 随机密码模式（16-18位）生成的 PDF 打开即要求输入密码；正确需求为打开/打印免密、编辑/复制/批注/提取/组装等受限操作需该密码。改为空 user + 随机 owner + /P 仅打印的标准所有者权限模型。",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7 次定时触发已在 v1.15.0 收官。triggered_at 因 trajectory 未存用户消息墙钟，以最早可核验工作文件时间补录。"
+  },
+  "manual_permissions_refactor_upgrade": {
+    "version": "v1.20.0",
+    "triggered_at": "2026-12-06T14:22:24+08:00",
+    "completed_at": "2026-12-06T15:13:47+08:00",
+    "reason": "用户在 v1.19.0 交付后回复“同意”，经澄清选择“启动 v1.20.0 全量”：源代码深度重构 + permissions 模式详情文案统一 + 加密库权限位映射评估。采用方案 A（行为等价小步收敛重构）：抽取 buildEncryptionOptions 统一加密三分支、encryptionStatusKey 统一详情四态并新增 permissions 专用文案、加密常量/注释收敛；加密库权限位经 /P 矩阵复核正确（0x40/0x80 为保留位，表单为 bit9），不改第三方库。",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7 次定时触发已在 v1.15.0 收官。triggered_at 因 trajectory 未存用户消息墙钟，以最早可核验工作文件（补丁前基线 before-v120.html，mtime 2026-12-06 14:22:24 +08:00）补录；completed_at 取 F 盘备份 15/15 ALL_MATCH 完成时刻。"
+  },
+  "manual_default_random_hint_upgrade": {
+    "version": "v1.21.0",
+    "triggered_at": "2026-12-06T15:00:57+08:00",
+    "completed_at": "2026-12-06T16:14:46+08:00",
+    "reason": "用户要求“PDF加密方式默认为第四个选项（每文件随机权限密码 random）”。经 interaction.ask 两题澄清：①仅移动默认选中（最小改动+必要文案/测试适配，不做无关重构）；②random 批次生成完成后强提示导出（醒目引导立即复制/导出 CSV，不自动下载）。采用方案 A（最小补丁+轻提示）：加密方式默认 selected 由 none 移到 random；zh/en 文案默认标记同步并新增生成后导出提示 security.randomExportHint；random 批次完成后显示醒目提示条 #randomExportHint，复用既有 CSV 导出管线、不自动下载。",
+    "scheduled_triggers_unchanged": true,
+    "completed_triggers": 7,
+    "note": "手动升级，不创建/修改定时任务；7 次定时触发已在 v1.15.0 收官。triggered_at 因 trajectory 未存用户消息墙钟，以最早可核验工作文件（补丁前基线 before-v121.html，mtime 2026-12-06 15:00:57 +08:00）补录；completed_at 取 F 盘备份 23/23 ALL_MATCH 完成时刻。"
+  },
+  "current_cycle": 2,
+  "scheduled_cycle_2": {
+    "cycle_index": 2,
+    "title": "PDF水印工具每日自主升级（第二个7天周期）",
+    "cron_job_id": 18400892582658,
+    "schedule_type": "rrule",
+    "schedule": "DTSTART:20261206T230000\nRRULE:FREQ=DAILY;COUNT=7",
+    "timezone": "Asia/Shanghai",
+    "runtime_type": 1,
+    "planned_runs": 7,
+    "first_trigger_at": "2026-12-06T23:00:00+08:00",
+    "last_trigger_at": "2026-12-12T23:00:00+08:00",
+    "deadline": "2026-12-13T23:00:00+08:00",
+    "status": "completed",
+    "created_at": "2026-12-06T22:59:54+08:00",
+    "baseline_version": "v1.21.0",
+    "cycle_trigger_numbering": "cycle-local 1..7；追加到 upgrade-versions/run-log.json 的 runs 数组时全局 trigger_number 建议续为 8..14；cycle 内第 7 次（2026-12-12）按 cron query 生成第二份“一周升级总结.md”。",
+    "note": "首个7天周期（v1.9.0–v1.15.0，runs.trigger_number 1-7）已于2026-12-05收官；v1.16.0–v1.21.0为手动升级（manual_runs 数组）。应“从今天开始再定时任务7天”，续期同一 cron 任务（未新建重复任务，避免同项目同时间双触发），完整保留原 query。新周期从最新成功版本 v1.21.0 继续，每日23:00一次、共7次；历史 completed_triggers=7 / last_completed_trigger_number=7 为第一周期计数，不重置。新周期实际触发由 run-log.json 的 runs 追加记录，本对象仅为计划，不代表已执行。",
+    "completed_count": 7,
+    "last_completed_at": "2026-12-12T23:36:09+08:00",
+    "completed_runs": [
+      {
+        "cycle_local": 1,
+        "trigger_number": 8,
+        "version": "v1.22.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-06T23:44:33+08:00"
+      },
+      {
+        "cycle_local": 2,
+        "trigger_number": 9,
+        "version": "v1.23.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-07T23:42:18+08:00"
+      },
+      {
+        "cycle_local": 3,
+        "trigger_number": 10,
+        "version": "v1.24.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-09T00:13:38+08:00"
+      },
+      {
+        "cycle_local": 4,
+        "trigger_number": 11,
+        "version": "v1.25.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-09T23:41:57+08:00"
+      },
+      {
+        "cycle_local": 5,
+        "trigger_number": 12,
+        "version": "v1.26.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-10T23:47:02+08:00"
+      },
+      {
+        "cycle_local": 6,
+        "trigger_number": 13,
+        "version": "v1.27.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-11T23:33:34+08:00"
+      },
+      {
+        "cycle_local": 7,
+        "trigger_number": 14,
+        "version": "v1.28.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-12T23:36:09+08:00"
+      }
+    ],
+    "current_version": "v1.28.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "version": "v1.7.0",
+  "title": "输出命名模板与 ZIP 命名自定义",
+  "summary": "新增 PDF/ZIP 文件名模板、快捷命名预设、本地记忆、示例预览和非法字符校验；Playwright 冒烟通过。",
+  "created_at": "2026-11-29T21:58:02+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.7.0.html",
+    "README.md",
+    "schedule-plan.json",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/run-log.json",
+    "upgrade-versions/versions/v1.7.0/smoke_test.py"
+  ],
+  "tests": {
+    "command": "node --check 13 extracted inline scripts; python3 upgrade-versions/versions/v1.7.0/smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

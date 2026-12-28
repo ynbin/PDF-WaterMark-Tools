@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "version": "v1.14.0",
+  "title": "历史统计、进度ETA、ZIP扁平化、拖拽排序与勾选生成",
+  "summary": "第6次定时触发；11个候选评分后组合实施运行历史统计仪表盘、批量进度ETA、ZIP扁平化、队列拖拽排序和勾选文件仅处理选中项；专项与回归冒烟通过。",
+  "created_at": "2026-12-04T23:24:56+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.14.0.html",
+    "README.md",
+    "upgrade-versions/versions/v1.14.0/upgrade-plan.md",
+    "upgrade-versions/versions/v1.14.0/implementation-notes.md",
+    "upgrade-versions/versions/v1.14.0/verification-report.md",
+    "upgrade-versions/versions/v1.14.0/smoke_test.py",
+    "upgrade-versions/versions/v1.14.0/regression-smoke_test.py",
+    "upgrade-versions/versions/v1.14.0/smoke-output.txt",
+    "upgrade-versions/versions/v1.14.0/regression-output.txt",
+    "upgrade-versions/versions/v1.14.0/static-check-output.txt"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.14.0/smoke_test.py && python3 upgrade-versions/versions/v1.14.0/regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

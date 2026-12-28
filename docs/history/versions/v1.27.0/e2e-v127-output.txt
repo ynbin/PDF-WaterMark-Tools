@@ -1,0 +1,86 @@
+[PASS] V-version-v127 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] P-seed-3-rows rows=3
+[PASS] P-delete-buttons btns=3
+[PASS] P-delete-persist ids=['h1', 'h3']
+[PASS] P-csv-bom-header head='时间,版本,触发,成功,总数,失败,跳过,取消,输出字节,耗时毫秒,ZIP'
+[PASS] P-csv-2-data-rows lines=3 (header+2)
+[PASS] P-csv-excludes-deleted h2 version absent, h1/h3 present
+[PASS] P-no-pageerror errors=[]
+[PASS] P-csv-empty-warn empty history warned
+[PASS] P-empty-no-pageerror errors=[]
+[PASS] Q-detail-name-shown name='sample1.pdf'
+[PASS] Q-detail-sha64 sha=29945c3f2328f76b...
+[PASS] Q-copy-name copied='sample1.pdf'
+[PASS] Q-copy-sha copied=29945c3f2328f76b...
+[PASS] Q-no-pageerror errors=[]
+[PASS] N-preview-rows items=5
+[PASS] N-preview-confirm-enabled disabled=False
+[PASS] N-preview-no-apply-before-confirm dpi 200->200
+[PASS] N-confirm-applies-dpi dpi=300
+[PASS] N-cancel-no-apply dpi=300
+[PASS] N-invalid-confirm-disabled disabled=True
+[PASS] N-esc-close Esc closes preview
+[PASS] N-no-pageerror errors=[]
+[PASS] X-precondition-2-results ok=2 queue=2
+[PASS] X-queue-cleared file list emptied
+[PASS] X-results-kept ok=2
+[PASS] X-status-success success status shown
+[PASS] X-no-pageerror errors=[]
+[PASS] X-empty-warn empty queue warned
+[PASS] X-empty-no-pageerror errors=[]
+[PASS] J-download-png-magic head=b'\x89PNG\r\n\x1a\n'
+[PASS] J-download-name name=watermark-preview_20261211_232509.png
+[PASS] J-no-pageerror errors=[]
+[PASS] J-empty-warn no preview warned (defensive guard via JS dispatch)
+[PASS] J-empty-no-pageerror errors=[]
+[PASS] Y-en-history-csv 'Export history CSV'
+[PASS] Y-en-clean-done 'Clean finished'
+[PASS] Y-en-preview-png 'Export preview PNG'
+[PASS] Y-no-pageerror errors=[]
+
+==== SUMMARY ====
+[PASS] V-version-v127 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] P-seed-3-rows rows=3
+[PASS] P-delete-buttons btns=3
+[PASS] P-delete-persist ids=['h1', 'h3']
+[PASS] P-csv-bom-header head='时间,版本,触发,成功,总数,失败,跳过,取消,输出字节,耗时毫秒,ZIP'
+[PASS] P-csv-2-data-rows lines=3 (header+2)
+[PASS] P-csv-excludes-deleted h2 version absent, h1/h3 present
+[PASS] P-no-pageerror errors=[]
+[PASS] P-csv-empty-warn empty history warned
+[PASS] P-empty-no-pageerror errors=[]
+[PASS] Q-detail-name-shown name='sample1.pdf'
+[PASS] Q-detail-sha64 sha=29945c3f2328f76b...
+[PASS] Q-copy-name copied='sample1.pdf'
+[PASS] Q-copy-sha copied=29945c3f2328f76b...
+[PASS] Q-no-pageerror errors=[]
+[PASS] N-preview-rows items=5
+[PASS] N-preview-confirm-enabled disabled=False
+[PASS] N-preview-no-apply-before-confirm dpi 200->200
+[PASS] N-confirm-applies-dpi dpi=300
+[PASS] N-cancel-no-apply dpi=300
+[PASS] N-invalid-confirm-disabled disabled=True
+[PASS] N-esc-close Esc closes preview
+[PASS] N-no-pageerror errors=[]
+[PASS] X-precondition-2-results ok=2 queue=2
+[PASS] X-queue-cleared file list emptied
+[PASS] X-results-kept ok=2
+[PASS] X-status-success success status shown
+[PASS] X-no-pageerror errors=[]
+[PASS] X-empty-warn empty queue warned
+[PASS] X-empty-no-pageerror errors=[]
+[PASS] J-download-png-magic head=b'\x89PNG\r\n\x1a\n'
+[PASS] J-download-name name=watermark-preview_20261211_232509.png
+[PASS] J-no-pageerror errors=[]
+[PASS] J-empty-warn no preview warned (defensive guard via JS dispatch)
+[PASS] J-empty-no-pageerror errors=[]
+[PASS] Y-en-history-csv 'Export history CSV'
+[PASS] Y-en-clean-done 'Clean finished'
+[PASS] Y-en-preview-png 'Export preview PNG'
+[PASS] Y-no-pageerror errors=[]
+
+41/41 passed

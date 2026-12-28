@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "version": "v1.11.0",
+  "title": "结果选择、冲突策略、运行历史与查看器增强包",
+  "summary": "组合实施批内重名策略、结果勾选与选中ZIP、一键恢复全部设置、本地运行历史、图片查看器翻页缩放；专项冒烟与v1.10回归均通过。",
+  "created_at": "2026-12-01T23:26:13+08:00",
+  "completed_at": "2026-12-01T23:30:30+08:00",
+  "status": "completed",
+  "trigger_number": 3,
+  "trigger_type": "scheduled",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "baseline_version": "v1.10.0",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.11.0.html",
+    "readme-（v1.11.0）.md",
+    "upgrade-versions/versions/v1.11.0/readme-（v1.11.0）.md",
+    "upgrade-versions/versions/v1.11.0/upgrade-plan.md",
+    "upgrade-versions/versions/v1.11.0/implementation-notes.md",
+    "upgrade-versions/versions/v1.11.0/verification-report.md",
+    "upgrade-versions/versions/v1.11.0/smoke_test.py",
+    "upgrade-versions/versions/v1.11.0/regression-smoke_test.py",
+    "upgrade-versions/versions/v1.11.0/smoke-output.txt",
+    "upgrade-versions/versions/v1.11.0/regression-output.txt",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/INDEX.md",
+    "upgrade-versions/run-log.json",
+    "schedule-plan.json",
+    "README.md"
+  ],
+  "candidate_count": 10,
+  "selected_schemes": [
+    "一键恢复全部本地设置",
+    "结果勾选与选中项 ZIP",
+    "批内输出冲突策略",
+    "本地运行历史",
+    "图片查看器翻页与缩放"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.11.0/smoke_test.py && python3 upgrade-versions/versions/v1.11.0/regression-smoke_test.py",
+    "static_check": "python3 inline-script extraction + node --check: NODE_CHECK_PASSED blocks=13 bytes=3228774",
+    "result": "pass",
+    "evidence": [
+      "upgrade-versions/versions/v1.11.0/smoke-output.txt",
+      "upgrade-versions/versions/v1.11.0/regression-output.txt",
+      "upgrade-versions/versions/v1.11.0/verification-report.md"
+    ]
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "artifacts": {
+    "working_html": "pdf-watermark-tool.html",
+    "versioned_html": "pdf-watermark-tool_v1.11.0.html",
+    "html_bytes": 3228774,
+    "html_sha256": "166370e507dcaf5089fc4960ba343c119df38ce2a369117225641fcf32695254",
+    "root_readme": "readme-（v1.11.0）.md",
+    "archive_readme": "upgrade-versions/versions/v1.11.0/readme-（v1.11.0）.md",
+    "readme_bytes": 10789,
+    "readme_sha256": "c308bc6235bb8224f385c5db4bb1c8807ead110407037a5dca1c80cecae11eae",
+    "snapshot": "upgrade-versions/versions/v1.11.0/code-snapshot.tar.gz"
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "readme": "readme-（v1.11.0）.md",
+    "snapshot": "code-snapshot.tar.gz",
+    "reports_dir": "v1.11.0-reports"
+  },
+  "local_backup": {
+    "version": "v1.11.0",
+    "attempted_at": "2026-12-01T23:27:30+08:00",
+    "completed_at": "2026-12-01T23:30:00+08:00",
+    "env_name": "MYREMOTEPC",
+    "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+    "status": "success",
+    "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载并使用 Get-FileHash 校验；HTML、README 和报告字节数与 SHA-256 均一致。",
+    "files": [
+      {
+        "path": "pdf-watermark-tool_v1.11.0.html",
+        "bytes": 3228774,
+        "sha256": "166370e507dcaf5089fc4960ba343c119df38ce2a369117225641fcf32695254"
+      },
+      {
+        "path": "readme-（v1.11.0）.md",
+        "bytes": 10789,
+        "sha256": "c308bc6235bb8224f385c5db4bb1c8807ead110407037a5dca1c80cecae11eae"
+      },
+      {
+        "path": "v1.11.0-reports/verification-report.md",
+        "bytes": 5854,
+        "sha256": "b97ded7e188271d90f2a852e059cb56f6a9acbc58916af015fa1f09dc26939d4"
+      },
+      {
+        "path": "v1.11.0-reports/implementation-notes.md",
+        "bytes": 6704,
+        "sha256": "a867dae367efd3f6fa65798ad169edfb03b1e5d9132c923166d8710ee0de1480"
+      },
+      {
+        "path": "v1.11.0-reports/smoke-output.txt",
+        "bytes": 18,
+        "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+      },
+      {
+        "path": "v1.11.0-reports/regression-output.txt",
+        "bytes": 18,
+        "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+      }
+    ]
+  },
+  "rollback": [
+    "使用 pdf-watermark-tool_v1.10.0.html 覆盖 pdf-watermark-tool.html",
+    "或从 upgrade-versions/versions/v1.10.0/code-snapshot.tar.gz 恢复 v1.10.0",
+    "本地 F:\\我的小程序\\pdf-watermark-tool 保留 v1.10.0 备份"
+  ]
+}

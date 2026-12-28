@@ -1,0 +1,24 @@
+inline script blocks: 14
+  block_00 OK (466 chars)
+  block_01 OK (319991 chars)
+  block_02 OK (1087183 chars)
+  block_03 OK (639125 chars)
+  block_04 OK (197784 chars)
+  block_05 OK (525032 chars)
+  block_06 OK (59168 chars)
+  block_07 OK (533 chars)
+  block_08 OK (49353 chars)
+  block_09 OK (4780 chars)
+  block_10 OK (10254 chars)
+  block_11 OK (6871 chars)
+  block_12 OK (3540 chars)
+  block_13 OK (176173 chars)
+tag counts: {'script': 14, 'link': 1, 'textarea': 1, 'select': 10, 'label': 30, 'em': 12}
+external http(s) refs in real tags: 0
+symbol check done
+v1.22.0 occurrences: 4; residual v1.21.0: 0
+textarea wmText present: True
+
+SHA256: a9ec0f056e418d497817e0d2ea5e7ffe077381dcd33c82f81e5c2ba3bada11d6
+
+=== STATIC CHECK PASS ===

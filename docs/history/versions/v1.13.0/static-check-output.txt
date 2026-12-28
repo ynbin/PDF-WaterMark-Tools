@@ -1,0 +1,6 @@
+== node --check all inline blocks ==
+extracted=13
+NODE_CHECK_PASSED
+== external resource scan ==
+external_src_href=0
+external_css_url=0

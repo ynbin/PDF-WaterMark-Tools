@@ -1,0 +1,45 @@
+[PASS] default-no-double-pdf ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] default-has-sample-a.pdf ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] default-has-photo.pdf ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] default-has-pic.pdf ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] default-has-UPPER.pdf ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] default-no-source-ext-leak ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+[PASS] wm-sample-a ['sample-a-watermarked.pdf', 'photo-watermarked.pdf', 'pic-watermarked.pdf', 'UPPER-watermarked.pdf']
+[PASS] wm-photo ['sample-a-watermarked.pdf', 'photo-watermarked.pdf', 'pic-watermarked.pdf', 'UPPER-watermarked.pdf']
+[PASS] index-03d-prefixes ['001_sample-a.pdf', '002_photo.pdf', '003_pic.pdf', '004_UPPER.pdf']
+[PASS] index-bases ['UPPER.pdf', 'photo.pdf', 'pic.pdf', 'sample-a.pdf']
+[PASS] ext-collapse-pdf-inputs ['sample-a.pdf', 'photo.jpg.pdf', 'pic.png.pdf', 'UPPER.pdf']
+[PASS] preview-no-pageerror []
+[PASS] preview-no-external-request 
+[PASS] download-default-sample-name suggested='sample-a.pdf'
+[PASS] download-sample-valid-pdf 
+[PASS] download-sample-no-pageerror []
+[PASS] download-jpg-to-pdf-name suggested='photo.pdf'
+[PASS] download-jpg-valid-pdf 
+[PASS] download-jpg-no-pageerror []
+[PASS] download-upper-normalized-name suggested='UPPER.pdf'
+[PASS] download-upper-valid-pdf 
+
+==== SUMMARY ====
+PASS default-no-double-pdf - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS default-has-sample-a.pdf - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS default-has-photo.pdf - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS default-has-pic.pdf - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS default-has-UPPER.pdf - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS default-no-source-ext-leak - ['sample-a.pdf', 'photo.pdf', 'pic.pdf', 'UPPER.pdf']
+PASS wm-sample-a - ['sample-a-watermarked.pdf', 'photo-watermarked.pdf', 'pic-watermarked.pdf', 'UPPER-watermarked.pdf']
+PASS wm-photo - ['sample-a-watermarked.pdf', 'photo-watermarked.pdf', 'pic-watermarked.pdf', 'UPPER-watermarked.pdf']
+PASS index-03d-prefixes - ['001_sample-a.pdf', '002_photo.pdf', '003_pic.pdf', '004_UPPER.pdf']
+PASS index-bases - ['UPPER.pdf', 'photo.pdf', 'pic.pdf', 'sample-a.pdf']
+PASS ext-collapse-pdf-inputs - ['sample-a.pdf', 'photo.jpg.pdf', 'pic.png.pdf', 'UPPER.pdf']
+PASS preview-no-pageerror - []
+PASS preview-no-external-request - 
+PASS download-default-sample-name - suggested='sample-a.pdf'
+PASS download-sample-valid-pdf - 
+PASS download-sample-no-pageerror - []
+PASS download-jpg-to-pdf-name - suggested='photo.pdf'
+PASS download-jpg-valid-pdf - 
+PASS download-jpg-no-pageerror - []
+PASS download-upper-normalized-name - suggested='UPPER.pdf'
+PASS download-upper-valid-pdf - 
+total=21 passed=21 failed=0

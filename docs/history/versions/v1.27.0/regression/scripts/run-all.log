@@ -1,0 +1,362 @@
+===== START regression-smoke-v121.py 23:25:38 =====
+SMOKE_TEST_PASSED
+===== EXIT=0 regression-smoke-v121.py 23:25:43 =====
+===== START e2e-v116-edge.py 23:25:43 =====
+[FAIL] utf8-case-exception FileNotFoundError(2, 'No such file or directory')
+[FAIL] encrypt-fail-case-exception FileNotFoundError(2, 'No such file or directory')
+
+==== EDGE SUMMARY ====
+FAIL utf8-case-exception - FileNotFoundError(2, 'No such file or directory')
+FAIL encrypt-fail-case-exception - FileNotFoundError(2, 'No such file or directory')
+total=2 passed=0 failed=2
+===== EXIT=1 e2e-v116-edge.py 23:25:45 =====
+===== START e2e-v116.py 23:25:45 =====
+[FAIL] default-case-exception FileNotFoundError(2, 'No such file or directory')
+[FAIL] open-case-exception FileNotFoundError(2, 'No such file or directory')
+[FAIL] open-status-debug 就绪
+[FAIL] validate-case-exception FileNotFoundError(2, 'No such file or directory')
+[FAIL] perm-case-exception FileNotFoundError(2, 'No such file or directory')
+
+==== SUMMARY ====
+FAIL default-case-exception - FileNotFoundError(2, 'No such file or directory')
+FAIL open-case-exception - FileNotFoundError(2, 'No such file or directory')
+FAIL open-status-debug - 就绪
+FAIL validate-case-exception - FileNotFoundError(2, 'No such file or directory')
+FAIL perm-case-exception - FileNotFoundError(2, 'No such file or directory')
+total=5 passed=0 failed=5
+===== EXIT=1 e2e-v116.py 23:25:49 =====
+===== START e2e-v119-random-owner.py 23:25:49 =====
+[PASS] random-ui-label-free 每文件随机权限密码（所有者，打开/打印免密）
+[PASS] random-ui-hint-open-free 
+[PASS] random-ui-note-semantics 
+[PASS] random-ui-export-label 导出随机权限密码清单
+[PASS] random-pw-format len=16
+[PASS] random-detail-encryption-label 已加密（AES-256 随机权限密码，打开/打印免密）
+[PASS] random-encrypted 
+[PASS] random-empty-user-code1 code=1
+[PASS] random-owner-code2 code=2
+[PASS] random-wrong-pw-code0 
+[PASS] random-aes256-v5r6 V=5 R=6 L=256
+[PASS] random-user-print-low print_lowres=True
+[PASS] random-user-print-high print_highres=True
+[PASS] random-user-deny-modify modify_other=False
+[PASS] random-user-deny-extract extract=False
+[PASS] random-user-deny-annotate modify_annotation=False
+[PASS] random-user-deny-assemble modify_assembly=False
+[PASS] random-user-deny-form modify_form=False
+[PASS] random-owner-open-ok owner password accepted by pikepdf
+[PASS] random-csv-header-owner ['序号', '原始文件名', '输出文件名', '所有者权限密码（打开/打印免密，编辑需密码）', 'SHA-256指纹', '生成时间']
+[PASS] random-csv-header-not-old-open 所有者权限密码（打开/打印免密，编辑需密码）
+[PASS] random-csv-data-row-pw rows=2 pw_match=True
+[PASS] random-localstorage-no-pw 
+[PASS] random-no-pageerror []
+[PASS] random-no-external-request 
+[PASS] open-encrypted 
+[PASS] open-empty-pw-rejected 
+[PASS] open-wrong-pw-rejected 
+[PASS] open-user-pw-ok code=1
+[PASS] open-aes256-v5r6 V=5 R=6 L=256
+[PASS] open-owner-neq-user O=48B U=48B
+[PASS] open-allow-print print_lowres=True
+[PASS] open-deny-modify modify_other=False
+[PASS] open-deny-extract extract=False
+[PASS] open-deny-annotate modify_annotation=False
+[PASS] open-deny-assemble modify_assembly=False
+[PASS] open-no-pageerror []
+[PASS] open-no-external-request 
+
+==== SUMMARY ====
+PASS random-ui-label-free - 每文件随机权限密码（所有者，打开/打印免密）
+PASS random-ui-hint-open-free - 
+PASS random-ui-note-semantics - 
+PASS random-ui-export-label - 导出随机权限密码清单
+PASS random-pw-format - len=16
+PASS random-detail-encryption-label - 已加密（AES-256 随机权限密码，打开/打印免密）
+PASS random-encrypted - 
+PASS random-empty-user-code1 - code=1
+PASS random-owner-code2 - code=2
+PASS random-wrong-pw-code0 - 
+PASS random-aes256-v5r6 - V=5 R=6 L=256
+PASS random-user-print-low - print_lowres=True
+PASS random-user-print-high - print_highres=True
+PASS random-user-deny-modify - modify_other=False
+PASS random-user-deny-extract - extract=False
+PASS random-user-deny-annotate - modify_annotation=False
+PASS random-user-deny-assemble - modify_assembly=False
+PASS random-user-deny-form - modify_form=False
+PASS random-owner-open-ok - owner password accepted by pikepdf
+PASS random-csv-header-owner - ['序号', '原始文件名', '输出文件名', '所有者权限密码（打开/打印免密，编辑需密码）', 'SHA-256指纹', '生成时间']
+PASS random-csv-header-not-old-open - 所有者权限密码（打开/打印免密，编辑需密码）
+PASS random-csv-data-row-pw - rows=2 pw_match=True
+PASS random-localstorage-no-pw - 
+PASS random-no-pageerror - []
+PASS random-no-external-request - 
+PASS open-encrypted - 
+PASS open-empty-pw-rejected - 
+PASS open-wrong-pw-rejected - 
+PASS open-user-pw-ok - code=1
+PASS open-aes256-v5r6 - V=5 R=6 L=256
+PASS open-owner-neq-user - O=48B U=48B
+PASS open-allow-print - print_lowres=True
+PASS open-deny-modify - modify_other=False
+PASS open-deny-extract - extract=False
+PASS open-deny-annotate - modify_annotation=False
+PASS open-deny-assemble - modify_assembly=False
+PASS open-no-pageerror - []
+PASS open-no-external-request - 
+total=38 passed=38 failed=0
+===== EXIT=0 e2e-v119-random-owner.py 23:25:52 =====
+===== START e2e-v120-permissions-refactor.py 23:25:52 =====
+[PASS] A1-print-only-encrypted 
+[PASS] A1-print-only-empty-user-code1 code=1
+[PASS] A1-print-only-owner-code2 code=2
+[PASS] A1-print-only-wrong-code0 
+[PASS] A1-print-only-aes256-v5r6 V=5 R=6 L=256
+[PASS] A1-print-only-P-reserved-bits P=0xfffff8c4
+[PASS] A1-print-only-P-expected-set P=0xfffff8c4 set=0x00000804
+[PASS] A1-print-only-P-expected-clear P=0xfffff8c4 clear=0x00000738
+[PASS] A1-print-only-allow-print print_lowres=True expect=True
+[PASS] A1-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A1-localstorage-no-owner 
+[PASS] A1-no-pageerror []
+[PASS] A1-no-external-request 
+[PASS] A2-all-encrypted 
+[PASS] A2-all-empty-user-code1 code=1
+[PASS] A2-all-owner-code2 code=2
+[PASS] A2-all-wrong-code0 
+[PASS] A2-all-aes256-v5r6 V=5 R=6 L=256
+[PASS] A2-all-P-reserved-bits P=0xfffffffc
+[PASS] A2-all-P-expected-set P=0xfffffffc set=0x00000f3c
+[PASS] A2-all-P-expected-clear P=0xfffffffc clear=0x00000000
+[PASS] A2-all-allow-print print_lowres=True expect=True
+[PASS] A2-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A2-no-pageerror []
+[PASS] A2-no-external-request 
+[PASS] A3-no-perm-encrypted 
+[PASS] A3-no-perm-empty-user-code1 code=1
+[PASS] A3-no-perm-owner-code2 code=2
+[PASS] A3-no-perm-wrong-code0 
+[PASS] A3-no-perm-aes256-v5r6 V=5 R=6 L=256
+[PASS] A3-no-perm-P-reserved-bits P=0xfffff0c0
+[PASS] A3-no-perm-P-expected-set P=0xfffff0c0 set=0x00000000
+[PASS] A3-no-perm-P-expected-clear P=0xfffff0c0 clear=0x00000f3c
+[PASS] A3-no-perm-allow-print print_lowres=False expect=False
+[PASS] A3-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A3-no-pageerror []
+[PASS] A3-no-external-request 
+[PASS] B1-plain-not-encrypted 
+[PASS] B1-detail-plain-label 未加密（图片化水印）
+[PASS] B1-no-pageerror []
+[PASS] B1-no-external-request 
+
+==== SUMMARY ====
+PASS A1-print-only-encrypted - 
+PASS A1-print-only-empty-user-code1 - code=1
+PASS A1-print-only-owner-code2 - code=2
+PASS A1-print-only-wrong-code0 - 
+PASS A1-print-only-aes256-v5r6 - V=5 R=6 L=256
+PASS A1-print-only-P-reserved-bits - P=0xfffff8c4
+PASS A1-print-only-P-expected-set - P=0xfffff8c4 set=0x00000804
+PASS A1-print-only-P-expected-clear - P=0xfffff8c4 clear=0x00000738
+PASS A1-print-only-allow-print - print_lowres=True expect=True
+PASS A1-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A1-localstorage-no-owner - 
+PASS A1-no-pageerror - []
+PASS A1-no-external-request - 
+PASS A2-all-encrypted - 
+PASS A2-all-empty-user-code1 - code=1
+PASS A2-all-owner-code2 - code=2
+PASS A2-all-wrong-code0 - 
+PASS A2-all-aes256-v5r6 - V=5 R=6 L=256
+PASS A2-all-P-reserved-bits - P=0xfffffffc
+PASS A2-all-P-expected-set - P=0xfffffffc set=0x00000f3c
+PASS A2-all-P-expected-clear - P=0xfffffffc clear=0x00000000
+PASS A2-all-allow-print - print_lowres=True expect=True
+PASS A2-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A2-no-pageerror - []
+PASS A2-no-external-request - 
+PASS A3-no-perm-encrypted - 
+PASS A3-no-perm-empty-user-code1 - code=1
+PASS A3-no-perm-owner-code2 - code=2
+PASS A3-no-perm-wrong-code0 - 
+PASS A3-no-perm-aes256-v5r6 - V=5 R=6 L=256
+PASS A3-no-perm-P-reserved-bits - P=0xfffff0c0
+PASS A3-no-perm-P-expected-set - P=0xfffff0c0 set=0x00000000
+PASS A3-no-perm-P-expected-clear - P=0xfffff0c0 clear=0x00000f3c
+PASS A3-no-perm-allow-print - print_lowres=False expect=False
+PASS A3-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A3-no-pageerror - []
+PASS A3-no-external-request - 
+PASS B1-plain-not-encrypted - 
+PASS B1-detail-plain-label - 未加密（图片化水印）
+PASS B1-no-pageerror - []
+PASS B1-no-external-request - 
+total=41 passed=41 failed=0
+===== EXIT=0 e2e-v120-permissions-refactor.py 23:25:58 =====
+===== START e2e-v124.py 23:25:58 =====
+[PASS] V-version-v124 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] P-format-valid-no-error err=''
+[PASS] P-range-1-2-pages output_pages=2
+[PASS] P-invalid-format-blocked err='页面范围格式不正确，示例：1-3,5（仅支持数字、逗号、空格与连字符，区间起始不' runDisabled=True
+[PASS] P-outofrange-format-valid err='' enabled=True
+[PASS] P-outofrange-fails-no-fake-success fail='× 失败：页面范围超出 PDF 总页数（共 3 页）' okRows=0
+[PASS] P-blank-means-all-3-pages output_pages=3
+[PASS] M-clear-producer-default-checked checked=True
+[PASS] M-title title='E2E Title v124'
+[PASS] M-author author='E2E Author'
+[PASS] M-subject subject='E2E Subject'
+[PASS] M-keywords keywords='k1 k2'
+[PASS] M-producer-cleared producer=''
+[PASS] I-locatable-rows locatable=3
+[PASS] I-dup-notice-no-false-prefix notices='内容重复：dup-a.pdf、dup-b.pdf | 内容重复：dup-a.pdf、dup-b.pdf'
+[PASS] I-click-row-flashes-file flash=1
+[PASS] I-dup-btn-flashes-file flash=1
+[PASS] I-files-not-deleted files=3
+[PASS] U-guard-initially-hidden hidden=True
+[PASS] U-error-shows-friendly text='程序遇到一个未预期的问题，已自动拦截，未影响已生成的文件。可复制诊断信息反馈，或关闭本提示继续操作。'
+[PASS] U-copy-diagnostic clip='图片型PDF水印工具 v1.27.0 全局异常诊断\n时间: 2026-12-11T15:26:12.893Z\n类型: Error\n信息: v124-test-boom\nUA: Mozilla/5.0 (X11; Linux x86_64) '
+[PASS] U-close-hides guard hidden after close
+[PASS] U-rejection-also-caught guard visible after rejection
+[PASS] Z-nameAsc-order data=['alpha.pdf', 'mango.pdf', 'zebra.pdf']
+[PASS] Z-manifest-last-asc manifests=['manifest.json']
+[PASS] Z-manifest-sort-field-asc manifest.zipEntrySort=nameAsc
+[PASS] Z-nameDesc-order data=['zebra.pdf', 'mango.pdf', 'alpha.pdf']
+[PASS] Z-manifest-sort-field-desc manifest.zipEntrySort=nameDesc
+[PASS] Z-order-keeps-generation data=['zebra.pdf', 'alpha.pdf', 'mango.pdf']
+[PASS] Z-manifest-sort-field-order manifest.zipEntrySort=order
+
+==== SUMMARY ====
+[PASS] V-version-v124 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] P-format-valid-no-error err=''
+[PASS] P-range-1-2-pages output_pages=2
+[PASS] P-invalid-format-blocked err='页面范围格式不正确，示例：1-3,5（仅支持数字、逗号、空格与连字符，区间起始不' runDisabled=True
+[PASS] P-outofrange-format-valid err='' enabled=True
+[PASS] P-outofrange-fails-no-fake-success fail='× 失败：页面范围超出 PDF 总页数（共 3 页）' okRows=0
+[PASS] P-blank-means-all-3-pages output_pages=3
+[PASS] M-clear-producer-default-checked checked=True
+[PASS] M-title title='E2E Title v124'
+[PASS] M-author author='E2E Author'
+[PASS] M-subject subject='E2E Subject'
+[PASS] M-keywords keywords='k1 k2'
+[PASS] M-producer-cleared producer=''
+[PASS] I-locatable-rows locatable=3
+[PASS] I-dup-notice-no-false-prefix notices='内容重复：dup-a.pdf、dup-b.pdf | 内容重复：dup-a.pdf、dup-b.pdf'
+[PASS] I-click-row-flashes-file flash=1
+[PASS] I-dup-btn-flashes-file flash=1
+[PASS] I-files-not-deleted files=3
+[PASS] U-guard-initially-hidden hidden=True
+[PASS] U-error-shows-friendly text='程序遇到一个未预期的问题，已自动拦截，未影响已生成的文件。可复制诊断信息反馈，或关闭本提示继续操作。'
+[PASS] U-copy-diagnostic clip='图片型PDF水印工具 v1.27.0 全局异常诊断\n时间: 2026-12-11T15:26:12.893Z\n类型: Error\n信息: v124-test-boom\nUA: Mozilla/5.0 (X11; Linux x86_64) '
+[PASS] U-close-hides guard hidden after close
+[PASS] U-rejection-also-caught guard visible after rejection
+[PASS] Z-nameAsc-order data=['alpha.pdf', 'mango.pdf', 'zebra.pdf']
+[PASS] Z-manifest-last-asc manifests=['manifest.json']
+[PASS] Z-manifest-sort-field-asc manifest.zipEntrySort=nameAsc
+[PASS] Z-nameDesc-order data=['zebra.pdf', 'mango.pdf', 'alpha.pdf']
+[PASS] Z-manifest-sort-field-desc manifest.zipEntrySort=nameDesc
+[PASS] Z-order-keeps-generation data=['zebra.pdf', 'alpha.pdf', 'mango.pdf']
+[PASS] Z-manifest-sort-field-order manifest.zipEntrySort=order
+
+32/32 passed
+===== EXIT=0 e2e-v124.py 23:26:17 =====
+===== START e2e-v125-nas-failure-camera-i18n.py 23:26:17 =====
+[PASS] V-version-v125 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] A1-file-secure-context env={'secure': True, 'subtle': True, 'mode': 'random', 'randomDisabled': False, 'hintHidden': True}
+[PASS] A1-random-selectable-default mode=random
+[PASS] A1-hint-hidden hintHidden=True
+9.137.157.21 - - [11/Dec/2026 23:26:20] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+  http server on 0.0.0.0:33631, chosen non-loopback host = 9.137.157.21
+----------------------------------------
+Exception occurred during processing of request from ('9.137.157.21', 45066)
+Traceback (most recent call last):
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 878, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/opt/python3.12/lib/python3.12/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+9.137.157.21 - - [11/Dec/2026 23:26:20] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+[PASS] A2-http-is-insecure env={'secure': False, 'subtle': False, 'mode': 'none', 'dis': [{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}], 'hintHidden': False, 'hintText': '当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已自动切换为「不加密」以保证 PDF 正常生成。如需 AES-'}
+[PASS] A2-secure-options-disabled dis=[{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}]
+[PASS] A2-auto-none mode=none
+[PASS] A2-hint-visible hintHidden=False text='当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已'
+[PASS] A2-http-generate-success ok=1 fail=0
+[PASS] A2-no-pageerror errors=[]
+[PASS] Z-details-present count=1
+[PASS] Z-summary-nas summary='在 NAS / 局域网服务器上选择文件？'
+[PASS] Z-expand-body open=True
+[PASS] Z-smb-guidance body='\n            浏览器安全沙箱只允许网页选择「当前运行浏览器的这台设备」上的文件，不能直接浏览 NAS 目录，这是浏览器限制而非工具故障。可按下面任一方式把 NAS 文件交给本工具；文件仍在本机浏览器处理，不会上传。\n      '
+[PASS] Z-no-external-request ext=[]
+[PASS] C-summary-visible-on-failure visible=True
+[PASS] C-group-rendered groups=1
+[PASS] C-group-contains-source list='页面范围超出 PDF 总页数（共 1 页）×1sample1.pdf'
+[PASS] C-copy-all-diagnostics clip='PDF 水印工具 v1.27.0 批次失败诊断\n时间: 2026-12-11T15:26:24.945Z\n失败文件数: 1\n\n[1] sample1.pdf\n  输出文件: sample1.pdf\n  错误: 页面范围超出 PDF 总页数（共 1 页）'
+[PASS] C-summary-hidden-on-success hidden=True
+[PASS] S-desktop-camera-hidden display='none'
+[PASS] S-mobile-camera-visible display='flex'
+[PASS] S-camera-input-capture capture='environment'
+[PASS] S-mobile-filechooser-import before=0 after=1
+[PASS] Y-en-camera cam='Camera / Photos'
+[PASS] Y-en-failure fail='Batch failure summary'
+[PASS] Y-en-nas nas='Selecting files on a NAS / LAN server?'
+[PASS] Y-zh-camera cam='拍照 / 相册'
+[PASS] Y-zh-failure fail='批次失败汇总'
+
+==== SUMMARY ====
+[PASS] V-version-v125 version=v1.27.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] A1-file-secure-context env={'secure': True, 'subtle': True, 'mode': 'random', 'randomDisabled': False, 'hintHidden': True}
+[PASS] A1-random-selectable-default mode=random
+[PASS] A1-hint-hidden hintHidden=True
+[PASS] A2-http-is-insecure env={'secure': False, 'subtle': False, 'mode': 'none', 'dis': [{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}], 'hintHidden': False, 'hintText': '当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已自动切换为「不加密」以保证 PDF 正常生成。如需 AES-'}
+[PASS] A2-secure-options-disabled dis=[{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}]
+[PASS] A2-auto-none mode=none
+[PASS] A2-hint-visible hintHidden=False text='当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已'
+[PASS] A2-http-generate-success ok=1 fail=0
+[PASS] A2-no-pageerror errors=[]
+[PASS] Z-details-present count=1
+[PASS] Z-summary-nas summary='在 NAS / 局域网服务器上选择文件？'
+[PASS] Z-expand-body open=True
+[PASS] Z-smb-guidance body='\n            浏览器安全沙箱只允许网页选择「当前运行浏览器的这台设备」上的文件，不能直接浏览 NAS 目录，这是浏览器限制而非工具故障。可按下面任一方式把 NAS 文件交给本工具；文件仍在本机浏览器处理，不会上传。\n      '
+[PASS] Z-no-external-request ext=[]
+[PASS] C-summary-visible-on-failure visible=True
+[PASS] C-group-rendered groups=1
+[PASS] C-group-contains-source list='页面范围超出 PDF 总页数（共 1 页）×1sample1.pdf'
+[PASS] C-copy-all-diagnostics clip='PDF 水印工具 v1.27.0 批次失败诊断\n时间: 2026-12-11T15:26:24.945Z\n失败文件数: 1\n\n[1] sample1.pdf\n  输出文件: sample1.pdf\n  错误: 页面范围超出 PDF 总页数（共 1 页）'
+[PASS] C-summary-hidden-on-success hidden=True
+[PASS] S-desktop-camera-hidden display='none'
+[PASS] S-mobile-camera-visible display='flex'
+[PASS] S-camera-input-capture capture='environment'
+[PASS] S-mobile-filechooser-import before=0 after=1
+[PASS] Y-en-camera cam='Camera / Photos'
+[PASS] Y-en-failure fail='Batch failure summary'
+[PASS] Y-en-nas nas='Selecting files on a NAS / LAN server?'
+[PASS] Y-zh-camera cam='拍照 / 相册'
+[PASS] Y-zh-failure fail='批次失败汇总'
+
+31/31 passed
+===== EXIT=0 e2e-v125-nas-failure-camera-i18n.py 23:26:30 =====
+ALL_DONE

@@ -1,0 +1,12 @@
+[PASS] utf8-overlong-blocked 密码过长：AES-256 最多 127 个 UTF-8 字节
+[PASS] encrypt-failure-no-plaintext-download success_links=0 fail_rows=1
+[PASS] encrypt-failure-status-shown 预览已生成，可开始生成
+[PASS] encrypt-failure-no-uncaught-pageerror []
+
+==== EDGE SUMMARY ====
+PASS utf8-overlong-blocked - 密码过长：AES-256 最多 127 个 UTF-8 字节
+PASS encrypt-failure-no-plaintext-download - success_links=0 fail_rows=1
+PASS encrypt-failure-status-shown - 预览已生成，可开始生成
+PASS encrypt-failure-no-uncaught-pageerror - []
+total=4 passed=4 failed=0
+EDGE_EXIT=0

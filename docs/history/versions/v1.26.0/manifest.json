@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "v1.26.0",
+  "title": "手动重试接入自动重试、浏览器环境自检面板、运行历史JSON导出导入、生成期屏幕常亮、结果详情前后导航",
+  "summary": "第二周期第5次触发：C手动重试复用WithAutoRetry(开关关等价单次)、E只读浏览器环境自检11项、B运行历史JSON导出/合并导入(去重上限20不含密码)、S生成期Screen Wake Lock常亮(静默降级)、W结果详情上一条/下一条导航(按钮+键盘边界禁用)；14候选评分选5，静态PASS、专项E2E 39/39、7脚本回归全过。",
+  "created_at": "2026-12-10T23:41:48+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html"
+  ],
+  "tests": {
+    "command": "python3 static-check.py && python3 e2e-v126-retry-history-wakelock-env-detailnav.py && bash regression/run-all.sh",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

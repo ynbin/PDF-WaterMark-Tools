@@ -1,0 +1,37 @@
+[PASS] mobile-fresh-default-light {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] mobile-color-scheme-light scheme=light
+[PASS] mobile-btn-visible-touch-size w=176 h=40
+[PASS] mobile-body-bg-light-or-transparent bodyBg=rgb(242, 239, 231)
+[PASS] mobile-no-pageerror []
+[PASS] mobile-no-external-request 
+[PASS] mobile-toggle-dark-persist {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(20, 24, 28)'}
+[PASS] mobile-dark-survives-reload {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(20, 24, 28)'}
+[PASS] mobile-toggle-light-persist {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] mobile-light-survives-reload {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] mobile-toggle-no-pageerror []
+[PASS] mobile-clear-storage-default-light {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] desktop-default-light {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] desktop-toggle-dark {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(20, 24, 28)'}
+[PASS] desktop-dark-survives-reload {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(20, 24, 28)'}
+[PASS] desktop-toggle-light {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(242, 239, 231)'}
+[PASS] desktop-no-pageerror []
+
+==== SUMMARY ====
+PASS mobile-fresh-default-light - {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS mobile-color-scheme-light - scheme=light
+PASS mobile-btn-visible-touch-size - w=176 h=40
+PASS mobile-body-bg-light-or-transparent - bodyBg=rgb(242, 239, 231)
+PASS mobile-no-pageerror - []
+PASS mobile-no-external-request - 
+PASS mobile-toggle-dark-persist - {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(20, 24, 28)'}
+PASS mobile-dark-survives-reload - {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(20, 24, 28)'}
+PASS mobile-toggle-light-persist - {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS mobile-light-survives-reload - {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS mobile-toggle-no-pageerror - []
+PASS mobile-clear-storage-default-light - {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 176, 'btnH': 40, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS desktop-default-light - {'theme': 'light', 'scheme': 'light', 'ls': None, 'pressed': 'false', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS desktop-toggle-dark - {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(20, 24, 28)'}
+PASS desktop-dark-survives-reload - {'theme': 'dark', 'scheme': 'dark', 'ls': 'dark', 'pressed': 'true', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(20, 24, 28)'}
+PASS desktop-toggle-light - {'theme': 'light', 'scheme': 'light', 'ls': 'light', 'pressed': 'false', 'btnVisible': True, 'btnW': 70, 'btnH': 32, 'bodyBg': 'rgb(242, 239, 231)'}
+PASS desktop-no-pageerror - []
+total=17 passed=17 failed=0

@@ -1,0 +1,19 @@
+[PASS] T1-default-mode-random mode=random
+[PASS] T1-random-field-visible 
+[PASS] T1-none-option-not-selected none.selected=False
+[PASS] T1-random-option-selected random.selected=True
+[PASS] T1-version-v121 version=v1.21.0
+[PASS] T2-no-auto-download-on-generate downloads=[]
+[PASS] T2-default-random-pdf-encrypted 
+[PASS] T2-default-random-empty-user-code1 decrypt(empty)=1
+[PASS] T3-hint-visible-with-count-and-export 本批 1 个 PDF 已使用每文件随机所有者密码。密码仅保存在本次页面内存中，关闭页面后无法找回（PDF 仍可正常打开与打印，但无法在阅读器中解除编辑限制）。请立即点上方「导出随机
+[PASS] T3-export-btn-visible 
+[PASS] T3-export-btn-enabled-blob href=blob:null/8ba4f579-2eeb-
+[PASS] T4-csv-has-owner-pw-column 
+[PASS] T4-csv-has-sha-column 
+[PASS] T4-csv-has-header-plus-one-row lines=2
+[PASS] T5-switch-none-hides-random-field 
+[PASS] T6-no-external-request ext=[]
+[PASS] T6-no-pageerror []
+============================================================
+V121_SUMMARY 17/17

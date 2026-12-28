@@ -1,0 +1,110 @@
+[PASS] V-version-v126 version=v1.26.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] C-off-no-auto-retries autoRetries='无'
+[PASS] C-off-no-pageerror errors=[]
+[PASS] C-on-auto-retries-2 autoRetries='2' elapsed=2.3s
+[PASS] C-on-retry-backoff-time elapsed=2.3s (expect >=1.4s for 600+1200ms backoff)
+[PASS] C-on-no-pageerror errors=[]
+[PASS] B-seed-2-rows rows=2
+[PASS] B-export-kind kind=run-history
+[PASS] B-export-count n=2
+[PASS] B-export-no-password no password field
+[PASS] B-import-merge-dedup rows=3 (expect 3)
+[PASS] B-import-persist-3 stored=3
+[PASS] B-import-bad-json-keeps rows=3 after bad file
+[PASS] B-import-empty-warn empty array warned
+[PASS] B-no-pageerror errors=[]
+[PASS] S-wakelock-request-release calls=['request:screen', 'release']
+[PASS] S-wakelock-no-pageerror errors=[]
+[PASS] S-wakelock-degrade-success ok=1 errors=[]
+[PASS] E-file-item-count items=11
+[PASS] E-file-secure-ok secClass=env-check-item is-ok
+[PASS] E-file-many-ok ok=10
+[PASS] E-close-and-esc close button + Escape both hide modal
+[PASS] E-no-pageerror errors=[]
+169.254.115.97 - - [10/Dec/2026 23:35:42] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+  http server on 0.0.0.0:35143, chosen host=169.254.115.97
+----------------------------------------
+Exception occurred during processing of request from ('169.254.115.97', 37960)
+Traceback (most recent call last):
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 878, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/opt/python3.12/lib/python3.12/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+169.254.115.97 - - [10/Dec/2026 23:35:42] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+[PASS] E-http-insecure-warn secClass=env-check-item is-warn
+[PASS] E-http-no-pageerror errors=[]
+[PASS] W-first-1of3 label=1/3 prev=True next=False
+[PASS] W-next-to-2 'sample1.pdf' -> 'sample2.pdf'
+[PASS] W-arrow-to-3-last-disabled label=3/3
+[PASS] W-arrow-left-back-to-2 ArrowLeft
+[PASS] W-prev-to-first-disabled prev disabled at first
+[PASS] W-esc-close detail modal closed by Escape
+[PASS] W-no-pageerror errors=[]
+[PASS] Y-en-env-button envBtn='Environment check'
+[PASS] Y-en-env-title title='Runtime environment check'
+[PASS] Y-en-history-export hist='Export history'
+[PASS] Y-en-detail-nav-skip no result rows in this context; nav labels covered by W group
+[PASS] Y-zh-env-button envZh='环境自检'
+
+==== SUMMARY ====
+[PASS] V-version-v126 version=v1.26.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] C-off-no-auto-retries autoRetries='无'
+[PASS] C-off-no-pageerror errors=[]
+[PASS] C-on-auto-retries-2 autoRetries='2' elapsed=2.3s
+[PASS] C-on-retry-backoff-time elapsed=2.3s (expect >=1.4s for 600+1200ms backoff)
+[PASS] C-on-no-pageerror errors=[]
+[PASS] B-seed-2-rows rows=2
+[PASS] B-export-kind kind=run-history
+[PASS] B-export-count n=2
+[PASS] B-export-no-password no password field
+[PASS] B-import-merge-dedup rows=3 (expect 3)
+[PASS] B-import-persist-3 stored=3
+[PASS] B-import-bad-json-keeps rows=3 after bad file
+[PASS] B-import-empty-warn empty array warned
+[PASS] B-no-pageerror errors=[]
+[PASS] S-wakelock-request-release calls=['request:screen', 'release']
+[PASS] S-wakelock-no-pageerror errors=[]
+[PASS] S-wakelock-degrade-success ok=1 errors=[]
+[PASS] E-file-item-count items=11
+[PASS] E-file-secure-ok secClass=env-check-item is-ok
+[PASS] E-file-many-ok ok=10
+[PASS] E-close-and-esc close button + Escape both hide modal
+[PASS] E-no-pageerror errors=[]
+[PASS] E-http-insecure-warn secClass=env-check-item is-warn
+[PASS] E-http-no-pageerror errors=[]
+[PASS] W-first-1of3 label=1/3 prev=True next=False
+[PASS] W-next-to-2 'sample1.pdf' -> 'sample2.pdf'
+[PASS] W-arrow-to-3-last-disabled label=3/3
+[PASS] W-arrow-left-back-to-2 ArrowLeft
+[PASS] W-prev-to-first-disabled prev disabled at first
+[PASS] W-esc-close detail modal closed by Escape
+[PASS] W-no-pageerror errors=[]
+[PASS] Y-en-env-button envBtn='Environment check'
+[PASS] Y-en-env-title title='Runtime environment check'
+[PASS] Y-en-history-export hist='Export history'
+[PASS] Y-en-detail-nav-skip no result rows in this context; nav labels covered by W group
+[PASS] Y-zh-env-button envZh='环境自检'
+
+39/39 passed

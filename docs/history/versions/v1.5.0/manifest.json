@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": "v1.5.0",
+  "title": "v1.5 基线归档",
+  "summary": "固化用户上传的离线单文件 HTML 与 README，初始化七天自主升级版本库。",
+  "created_at": "2026-11-29T21:27:30+08:00",
+  "status": "baseline",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.5.html",
+    "README.md",
+    "schedule-plan.json"
+  ],
+  "tests": {
+    "command": "sha256sum 图片型PDF水印工具_离线版.html 图片型PDF水印工具_离线版_v1.5.html",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

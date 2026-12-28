@@ -1,0 +1,18 @@
+inline script blocks: 13
+block 1: OK (463 chars)
+block 2: OK (319991 chars)
+block 3: OK (1087183 chars)
+block 4: OK (639125 chars)
+block 5: OK (197784 chars)
+block 6: OK (525032 chars)
+block 7: OK (533 chars)
+block 8: OK (36305 chars)
+block 9: OK (3798 chars)
+block 10: OK (10254 chars)
+block 11: OK (6871 chars)
+block 12: OK (3540 chars)
+block 13: OK (141852 chars)
+external script src: []
+external non-data link href: []
+external css url(): 0
+STATIC_CHECK_PASSED

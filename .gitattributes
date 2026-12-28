@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+# 单文件 HTML 是发布产物，按二进制保存，保证字节与 SHA-256 稳定
+*.html -text
+
+*.md   text eol=lf
+*.py   text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
+*.log  text eol=lf
+*.sh   text eol=lf
+
+# 单文件应用与历史版本均为发布产物，不计入语言统计
+versions/*.html linguist-documentation
+docs/**         linguist-documentation
+pdf-watermark-tool.html -linguist-documentation

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": "v1.19.0",
+  "title": "随机权限密码语义修正：打开/打印免密，编辑需所有者密码",
+  "summary": "random 模式由随机打开密码改为空 user+随机 owner+仅打印 /P；同步 UI/i18n/CSV 表头/详情状态文案；专项38/38、v1.16回归34/34、edge4/4、smoke通过、14块静态检查全绿、零外链。",
+  "created_at": "2026-12-06T14:32:19+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.19.0.html"
+  ],
+  "tests": {
+    "command": "python3 e2e-v119-random-owner.py; python3 regression/e2e-v116.py; python3 regression/e2e-v116-edge.py; python3 regression/regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

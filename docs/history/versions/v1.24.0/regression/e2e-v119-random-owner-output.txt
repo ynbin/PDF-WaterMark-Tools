@@ -1,0 +1,79 @@
+[PASS] random-ui-label-free 每文件随机权限密码（所有者，打开/打印免密）
+[PASS] random-ui-hint-open-free 
+[PASS] random-ui-note-semantics 
+[PASS] random-ui-export-label 导出随机权限密码清单
+[PASS] random-pw-format len=16
+[PASS] random-detail-encryption-label 已加密（AES-256 随机权限密码，打开/打印免密）
+[PASS] random-encrypted 
+[PASS] random-empty-user-code1 code=1
+[PASS] random-owner-code2 code=2
+[PASS] random-wrong-pw-code0 
+[PASS] random-aes256-v5r6 V=5 R=6 L=256
+[PASS] random-user-print-low print_lowres=True
+[PASS] random-user-print-high print_highres=True
+[PASS] random-user-deny-modify modify_other=False
+[PASS] random-user-deny-extract extract=False
+[PASS] random-user-deny-annotate modify_annotation=False
+[PASS] random-user-deny-assemble modify_assembly=False
+[PASS] random-user-deny-form modify_form=False
+[PASS] random-owner-open-ok owner password accepted by pikepdf
+[PASS] random-csv-header-owner ['序号', '原始文件名', '输出文件名', '所有者权限密码（打开/打印免密，编辑需密码）', 'SHA-256指纹', '生成时间']
+[PASS] random-csv-header-not-old-open 所有者权限密码（打开/打印免密，编辑需密码）
+[PASS] random-csv-data-row-pw rows=2 pw_match=True
+[PASS] random-localstorage-no-pw 
+[PASS] random-no-pageerror []
+[PASS] random-no-external-request 
+[PASS] open-encrypted 
+[PASS] open-empty-pw-rejected 
+[PASS] open-wrong-pw-rejected 
+[PASS] open-user-pw-ok code=1
+[PASS] open-aes256-v5r6 V=5 R=6 L=256
+[PASS] open-owner-neq-user O=48B U=48B
+[PASS] open-allow-print print_lowres=True
+[PASS] open-deny-modify modify_other=False
+[PASS] open-deny-extract extract=False
+[PASS] open-deny-annotate modify_annotation=False
+[PASS] open-deny-assemble modify_assembly=False
+[PASS] open-no-pageerror []
+[PASS] open-no-external-request 
+
+==== SUMMARY ====
+PASS random-ui-label-free - 每文件随机权限密码（所有者，打开/打印免密）
+PASS random-ui-hint-open-free - 
+PASS random-ui-note-semantics - 
+PASS random-ui-export-label - 导出随机权限密码清单
+PASS random-pw-format - len=16
+PASS random-detail-encryption-label - 已加密（AES-256 随机权限密码，打开/打印免密）
+PASS random-encrypted - 
+PASS random-empty-user-code1 - code=1
+PASS random-owner-code2 - code=2
+PASS random-wrong-pw-code0 - 
+PASS random-aes256-v5r6 - V=5 R=6 L=256
+PASS random-user-print-low - print_lowres=True
+PASS random-user-print-high - print_highres=True
+PASS random-user-deny-modify - modify_other=False
+PASS random-user-deny-extract - extract=False
+PASS random-user-deny-annotate - modify_annotation=False
+PASS random-user-deny-assemble - modify_assembly=False
+PASS random-user-deny-form - modify_form=False
+PASS random-owner-open-ok - owner password accepted by pikepdf
+PASS random-csv-header-owner - ['序号', '原始文件名', '输出文件名', '所有者权限密码（打开/打印免密，编辑需密码）', 'SHA-256指纹', '生成时间']
+PASS random-csv-header-not-old-open - 所有者权限密码（打开/打印免密，编辑需密码）
+PASS random-csv-data-row-pw - rows=2 pw_match=True
+PASS random-localstorage-no-pw - 
+PASS random-no-pageerror - []
+PASS random-no-external-request - 
+PASS open-encrypted - 
+PASS open-empty-pw-rejected - 
+PASS open-wrong-pw-rejected - 
+PASS open-user-pw-ok - code=1
+PASS open-aes256-v5r6 - V=5 R=6 L=256
+PASS open-owner-neq-user - O=48B U=48B
+PASS open-allow-print - print_lowres=True
+PASS open-deny-modify - modify_other=False
+PASS open-deny-extract - extract=False
+PASS open-deny-annotate - modify_annotation=False
+PASS open-deny-assemble - modify_assembly=False
+PASS open-no-pageerror - []
+PASS open-no-external-request - 
+total=38 passed=38 failed=0

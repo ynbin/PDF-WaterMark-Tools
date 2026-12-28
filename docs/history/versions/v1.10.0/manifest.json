@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "version": "v1.10.0",
+  "title": "批量控制、结果定位与移动无障碍增强包",
+  "summary": "组合实施结果筛选搜索、键盘快捷键帮助、移动端触控增强、协作式批量停止和导入预检明细；静态检查与 Playwright 冒烟通过。",
+  "created_at": "2026-11-30T23:20:57+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.10.0.html",
+    "README.md",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/run-log.json",
+    "schedule-plan.json",
+    "upgrade-versions/versions/v1.10.0/smoke_test.py"
+  ],
+  "tests": {
+    "command": "python3 /tmp/v1.10.0-work/smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

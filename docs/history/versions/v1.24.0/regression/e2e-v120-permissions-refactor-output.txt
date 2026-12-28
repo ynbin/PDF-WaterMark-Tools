@@ -1,0 +1,85 @@
+[PASS] A1-print-only-encrypted 
+[PASS] A1-print-only-empty-user-code1 code=1
+[PASS] A1-print-only-owner-code2 code=2
+[PASS] A1-print-only-wrong-code0 
+[PASS] A1-print-only-aes256-v5r6 V=5 R=6 L=256
+[PASS] A1-print-only-P-reserved-bits P=0xfffff8c4
+[PASS] A1-print-only-P-expected-set P=0xfffff8c4 set=0x00000804
+[PASS] A1-print-only-P-expected-clear P=0xfffff8c4 clear=0x00000738
+[PASS] A1-print-only-allow-print print_lowres=True expect=True
+[PASS] A1-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A1-localstorage-no-owner 
+[PASS] A1-no-pageerror []
+[PASS] A1-no-external-request 
+[PASS] A2-all-encrypted 
+[PASS] A2-all-empty-user-code1 code=1
+[PASS] A2-all-owner-code2 code=2
+[PASS] A2-all-wrong-code0 
+[PASS] A2-all-aes256-v5r6 V=5 R=6 L=256
+[PASS] A2-all-P-reserved-bits P=0xfffffffc
+[PASS] A2-all-P-expected-set P=0xfffffffc set=0x00000f3c
+[PASS] A2-all-P-expected-clear P=0xfffffffc clear=0x00000000
+[PASS] A2-all-allow-print print_lowres=True expect=True
+[PASS] A2-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A2-no-pageerror []
+[PASS] A2-no-external-request 
+[PASS] A3-no-perm-encrypted 
+[PASS] A3-no-perm-empty-user-code1 code=1
+[PASS] A3-no-perm-owner-code2 code=2
+[PASS] A3-no-perm-wrong-code0 
+[PASS] A3-no-perm-aes256-v5r6 V=5 R=6 L=256
+[PASS] A3-no-perm-P-reserved-bits P=0xfffff0c0
+[PASS] A3-no-perm-P-expected-set P=0xfffff0c0 set=0x00000000
+[PASS] A3-no-perm-P-expected-clear P=0xfffff0c0 clear=0x00000f3c
+[PASS] A3-no-perm-allow-print print_lowres=False expect=False
+[PASS] A3-detail-permissions-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] A3-no-pageerror []
+[PASS] A3-no-external-request 
+[PASS] B1-plain-not-encrypted 
+[PASS] B1-detail-plain-label 未加密（图片化水印）
+[PASS] B1-no-pageerror []
+[PASS] B1-no-external-request 
+
+==== SUMMARY ====
+PASS A1-print-only-encrypted - 
+PASS A1-print-only-empty-user-code1 - code=1
+PASS A1-print-only-owner-code2 - code=2
+PASS A1-print-only-wrong-code0 - 
+PASS A1-print-only-aes256-v5r6 - V=5 R=6 L=256
+PASS A1-print-only-P-reserved-bits - P=0xfffff8c4
+PASS A1-print-only-P-expected-set - P=0xfffff8c4 set=0x00000804
+PASS A1-print-only-P-expected-clear - P=0xfffff8c4 clear=0x00000738
+PASS A1-print-only-allow-print - print_lowres=True expect=True
+PASS A1-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A1-localstorage-no-owner - 
+PASS A1-no-pageerror - []
+PASS A1-no-external-request - 
+PASS A2-all-encrypted - 
+PASS A2-all-empty-user-code1 - code=1
+PASS A2-all-owner-code2 - code=2
+PASS A2-all-wrong-code0 - 
+PASS A2-all-aes256-v5r6 - V=5 R=6 L=256
+PASS A2-all-P-reserved-bits - P=0xfffffffc
+PASS A2-all-P-expected-set - P=0xfffffffc set=0x00000f3c
+PASS A2-all-P-expected-clear - P=0xfffffffc clear=0x00000000
+PASS A2-all-allow-print - print_lowres=True expect=True
+PASS A2-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A2-no-pageerror - []
+PASS A2-no-external-request - 
+PASS A3-no-perm-encrypted - 
+PASS A3-no-perm-empty-user-code1 - code=1
+PASS A3-no-perm-owner-code2 - code=2
+PASS A3-no-perm-wrong-code0 - 
+PASS A3-no-perm-aes256-v5r6 - V=5 R=6 L=256
+PASS A3-no-perm-P-reserved-bits - P=0xfffff0c0
+PASS A3-no-perm-P-expected-set - P=0xfffff0c0 set=0x00000000
+PASS A3-no-perm-P-expected-clear - P=0xfffff0c0 clear=0x00000f3c
+PASS A3-no-perm-allow-print - print_lowres=False expect=False
+PASS A3-detail-permissions-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS A3-no-pageerror - []
+PASS A3-no-external-request - 
+PASS B1-plain-not-encrypted - 
+PASS B1-detail-plain-label - 未加密（图片化水印）
+PASS B1-no-pageerror - []
+PASS B1-no-external-request - 
+total=41 passed=41 failed=0

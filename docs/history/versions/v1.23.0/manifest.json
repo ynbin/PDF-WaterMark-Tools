@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": "v1.23.0",
+  "title": "结果排序与队列去重、水印命名录入效率、结果区无障碍增强包",
+  "summary": "12候选评分选A/E/C/G/F：结果列表6种排序+筛选统计联动、水印/命名占位符点击插入、结果区ARIA/list语义、水印角度快捷预设、体检重复内容一键去重勾选(不删文件)。专项E2E 23/23，smoke/edge4/v116 34/v119 38/v120 41全绿，静态检查通过。",
+  "created_at": "2026-12-07T23:37:06+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.23.0.html",
+    "readme-（v1.23.0）.md"
+  ],
+  "tests": {
+    "command": "python3 /tmp/v123-build/static-check.py; python3 /tmp/v123-build/e2e-v123-results-queue-wm-a11y.py; regression: smoke/edge/v116/v119/v120",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

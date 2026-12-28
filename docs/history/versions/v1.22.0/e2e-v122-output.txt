@@ -1,0 +1,25 @@
+[PASS] V-version-v122 version=v1.22.0
+[PASS] G1-default-tile layout=tile
+[PASS] G1-center-apply-layout last=center
+[PASS] G1-download-nonempty 49339B
+[PASS] G1-persist-center-after-reload layout=center
+[PASS] K1-date-replaced 2026-12-06-sample | sample.pdf-{unknownX}
+[PASS] K1-original-replaced 2026-12-06-sample | sample.pdf-{unknownX}
+[PASS] K1-name-replaced 2026-12-06-sample | sample.pdf-{unknownX}
+[PASS] K1-multiline-kept contains newline
+[PASS] K1-unknown-placeholder-kept 2026-12-06-sample | sample.pdf-{unknownX}
+[PASS] K1-download-nonempty 220581B
+[PASS] R1-wmText-aria-invalid describedby=err-text
+[PASS] R1-wmText-aria-describedby desc=err-text
+[PASS] R1-wmText-aria-cleared 
+[PASS] R1-nameTemplate-aria-invalid desc=err-pdfNameTemplate
+[PASS] R1-nameTemplate-aria-cleared 
+[PASS] S1-two-files-loaded rows=2
+[PASS] S1-delete-removes-focused rows=1
+[PASS] S1-ctrlA-selects-all-visible checks=[True]
+[PASS] O1-beforeunload-mounted-running 
+[PASS] O1-beforeunload-unmounted-after-finish 
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror []
+============================================================
+V122_SUMMARY 23/23

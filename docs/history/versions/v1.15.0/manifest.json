@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "version": "v1.15.0",
+  "title": "一周收官可靠性与批量效率增强包",
+  "summary": "新增 ZIP manifest、队列键盘排序、失败自动重试、完成本地通知和重复内容指纹检测；专项与回归冒烟均通过。",
+  "created_at": "2026-12-05T23:20:41+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.15.0.html",
+    "README.md",
+    "readme-（v1.15.0）.md",
+    "一周升级总结.md",
+    "schedule-plan.json",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/run-log.json",
+    "upgrade-versions/INDEX.md",
+    "upgrade-versions/versions.json",
+    "upgrade-versions/versions/v1.15.0/upgrade-plan.md",
+    "upgrade-versions/versions/v1.15.0/implementation-notes.md",
+    "upgrade-versions/versions/v1.15.0/verification-report.md",
+    "upgrade-versions/versions/v1.15.0/readme-（v1.15.0）.md",
+    "upgrade-versions/versions/v1.15.0/manifest.json",
+    "upgrade-versions/versions/v1.15.0/smoke_test.py",
+    "upgrade-versions/versions/v1.15.0/regression-smoke_test.py",
+    "upgrade-versions/versions/v1.15.0/static-check-output.txt",
+    "upgrade-versions/versions/v1.15.0/smoke-output.txt",
+    "upgrade-versions/versions/v1.15.0/regression-output.txt"
+  ],
+  "tests": {
+    "command": "python3 smoke_test.py && python3 regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz",
+    "readme": "readme-（v1.15.0）.md",
+    "weekly_summary": "../../一周升级总结.md"
+  },
+  "local_backup": {
+    "status": "success",
+    "env_name": "MYREMOTEPC",
+    "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+    "run_log": "../../run-log.json",
+    "note": "最终 README 与验证报告因文档更新产生哈希冲突，按规则在 F 盘另存 _retry 文件；详见 run-log.json。"
+  }
+}

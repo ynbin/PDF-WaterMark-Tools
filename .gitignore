@@ -1,0 +1,23 @@
+# 依赖与本地环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# 编辑器与系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+.mapping.tmp.json
+
+# 日志（保留回归测试归档日志）
+*.log
+!tests/regression/*.log
+!docs/**/*.log

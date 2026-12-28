@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "version": "v1.17.0",
+  "title": "每文件随机密码加密与密码清单导出",
+  "summary": "新增每文件随机密码模式：16-18位含大小写/数字/符号、AES-256、密码零持久化（仅当次内存）、详情一次性显示并可主动导出CSV清单；36项专项E2E、34项v1.16回归、4项边界负向与冒烟全部通过。",
+  "created_at": "2026-12-06T02:18:52+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.17.0.html",
+    "readme-（v1.17.0）.md",
+    "README.md",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/run-log.json",
+    "schedule-plan.json"
+  ],
+  "tests": {
+    "command": "python3 e2e-v117-random.py; python3 regression/e2e-v116.py; python3 regression/e2e-v116-edge.py; python3 regression/regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

@@ -1,0 +1,2007 @@
+{
+  "title": "PDF水印工具每日自主升级",
+  "timezone": "Asia/Shanghai",
+  "planned_runs": 7,
+  "first_run": "2026-11-29T23:00:00+08:00",
+  "last_planned_run": "2026-12-05T23:00:00+08:00",
+  "baseline_version": "v1.5.0",
+  "current_version": "v1.28.0",
+  "completed_triggers": 7,
+  "readme_backfill": {
+    "completed_at": "2026-12-01T07:35:00+08:00",
+    "versions": [
+      "v1.6.0",
+      "v1.7.0",
+      "v1.8.0",
+      "v1.9.0",
+      "v1.10.0"
+    ],
+    "filename_rule": "readme-（v<version>）.md",
+    "locations": [
+      "项目根目录",
+      "upgrade-versions/versions/v<version>/"
+    ],
+    "note": "补齐 v1.5 之后已成功版本的专属 README；v1.6.0/v1.7.0 按当时实际候选与入选规则记录。"
+  },
+  "html_rename_backfill": {
+    "completed_at": "2026-12-01T07:53:57+08:00",
+    "working_html": {
+      "old": "图片型PDF水印工具_离线版.html",
+      "new": "pdf-watermark-tool.html"
+    },
+    "versioned_html": {
+      "v1.6.0": "pdf-watermark-tool_v1.6.0.html",
+      "v1.7.0": "pdf-watermark-tool_v1.7.0.html",
+      "v1.8.0": "pdf-watermark-tool_v1.8.0.html",
+      "v1.9.0": "pdf-watermark-tool_v1.9.0.html",
+      "v1.10.0": "pdf-watermark-tool_v1.10.0.html"
+    },
+    "preserved_baseline": "图片型PDF水印工具_离线版_v1.5.html",
+    "note": "AI 生成 HTML 已统一为英文文件名；重命名不改变文件内容和 SHA-256。历史版本目录中的旧路径记录保留为审计信息。"
+  },
+  "manual_code_optimization": {
+    "completed_at": "2026-12-01T22:45:50+08:00",
+    "version": "v1.10.0",
+    "version_changed": false,
+    "baseline_sha256": "02a2885d9e7e660eaba04d460d07032830c4acd83e947d4f3918275ba6b0e0f8",
+    "optimized_sha256": "18b48b8c270b24d24af312b2c523596c43a0cf229d832dc8e7aee3977a0421e2",
+    "before_bytes": 3846857,
+    "after_bytes": 3204271,
+    "removed_bytes": 642586,
+    "changes": [
+      "移除未被业务调用的内联 JSZip 库，ZIP 打包继续使用 MiniZip",
+      "移除已被命名模板逻辑取代的 outputName 和 formatStamp 死函数",
+      "移除中英文词典中被后定义键覆盖的重复 status.wmPresetApplied 键"
+    ],
+    "backup": "optimization-backups/pdf-watermark-tool_v1.10.0_before-cleanup.html",
+    "report": "upgrade-versions/versions/v1.10.0/optimization-2026-12-01/code-optimization-report.md",
+    "test_result": "pass",
+    "note": "用户要求在不改变版本号和功能的前提下精简 v1.10.0；未新建语义化版本，原始 v1.10.0 快照保留。"
+  },
+  "manual_runs": [
+    {
+      "triggered_at": "2026-11-29T21:40:15+08:00",
+      "version": "v1.6.0",
+      "title": "水印预设模板与参数记忆",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.6.0",
+      "note": "用户要求立即先跑一次查看效果；本次为手动试运行，不计入 7 次定时触发。"
+    },
+    {
+      "triggered_at": "2026-11-29T21:57:00+08:00",
+      "version": "v1.7.0",
+      "title": "输出命名模板与 ZIP 命名自定义",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.7.0",
+      "note": "用户再次要求立即跑一次；按更新后的定时任务规则评估 7 个候选并自主选优，本次为手动试运行，不计入 7 次定时触发。"
+    },
+    {
+      "triggered_at": "2026-11-29T22:28:25+08:00",
+      "version": "v1.8.0",
+      "title": "效率与可移植性增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.8.0",
+      "note": "用户要求现在先跑一次查看效果；按最新规则评估 10 个候选并由 AI 选出最优 5 个方案，在同一版本内组合实施。本次为手动试运行，不计入 7 次定时触发。"
+    },
+    {
+      "triggered_at": "2026-12-06T01:00:00+08:00",
+      "completed_at": "2026-12-06T01:36:35+08:00",
+      "version": "v1.16.0",
+      "title": "PDF加密与完整性指纹安全增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.16.0",
+      "trigger_type": "manual_security_upgrade",
+      "note": "用户报告 v1.15 生成的 PDF 未加密、可编辑文字；先核查 v1.5.0–v1.15.0 共 11 个版本，确认自 v1.5 起从未实现 PDF 写入加密（非 v1.15 回归），v1.15 产物为图片型 PDF。经用户回复“同意”后手动执行本次安全升级，非定时任务触发，不计入 7 次定时触发，completed_triggers 保持 7，runs 不追加。默认不加密保持向后兼容；新增可选 AES-256 打开密码、所有者密码与 /P 权限声明、最终 PDF SHA-256 指纹（详情/CSV/ZIP manifest 三处一致）、加密项预览拦截与加密失败不回退明文。34 项专项 E2E、4 项边界负向测试与 v1.15.0 回归冒烟均通过。",
+      "local_backup": {
+        "version": "v1.16.0",
+        "attempted_at": "2026-12-06T01:37:00+08:00",
+        "completed_at": "2026-12-06T01:40:04+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载；HTML、README、报告、manifest、方案、测试脚本与证据共 18 个文件均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 逐项比对一致（18/18 OK）。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.16.0.html",
+            "bytes": 3385261,
+            "sha256": "72c7b8990f0c9f04b4d468f322d828bb10d6cc437fd1130804b423c1a5bf59e1"
+          },
+          {
+            "path": "readme-（v1.16.0）.md",
+            "bytes": 8995,
+            "sha256": "f1e35dfd106743bce8c6499cd7f35f6ca6dc6f6a21196aa03850c0f95e74545a"
+          },
+          {
+            "path": "v1.16.0-reports\\verification-report.md",
+            "bytes": 11914,
+            "sha256": "54572b1f20a40bba9051ccfb6f4886a5a434ec9e8e032fa62d79e6db326aa241"
+          },
+          {
+            "path": "v1.16.0-reports\\implementation-notes.md",
+            "bytes": 12113,
+            "sha256": "8a765ceaf092df9a6bae2a36a1d625133977d4341225c184e8bb5ceecd0ae92e"
+          },
+          {
+            "path": "v1.16.0-reports\\manifest.json",
+            "bytes": 2063,
+            "sha256": "c1bbc862e3da92e8f752e2c08aac513f4faf5a649d886dbdf58a3a8d9633551e"
+          },
+          {
+            "path": "v1.16.0-reports\\upgrade-plan.md",
+            "bytes": 10576,
+            "sha256": "6a0cfe1b22b9c76f1e42a5fc4562f45cec46b6075bafa839cca4e89557a4870a"
+          },
+          {
+            "path": "v1.16.0-reports\\e2e-v116.py",
+            "bytes": 11905,
+            "sha256": "aa33a6aee59b0e6ba06b5f7d86aaf3cd5b1f0ec9ac29fd1b5249f2a270651b0d"
+          },
+          {
+            "path": "v1.16.0-reports\\e2e-v116-edge.py",
+            "bytes": 3968,
+            "sha256": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48"
+          },
+          {
+            "path": "v1.16.0-reports\\regression-smoke_test.py",
+            "bytes": 12672,
+            "sha256": "377abe166594bd1faa0946916ed8a28661394f6ce14218d0c51553e857c61ed5"
+          },
+          {
+            "path": "v1.16.0-reports\\e2e-output.txt",
+            "bytes": 3529,
+            "sha256": "dc8891c9e301329df63c28075567a6be5556182b1106ddee820be36049a31d68"
+          },
+          {
+            "path": "v1.16.0-reports\\edge-output.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.16.0-reports\\regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.16.0-reports\\static-check-output.txt",
+            "bytes": 214,
+            "sha256": "b859ba6b8b09be10f844b65eb9ca6f23235198c496eb1c4397d74fae2bd28f40"
+          },
+          {
+            "path": "v1.16.0-reports\\evidence\\apply-v116.py",
+            "bytes": 33607,
+            "sha256": "2dcca744a13e249c7c3a870ba7ec526684fd5413736f4ca2c3116500f4b78348"
+          },
+          {
+            "path": "v1.16.0-reports\\evidence\\verify-encrypt.py",
+            "bytes": 1653,
+            "sha256": "a5a43e691457453c3c23eb9adef6497f25500869ef4cecef5b2084ce7ea1498a"
+          },
+          {
+            "path": "v1.16.0-reports\\evidence\\test-encrypt.mjs",
+            "bytes": 1136,
+            "sha256": "e27c867dce2109db338f4c15bb16239ad25b416717d368e10e6163d39b3958bc"
+          },
+          {
+            "path": "v1.16.0-reports\\evidence\\run-browser-test.py",
+            "bytes": 872,
+            "sha256": "11cd66316feb7165a6bc7bb858ab592a4f75eced1bb8c2efeac983c1d3619ff2"
+          },
+          {
+            "path": "v1.16.0-reports\\evidence\\browser-test.html",
+            "bytes": 1393,
+            "sha256": "d1f12c362247d9994263e3b0f39734e074942d0f047dcc9bdd9ad2c13ab72b3e"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.16.0.html": "72c7b8990f0c9f04b4d468f322d828bb10d6cc437fd1130804b423c1a5bf59e1",
+          "readme-（v1.16.0）.md": "f1e35dfd106743bce8c6499cd7f35f6ca6dc6f6a21196aa03850c0f95e74545a",
+          "v1.16.0-reports\\verification-report.md": "54572b1f20a40bba9051ccfb6f4886a5a434ec9e8e032fa62d79e6db326aa241",
+          "v1.16.0-reports\\implementation-notes.md": "8a765ceaf092df9a6bae2a36a1d625133977d4341225c184e8bb5ceecd0ae92e",
+          "v1.16.0-reports\\manifest.json": "c1bbc862e3da92e8f752e2c08aac513f4faf5a649d886dbdf58a3a8d9633551e",
+          "v1.16.0-reports\\upgrade-plan.md": "6a0cfe1b22b9c76f1e42a5fc4562f45cec46b6075bafa839cca4e89557a4870a",
+          "v1.16.0-reports\\e2e-v116.py": "aa33a6aee59b0e6ba06b5f7d86aaf3cd5b1f0ec9ac29fd1b5249f2a270651b0d",
+          "v1.16.0-reports\\e2e-v116-edge.py": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48",
+          "v1.16.0-reports\\regression-smoke_test.py": "377abe166594bd1faa0946916ed8a28661394f6ce14218d0c51553e857c61ed5",
+          "v1.16.0-reports\\e2e-output.txt": "dc8891c9e301329df63c28075567a6be5556182b1106ddee820be36049a31d68",
+          "v1.16.0-reports\\edge-output.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.16.0-reports\\regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.16.0-reports\\static-check-output.txt": "b859ba6b8b09be10f844b65eb9ca6f23235198c496eb1c4397d74fae2bd28f40",
+          "v1.16.0-reports\\evidence\\apply-v116.py": "2dcca744a13e249c7c3a870ba7ec526684fd5413736f4ca2c3116500f4b78348",
+          "v1.16.0-reports\\evidence\\verify-encrypt.py": "a5a43e691457453c3c23eb9adef6497f25500869ef4cecef5b2084ce7ea1498a",
+          "v1.16.0-reports\\evidence\\test-encrypt.mjs": "e27c867dce2109db338f4c15bb16239ad25b416717d368e10e6163d39b3958bc",
+          "v1.16.0-reports\\evidence\\run-browser-test.py": "11cd66316feb7165a6bc7bb858ab592a4f75eced1bb8c2efeac983c1d3619ff2",
+          "v1.16.0-reports\\evidence\\browser-test.html": "d1f12c362247d9994263e3b0f39734e074942d0f047dcc9bdd9ad2c13ab72b3e"
+        }
+      }
+    },
+    {
+      "triggered_at": "2026-12-06T02:08:45+08:00",
+      "completed_at": "2026-12-06T02:20:37+08:00",
+      "version": "v1.17.0",
+      "title": "每文件随机密码加密与密码清单导出",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.17.0",
+      "trigger_type": "manual_random_password_upgrade",
+      "note": "用户要求新增每文件随机密码（16-18位含大小写/数字/符号、密码不记录）；澄清120s未响应后按软件升级自主决策偏好采用方案B（工具零持久化+当次详情一次性显示+用户主动导出CSV清单），未擅自实现字面严格销毁式（会致成品永久无法打开）。复用v1.16 AES-256加密与SHA-256指纹，新增random模式、密码生成器、清单CSV与详情显隐/复制；36项专项E2E、34项v1.16回归、4项边界负向与v1.15冒烟全部通过。手动升级，不计入7次定时触发，completed_triggers保持7，runs不追加。",
+      "local_backup": {
+        "version": "v1.17.0",
+        "attempted_at": "2026-12-06T02:23:50+08:00",
+        "completed_at": "2026-12-06T02:23:50+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows（PowerShell 7.6.4），通过 Invoke-WebRequest 下载；HTML、README、报告、manifest、方案、测试脚本与 evidence 共 16 个文件均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 逐项比对一致（16/16 OK，字节数亦一致）。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.17.0.html",
+            "bytes": 3397170,
+            "sha256": "b09f063e05722892276483dbb38ec666ef34ef2717437e797fbe130f194f28c5"
+          },
+          {
+            "path": "readme-（v1.17.0）.md",
+            "bytes": 10469,
+            "sha256": "4ca1bd947889fadcd9e690119d396c25cbf0c68bd1f99c8bcaa7595273e46acc"
+          },
+          {
+            "path": "v1.17.0-reports\\verification-report.md",
+            "bytes": 9755,
+            "sha256": "005e21b973caf3d8b747efe48022a5e9d0ba72ef07157f7612ba966b3dc0a467"
+          },
+          {
+            "path": "v1.17.0-reports\\implementation-notes.md",
+            "bytes": 10766,
+            "sha256": "d1db80c4f0c73c94ed805ca72bc69896b78f2d95ce990dfd1954acd37ff1f772"
+          },
+          {
+            "path": "v1.17.0-reports\\manifest.json",
+            "bytes": 1202,
+            "sha256": "ef18984f555c4191436e8fa49b509e783c51f4d9ffe1955ac4f6643406083132"
+          },
+          {
+            "path": "v1.17.0-reports\\upgrade-plan.md",
+            "bytes": 8806,
+            "sha256": "400026fe7a066e344fc7738218487849d93a4bf5f4c18f5c1f4965adf0391d0e"
+          },
+          {
+            "path": "v1.17.0-reports\\e2e-v117-random.py",
+            "bytes": 11398,
+            "sha256": "b14623864fc720694006f0254a94939987120882636f38aea04e180bb2056c53"
+          },
+          {
+            "path": "v1.17.0-reports\\e2e-output.txt",
+            "bytes": 3045,
+            "sha256": "52f4fd29b9885091b7a6e4cb98c246144da5a7a1a029af7a8c210a0ba80f7f9b"
+          },
+          {
+            "path": "v1.17.0-reports\\e2e-v116.py",
+            "bytes": 11905,
+            "sha256": "aa33a6aee59b0e6ba06b5f7d86aaf3cd5b1f0ec9ac29fd1b5249f2a270651b0d"
+          },
+          {
+            "path": "v1.17.0-reports\\v116-output.txt",
+            "bytes": 3529,
+            "sha256": "dc47ffd57ae002c057afb0833afeeba4973876080ed1c7a9c91d161f35201fa3"
+          },
+          {
+            "path": "v1.17.0-reports\\e2e-v116-edge.py",
+            "bytes": 3968,
+            "sha256": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48"
+          },
+          {
+            "path": "v1.17.0-reports\\edge-output.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.17.0-reports\\regression-smoke_test.py",
+            "bytes": 12672,
+            "sha256": "c5e3681c239a77bce105d23004a909ccaa6e51acc6f1de9d0d7f7a9a6250e17e"
+          },
+          {
+            "path": "v1.17.0-reports\\smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.17.0-reports\\static-check-output.txt",
+            "bytes": 531,
+            "sha256": "960f75b4e8ecfc609140a9a1a7cfa7cef005723b3eb5421341566531af3ecb1c"
+          },
+          {
+            "path": "v1.17.0-reports\\evidence\\apply-v117.py",
+            "bytes": 24388,
+            "sha256": "bc6e4ae7462599bcafafecca362eb45db7a783bef1fd5f4cce85763e9c7bf7cc"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.17.0.html": "b09f063e05722892276483dbb38ec666ef34ef2717437e797fbe130f194f28c5",
+          "readme-（v1.17.0）.md": "4ca1bd947889fadcd9e690119d396c25cbf0c68bd1f99c8bcaa7595273e46acc",
+          "v1.17.0-reports\\verification-report.md": "005e21b973caf3d8b747efe48022a5e9d0ba72ef07157f7612ba966b3dc0a467",
+          "v1.17.0-reports\\implementation-notes.md": "d1db80c4f0c73c94ed805ca72bc69896b78f2d95ce990dfd1954acd37ff1f772",
+          "v1.17.0-reports\\manifest.json": "ef18984f555c4191436e8fa49b509e783c51f4d9ffe1955ac4f6643406083132",
+          "v1.17.0-reports\\upgrade-plan.md": "400026fe7a066e344fc7738218487849d93a4bf5f4c18f5c1f4965adf0391d0e",
+          "v1.17.0-reports\\e2e-v117-random.py": "b14623864fc720694006f0254a94939987120882636f38aea04e180bb2056c53",
+          "v1.17.0-reports\\e2e-output.txt": "52f4fd29b9885091b7a6e4cb98c246144da5a7a1a029af7a8c210a0ba80f7f9b",
+          "v1.17.0-reports\\e2e-v116.py": "aa33a6aee59b0e6ba06b5f7d86aaf3cd5b1f0ec9ac29fd1b5249f2a270651b0d",
+          "v1.17.0-reports\\v116-output.txt": "dc47ffd57ae002c057afb0833afeeba4973876080ed1c7a9c91d161f35201fa3",
+          "v1.17.0-reports\\e2e-v116-edge.py": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48",
+          "v1.17.0-reports\\edge-output.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.17.0-reports\\regression-smoke_test.py": "c5e3681c239a77bce105d23004a909ccaa6e51acc6f1de9d0d7f7a9a6250e17e",
+          "v1.17.0-reports\\smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.17.0-reports\\static-check-output.txt": "960f75b4e8ecfc609140a9a1a7cfa7cef005723b3eb5421341566531af3ecb1c",
+          "v1.17.0-reports\\evidence\\apply-v117.py": "bc6e4ae7462599bcafafecca362eb45db7a783bef1fd5f4cce85763e9c7bf7cc"
+        }
+      }
+    },
+    {
+      "triggered_at": "2026-12-06T03:40:00+08:00",
+      "completed_at": "2026-12-06T04:09:02+08:00",
+      "version": "v1.18.0",
+      "title": "手机端加密只读加固、移动浅色修复与占位符优化",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.18.0",
+      "trigger_type": "manual_mobile_security_upgrade",
+      "note": "用户在手机端提出4项：①加密PDF手机免密可编辑、可另存无水印；②浅色模式手机无效；③输出占位符双扩展名；④源代码按通用规范重构。澄清120s未响应后按软件升级自主决策偏好采用方案A：v1.18聚焦修复3个bug并加固加密，第④项深度重构拆至v1.19。open/random统一AES-256只读+打印权限位与独立随机owner（仅当次局部变量、不保存）；修复移动浅色（无保存默认浅色+color-scheme+触控布局）；占位符修正original/ext语义、支持{index:03d}补零、末尾智能去重。专项75/75（加密37+浅色17+命名21）、v1.17回归36/36、v1.16回归34/34、边界4/4、冒烟通过、14个内联脚本块静态检查全过；密码零持久化核查通过。手动升级，不计入7次定时触发，completed_triggers保持7，runs不追加。",
+      "local_backup": {
+        "version": "v1.18.0",
+        "attempted_at": "2026-12-06T04:09:02+08:00",
+        "completed_at": "2026-12-06T04:09:02+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows（PowerShell 7.6.4），通过 Invoke-WebRequest 下载；HTML、README、报告、manifest、方案、专项与回归测试脚本/输出、static-check 与 evidence 共 22 个文件均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 逐项比对一致（22/22 OK，字节数亦一致）。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.18.0.html",
+            "bytes": 3402623,
+            "sha256": "4560c9aecdfa4dcf3cbd1edfc4c2ec5509aa12b72ca35a11635591345c5558f7"
+          },
+          {
+            "path": "readme-（v1.18.0）.md",
+            "bytes": 12909,
+            "sha256": "7b4b2b15cf1556c624d266be6ab9a91abe2ee673d64a788306714086cc862690"
+          },
+          {
+            "path": "v1.18.0-reports\\verification-report.md",
+            "bytes": 13423,
+            "sha256": "dcc075a12f6fed9257055a872d7318982b50428b9882e0ebb353a3521f5d5364"
+          },
+          {
+            "path": "v1.18.0-reports\\implementation-notes.md",
+            "bytes": 13186,
+            "sha256": "5a6dd0549b03cc1da2ebead5b8845ae3116b9271ec3b2b90fef382dae5c3effd"
+          },
+          {
+            "path": "v1.18.0-reports\\manifest.json",
+            "bytes": 1225,
+            "sha256": "4d4539437443716b5ce047d4a168b726aa9691091356ab69d7f25401318b316b"
+          },
+          {
+            "path": "v1.18.0-reports\\upgrade-plan.md",
+            "bytes": 16526,
+            "sha256": "e96d1c470b315f84b524e70e16e1e3b22d746eb96d1901219ae42ac672d3f18d"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v118-security.py",
+            "bytes": 11434,
+            "sha256": "a910532f18cca6b2b5524442c0b18a74f62659f1e6af29f230d184748be0ad3e"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-security-output.txt",
+            "bytes": 3069,
+            "sha256": "2ab03939d7e28c30bcc7bcbdbae4eb619f1780cdef76acc589146d502dbb666c"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v118-theme.py",
+            "bytes": 7470,
+            "sha256": "3086afc1c070ac20fbf8761d939d9ee70712f1083a4cd45892d35c58ef6af83f"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-theme-output.txt",
+            "bytes": 4229,
+            "sha256": "e23938abb03e5e8b00d47048118cd8047cb9bc13ab4047caec371b128644a1c6"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v118-naming.py",
+            "bytes": 8665,
+            "sha256": "045ae24d470b9eed0788458026ef9cb6274a53ac048f240da90075e3931f47b7"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-naming-output.txt",
+            "bytes": 2887,
+            "sha256": "6f17aa31a1a8e9cc93a88a6f5c413c3fa157670d7a5d39292cbe3454efbc2468"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v117-random.py",
+            "bytes": 11414,
+            "sha256": "79e5679376d8bfef0896cc9b6cb941bff9642b0b32fd4ec2032117162f5a88d2"
+          },
+          {
+            "path": "v1.18.0-reports\\v117-output.txt",
+            "bytes": 3029,
+            "sha256": "9d3c8b67c2d8a12b385891135a9f1ed8af77886ea9893f60a0c43477d64a1a92"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v116.py",
+            "bytes": 11921,
+            "sha256": "7c5aedc45b35cc619b8896eb555f6adcc075917b35eb10f09b4cbdcfbd35eb50"
+          },
+          {
+            "path": "v1.18.0-reports\\v116-output.txt",
+            "bytes": 3529,
+            "sha256": "4794e0a698e18b3841fd3d04ddeeb2a05883ce132199e7cd2889079bd9c2a203"
+          },
+          {
+            "path": "v1.18.0-reports\\e2e-v116-edge.py",
+            "bytes": 3968,
+            "sha256": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48"
+          },
+          {
+            "path": "v1.18.0-reports\\edge-output.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.18.0-reports\\regression-smoke_test.py",
+            "bytes": 12672,
+            "sha256": "0ded16fbb0970dbbf3164b96c4edd9b3d72744d30a6f5ff6cba8e8a950d6d731"
+          },
+          {
+            "path": "v1.18.0-reports\\smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.18.0-reports\\static-check-output.txt",
+            "bytes": 534,
+            "sha256": "2fbc78751bfe7232d6cf940328c94e32e3607d0409b4af08035e663c6f576ed5"
+          },
+          {
+            "path": "v1.18.0-reports\\evidence\\apply-v118.py",
+            "bytes": 16374,
+            "sha256": "43c897bd5581451eb4c8e842d9e0575708f4ddd98968e0580b6656d59527222b"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.18.0.html": "4560c9aecdfa4dcf3cbd1edfc4c2ec5509aa12b72ca35a11635591345c5558f7",
+          "readme-（v1.18.0）.md": "7b4b2b15cf1556c624d266be6ab9a91abe2ee673d64a788306714086cc862690",
+          "v1.18.0-reports\\verification-report.md": "dcc075a12f6fed9257055a872d7318982b50428b9882e0ebb353a3521f5d5364",
+          "v1.18.0-reports\\implementation-notes.md": "5a6dd0549b03cc1da2ebead5b8845ae3116b9271ec3b2b90fef382dae5c3effd",
+          "v1.18.0-reports\\manifest.json": "4d4539437443716b5ce047d4a168b726aa9691091356ab69d7f25401318b316b",
+          "v1.18.0-reports\\upgrade-plan.md": "e96d1c470b315f84b524e70e16e1e3b22d746eb96d1901219ae42ac672d3f18d",
+          "v1.18.0-reports\\e2e-v118-security.py": "a910532f18cca6b2b5524442c0b18a74f62659f1e6af29f230d184748be0ad3e",
+          "v1.18.0-reports\\e2e-security-output.txt": "2ab03939d7e28c30bcc7bcbdbae4eb619f1780cdef76acc589146d502dbb666c",
+          "v1.18.0-reports\\e2e-v118-theme.py": "3086afc1c070ac20fbf8761d939d9ee70712f1083a4cd45892d35c58ef6af83f",
+          "v1.18.0-reports\\e2e-theme-output.txt": "e23938abb03e5e8b00d47048118cd8047cb9bc13ab4047caec371b128644a1c6",
+          "v1.18.0-reports\\e2e-v118-naming.py": "045ae24d470b9eed0788458026ef9cb6274a53ac048f240da90075e3931f47b7",
+          "v1.18.0-reports\\e2e-naming-output.txt": "6f17aa31a1a8e9cc93a88a6f5c413c3fa157670d7a5d39292cbe3454efbc2468",
+          "v1.18.0-reports\\e2e-v117-random.py": "79e5679376d8bfef0896cc9b6cb941bff9642b0b32fd4ec2032117162f5a88d2",
+          "v1.18.0-reports\\v117-output.txt": "9d3c8b67c2d8a12b385891135a9f1ed8af77886ea9893f60a0c43477d64a1a92",
+          "v1.18.0-reports\\e2e-v116.py": "7c5aedc45b35cc619b8896eb555f6adcc075917b35eb10f09b4cbdcfbd35eb50",
+          "v1.18.0-reports\\v116-output.txt": "4794e0a698e18b3841fd3d04ddeeb2a05883ce132199e7cd2889079bd9c2a203",
+          "v1.18.0-reports\\e2e-v116-edge.py": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48",
+          "v1.18.0-reports\\edge-output.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.18.0-reports\\regression-smoke_test.py": "0ded16fbb0970dbbf3164b96c4edd9b3d72744d30a6f5ff6cba8e8a950d6d731",
+          "v1.18.0-reports\\smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.18.0-reports\\static-check-output.txt": "2fbc78751bfe7232d6cf940328c94e32e3607d0409b4af08035e663c6f576ed5",
+          "v1.18.0-reports\\evidence\\apply-v118.py": "43c897bd5581451eb4c8e842d9e0575708f4ddd98968e0580b6656d59527222b"
+        }
+      }
+    },
+    {
+      "triggered_at": "2026-12-06T14:17:00+08:00",
+      "completed_at": "2026-12-06T14:39:55+08:00",
+      "version": "v1.19.0",
+      "title": "随机密码模式语义修正：打开/打印免密，编辑等受限操作需所有者密码",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.19.0",
+      "trigger_type": "manual_random_owner_semantics_upgrade",
+      "note": "用户反馈 v1.18 random 随机密码模式（16-18位）生成的 PDF 一打开就要求输入密码，正确需求为打开与打印免密、编辑/复制/批注/提取/组装等受限操作才需该密码。诊断确认 v1.18 random 分支把随机密码当作 user 打开密码调用 encryptPDF，且另生成不记录的 owner；本次改为 PDF 标准“空打开密码（user=''）+ 非空随机所有者密码（owner）+ /P 仅打印权限位”，与 v1.16 permissions 模式同源，复用现有随机密码/CSV/详情管线。CSV 表头改为“所有者权限密码（打开/打印免密，编辑需密码）”，中英文案与详情加密状态同步为 owner 语义；open-password 模式与 permissions 模式行为不变。专项 E2E 38/38（空密码 decrypt('')=1、owner 密码=2、错误密码=0、空 user 身份仅打印且拒绝修改/提取/批注/组装/表单、AES-256 V5/R6/L256、CSV 表头与数据一致、localStorage 无密码、零外部请求、无 pageerror），v1.16 回归 34/34、边界负向 4/4、冒烟通过，14 个内联脚本块 node --check 全过，4 份测试输出均不含真实随机密码。/P 为建议性、可被忽略权限的编辑器绕过，离线工具无 DRM；owner 不主动导出则无法在标准阅读器解除编辑限制（不影响打开与打印），导出的 CSV 为明文敏感文件；v1.18 第④项源代码深度重构顺延 v1.20.0。手动升级，不计入 7 次定时触发，completed_triggers 保持 7，runs 不追加。触发时间说明：本会话 trajectory 未持久化用户消息墙钟时间，triggered_at 以本版本最早可核验工作文件（补丁前基线 before-v119.html，mtime 2026-12-06 14:17:11 +08:00）补录；completed_at 取 F 盘备份 16/16 ALL_MATCH 完成时刻。",
+      "local_backup": {
+        "version": "v1.19.0",
+        "attempted_at": "2026-12-06T14:39:55+08:00",
+        "completed_at": "2026-12-06T14:39:55+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows（PowerShell 7.6.4），按 backup-manifest-v119.json 清单经 Invoke-WebRequest 下载 16 个文件（根目录版本化 HTML 与全角 README，其余入 v1.19.0-reports 并保留 evidence/regression 子目录），用 Get-FileHash -Algorithm SHA256 与字节数同云端清单逐项比对一致（16/16 OK）；校验报告见 v1.19.0-reports/windows-backup-hashes-v119.txt，清单副本留存 v1.19.0-reports/backup-manifest-v119.json。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.19.0.html",
+            "bytes": 3404663,
+            "sha256": "8b60b355647f678ed91b7f78c7bd0349bc4942dba26c6fbce4ce1ada341b18b2"
+          },
+          {
+            "path": "readme-（v1.19.0）.md",
+            "bytes": 6708,
+            "sha256": "30abfd7b383896b2c8a283f6cbf37b56ffe163ec184907409dc60921859dc76e"
+          },
+          {
+            "path": "v1.19.0-reports\\verification-report.md",
+            "bytes": 7836,
+            "sha256": "7e7c4b10731c6eb4ba3120175e2ae078bb1e3550165d3b135609b88c20bc84ee"
+          },
+          {
+            "path": "v1.19.0-reports\\implementation-notes.md",
+            "bytes": 8001,
+            "sha256": "f66c9ac2b66abdeff1c6bc5578888a21f3349a000bcaa182465b81308e848113"
+          },
+          {
+            "path": "v1.19.0-reports\\upgrade-plan.md",
+            "bytes": 8854,
+            "sha256": "0822f74a436cc151046cc20700ddf0e48accd9ef1e2b2f364b7d40448a799716"
+          },
+          {
+            "path": "v1.19.0-reports\\manifest.json",
+            "bytes": 1058,
+            "sha256": "b81626808b6c65e38678a692dd505aee047dfcfb97613bb93b584c13f8fa680d"
+          },
+          {
+            "path": "v1.19.0-reports\\e2e-v119-random-owner.py",
+            "bytes": 12854,
+            "sha256": "5d30b013e2ddd2e244edbd4711bdf615862c79ddb73607043136e5034bc2cfee"
+          },
+          {
+            "path": "v1.19.0-reports\\e2e-random-output.txt",
+            "bytes": 3731,
+            "sha256": "704a8fc717ab0e9d29615268c34372f4c1a0b4cdee513af87fa7dafbfd748aeb"
+          },
+          {
+            "path": "v1.19.0-reports\\static-check.py",
+            "bytes": 2351,
+            "sha256": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22"
+          },
+          {
+            "path": "v1.19.0-reports\\evidence\\apply-v119.py",
+            "bytes": 22543,
+            "sha256": "21b3e9740fc396f867acd30775608e2e5fcfbb649b5cd83ee43451bd6f15767c"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\e2e-v116.py",
+            "bytes": 11921,
+            "sha256": "da020dfdfa2b5b4a0fff6ba66150accc6cc8079e387c03fc160143bae04c2c55"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\e2e-v116-edge.py",
+            "bytes": 3968,
+            "sha256": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\regression-smoke_test.py",
+            "bytes": 12672,
+            "sha256": "97298846c09b1bc5c022706fbcdbe4fcc4736e6ba393f30c3b048d23d5a86f5d"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\regression-out-v116.txt",
+            "bytes": 3529,
+            "sha256": "1847c0e710af9bac90a6e4c2eab21dbe7e4c04fbaf5467adc37980f17e0e1477"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\regression-out-edge.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.19.0-reports\\regression\\regression-out-smoke.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.19.0.html": "8b60b355647f678ed91b7f78c7bd0349bc4942dba26c6fbce4ce1ada341b18b2",
+          "readme-（v1.19.0）.md": "30abfd7b383896b2c8a283f6cbf37b56ffe163ec184907409dc60921859dc76e",
+          "v1.19.0-reports\\verification-report.md": "7e7c4b10731c6eb4ba3120175e2ae078bb1e3550165d3b135609b88c20bc84ee",
+          "v1.19.0-reports\\implementation-notes.md": "f66c9ac2b66abdeff1c6bc5578888a21f3349a000bcaa182465b81308e848113",
+          "v1.19.0-reports\\upgrade-plan.md": "0822f74a436cc151046cc20700ddf0e48accd9ef1e2b2f364b7d40448a799716",
+          "v1.19.0-reports\\manifest.json": "b81626808b6c65e38678a692dd505aee047dfcfb97613bb93b584c13f8fa680d",
+          "v1.19.0-reports\\e2e-v119-random-owner.py": "5d30b013e2ddd2e244edbd4711bdf615862c79ddb73607043136e5034bc2cfee",
+          "v1.19.0-reports\\e2e-random-output.txt": "704a8fc717ab0e9d29615268c34372f4c1a0b4cdee513af87fa7dafbfd748aeb",
+          "v1.19.0-reports\\static-check.py": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22",
+          "v1.19.0-reports\\evidence\\apply-v119.py": "21b3e9740fc396f867acd30775608e2e5fcfbb649b5cd83ee43451bd6f15767c",
+          "v1.19.0-reports\\regression\\e2e-v116.py": "da020dfdfa2b5b4a0fff6ba66150accc6cc8079e387c03fc160143bae04c2c55",
+          "v1.19.0-reports\\regression\\e2e-v116-edge.py": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48",
+          "v1.19.0-reports\\regression\\regression-smoke_test.py": "97298846c09b1bc5c022706fbcdbe4fcc4736e6ba393f30c3b048d23d5a86f5d",
+          "v1.19.0-reports\\regression\\regression-out-v116.txt": "1847c0e710af9bac90a6e4c2eab21dbe7e4c04fbaf5467adc37980f17e0e1477",
+          "v1.19.0-reports\\regression\\regression-out-edge.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.19.0-reports\\regression\\regression-out-smoke.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+        }
+      }
+    },
+    {
+      "triggered_at": "2026-12-06T14:22:24+08:00",
+      "completed_at": "2026-12-06T15:13:47+08:00",
+      "version": "v1.20.0",
+      "title": "加密权限模型收敛重构与 permissions 详情文案修正",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.20.0",
+      "trigger_type": "manual_permissions_refactor_upgrade",
+      "note": "用户在 v1.19.0 交付后回复“同意”，经 interaction.ask 澄清选择“启动 v1.20.0 全量”。方案 A（小步收敛型重构，行为不变）：R1 抽取 buildEncryptionOptions(security) 统一 open-password/random/permissions 三分支的 algorithm、8 个权限字段与 owner 注入，新增 SECURITY_ALGORITHM/READ_ONLY_PERMISSIONS 常量，applyPdfEncryption 仅做库检查+调用，产物 /P 与 v1.19 逐位等价；R2 抽取 encryptionStatusKey(item) 统一未加密/random/permissions/open 四态，新增 zh/en detail.encryptedPermissions，修正 permissions 模式（空 user、无打开密码）此前误显“已加密（AES-256 打开密码）”；R3 加密模块常量/注释收敛（不改内联第三方库）；R5 触碰行缩进对齐；版本号 4 处运行值更新。加密库权限位映射评估（C 项）：内联库 buildPermissions 基础掩码 0xFFFFF000|0xC0 置位保留位 bit7/8 与 bit13-32，8 个 allow* 正确映射 bit3 打印/bit4 修改/bit5 复制/bit6 批注/bit9 表单/bit10 提取/bit11 组装/bit12 高清打印；纠正 v1.19 报告“0x40/0x80 为强制 fill-forms/accessibility、后 4 常量偏移 2”的旧措辞——0x40/0x80 是 PDF 保留位，表单为 bit9=0x100；产品层 allowExtraction 跟随 allowCopying、allowHighQualityPrint 跟随 allowPrinting 为 UI 简化绑定，非漏配；库与产品均无 bug，不改库。专项 E2E 41/41（permissions 三组 /P 矩阵：仅打印 0xfffff8c4、全选 0xfffffffc、全不勾 0xfffff0c0；空 user decrypt=1、owner=2、错误=0；AES-256 V5/R6/L256；详情三态；localStorage 无密码；零外链；无 pageerror），v1.19 专项回归 38/38、v1.16 主回归 34/34、边界负向 4/4、冒烟通过（版本断言更新为 v1.20.0），14 个内联脚本块 node --check 全过，测试输出无密码明文。bindEvents/onParamChange 拆分、el/state 模块化、pwa 构建链顺延 v1.21（建议先建 Git+单元测试）；permissions 详情权限明细弹窗、extraction/highQuality UI 解耦因改变交互契约列为非目标。手动升级，不计入 7 次定时触发，completed_triggers 保持 7，runs 不追加。触发时间说明：本会话 trajectory 未持久化用户消息墙钟时间，triggered_at 以本版本最早可核验工作文件（补丁前基线 before-v120.html，mtime 2026-12-06 14:22:24 +08:00）补录；completed_at 取 F 盘备份 15/15 ALL_MATCH 完成时刻。",
+      "local_backup": {
+        "version": "v1.20.0",
+        "attempted_at": "2026-12-06T15:13:47+08:00",
+        "completed_at": "2026-12-06T15:13:47+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows（PowerShell 7.6.4），按 backup-manifest-v120.json 清单经 Invoke-WebRequest 下载 15 个文件（根目录版本化 HTML 与全角 README，其余 13 个入 v1.20.0-reports 并保留 evidence/regression 子目录），用 Get-FileHash -Algorithm SHA256 与字节数同云端清单逐项比对一致（15/15 OK）；校验报告见 v1.20.0-reports/windows-backup-hashes-v120.txt，清单副本留存 v1.20.0-reports/backup-manifest-v120.json。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.20.0.html",
+            "bytes": 3405808,
+            "sha256": "53bded0c44d3bb2d48ef8e042efe19fe64f7c9516a584d9438945f1577f0f5c8"
+          },
+          {
+            "path": "readme-（v1.20.0）.md",
+            "bytes": 7749,
+            "sha256": "d5c2dc332bee6644c2f9b8c42982668304a5b38e092705c3332847bc33bdc6ad"
+          },
+          {
+            "path": "v1.20.0-reports\\upgrade-plan.md",
+            "bytes": 11275,
+            "sha256": "2aa6b07f6ea8a536a427e07708359c3b8bed737a22eecf6da9d83852da90fc78"
+          },
+          {
+            "path": "v1.20.0-reports\\implementation-notes.md",
+            "bytes": 9364,
+            "sha256": "28a58a0a228a4b52e1ad58848431533d78765beadbabb8b72cd0efba16962ade"
+          },
+          {
+            "path": "v1.20.0-reports\\verification-report.md",
+            "bytes": 10638,
+            "sha256": "02e5e4b23974e47a27245ee684f6b522cb40f55a75eb2a304b35cee12b5b9e2e"
+          },
+          {
+            "path": "v1.20.0-reports\\manifest.json",
+            "bytes": 1263,
+            "sha256": "55d676d3482ad906e6de64a28727b63301eb39501cb69579d4c0a1a83abfe163"
+          },
+          {
+            "path": "v1.20.0-reports\\e2e-v120-permissions-refactor.py",
+            "bytes": 10561,
+            "sha256": "6192ec833569f90222f4271eccc933da5823806e0608a77552c0b7b5cb0c1317"
+          },
+          {
+            "path": "v1.20.0-reports\\e2e-v120-output.txt",
+            "bytes": 3965,
+            "sha256": "3f9ed5a1127d46b162c27e424fc71472f9c79654fc83811aa08dee9e37b43367"
+          },
+          {
+            "path": "v1.20.0-reports\\static-check.py",
+            "bytes": 2351,
+            "sha256": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22"
+          },
+          {
+            "path": "v1.20.0-reports\\evidence\\apply-v120.py",
+            "bytes": 9853,
+            "sha256": "f926dd572f5ba799b11845781d727049365c811628ced6089deb75a6460f1de6"
+          },
+          {
+            "path": "v1.20.0-reports\\regression\\regression-smoke-v120.py",
+            "bytes": 12672,
+            "sha256": "afd1189bc471e2d111b7772e2ea2e865785d2a7ec8adda31444bd02292fe0f1d"
+          },
+          {
+            "path": "v1.20.0-reports\\regression\\reg-v119-output.txt",
+            "bytes": 3731,
+            "sha256": "e0a6b9a2a5502be05723fd743ada1b323af20474b8098878aae00200f706ee35"
+          },
+          {
+            "path": "v1.20.0-reports\\regression\\reg-v116-output.txt",
+            "bytes": 3631,
+            "sha256": "8b14da32eb085408f2b61fb6e4ff15ee4532bd5f123de2d75bfb54e9755312cf"
+          },
+          {
+            "path": "v1.20.0-reports\\regression\\reg-edge-output.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.20.0-reports\\regression\\reg-smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.20.0.html": "53bded0c44d3bb2d48ef8e042efe19fe64f7c9516a584d9438945f1577f0f5c8",
+          "readme-（v1.20.0）.md": "d5c2dc332bee6644c2f9b8c42982668304a5b38e092705c3332847bc33bdc6ad",
+          "v1.20.0-reports\\upgrade-plan.md": "2aa6b07f6ea8a536a427e07708359c3b8bed737a22eecf6da9d83852da90fc78",
+          "v1.20.0-reports\\implementation-notes.md": "28a58a0a228a4b52e1ad58848431533d78765beadbabb8b72cd0efba16962ade",
+          "v1.20.0-reports\\verification-report.md": "02e5e4b23974e47a27245ee684f6b522cb40f55a75eb2a304b35cee12b5b9e2e",
+          "v1.20.0-reports\\manifest.json": "55d676d3482ad906e6de64a28727b63301eb39501cb69579d4c0a1a83abfe163",
+          "v1.20.0-reports\\e2e-v120-permissions-refactor.py": "6192ec833569f90222f4271eccc933da5823806e0608a77552c0b7b5cb0c1317",
+          "v1.20.0-reports\\e2e-v120-output.txt": "3f9ed5a1127d46b162c27e424fc71472f9c79654fc83811aa08dee9e37b43367",
+          "v1.20.0-reports\\static-check.py": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22",
+          "v1.20.0-reports\\evidence\\apply-v120.py": "f926dd572f5ba799b11845781d727049365c811628ced6089deb75a6460f1de6",
+          "v1.20.0-reports\\regression\\regression-smoke-v120.py": "afd1189bc471e2d111b7772e2ea2e865785d2a7ec8adda31444bd02292fe0f1d",
+          "v1.20.0-reports\\regression\\reg-v119-output.txt": "e0a6b9a2a5502be05723fd743ada1b323af20474b8098878aae00200f706ee35",
+          "v1.20.0-reports\\regression\\reg-v116-output.txt": "8b14da32eb085408f2b61fb6e4ff15ee4532bd5f123de2d75bfb54e9755312cf",
+          "v1.20.0-reports\\regression\\reg-edge-output.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.20.0-reports\\regression\\reg-smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+        }
+      }
+    },
+    {
+      "triggered_at": "2026-12-06T15:00:57+08:00",
+      "completed_at": "2026-12-06T16:14:46+08:00",
+      "version": "v1.21.0",
+      "title": "加密方式默认改为每文件随机权限密码并增加生成后导出强提示",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.21.0",
+      "trigger_type": "manual_default_random_hint_upgrade",
+      "note": "用户要求“PDF加密方式默认为第四个选项（每文件随机权限密码 random）”。经 interaction.ask 两题澄清：①仅移动默认选中（最小改动+必要文案/测试适配，不做无关重构）；②random 批次生成完成后强提示导出（醒目引导立即复制/导出 CSV，不自动下载）。方案 A（最小补丁+轻提示，选定）：P01 option selected 移动（none 去 selected、random 加 selected）；P02 zh/en 6 条 i18n（modeNone/modeRandom 默认标记 + 新增 security.randomExportHint）；P03 DOM 新增 #randomExportHint；P04 el 缓存；P05 updateRandomPwLink 提示块（n>0 && !state.running，tr 填充 {n}）；P06 版本号 4 处运行值更新。加密模式无 localStorage 持久化（仅 HTML/el 缓存/collect/validate/update/init 引用），改 HTML selected 即对所有新打开生效；initSecurityFields→updateSecurityFields 初始正确显示 #randomPwField。专项 E2E 17/17（首次加载默认 random、random 字段可见、none 未选中、默认生成加密且空密码 decrypt('')=1、生成期不自动下载、完成提示含数量与导出引导、导出按钮 blob 启用、CSV 表头/行数、切 none 隐藏字段、零外链无 pageerror）；v1.20 专项回归 41/41、v1.19 专项 38/38、v1.16 主回归 34/34、边界负向 4/4、冒烟 SMOKE_TEST_PASSED；14 个内联脚本块 node --check 全过、零外部请求；测试输出无密码明文。回归适配（仅 /tmp 副本，不改历史归档）：v1.16 夹具在 run 前显式 select_option 选 none（原“默认不加密”用例）；smoke 副本版本断言更新为 v1.21.0、主流程与 cancel 流程 run 前显式选 none，并将协作式取消注入延迟 300ms→1200ms 以消除当前云主机环境时序竞态（经 v1.20 基线 before-v121.html 对照复现相同最终态，确认非本版本回归，产品取消逻辑未改）。范围控制：未做 bindEvents/onParamChange 拆分等顺延重构；不自动下载密码 CSV（用户明确选择“强提示”而非自动导出）。手动升级，不计入 7 次定时触发，completed_triggers 保持 7，runs 不追加。触发时间说明：本会话 trajectory 未持久化用户消息墙钟时间，triggered_at 以本版本最早可核验工作文件（补丁前基线 before-v121.html，mtime 2026-12-06 15:00:57 +08:00）补录；completed_at 取 F 盘备份 23/23 ALL_MATCH 完成时刻。",
+      "local_backup": {
+        "version": "v1.21.0",
+        "attempted_at": "2026-12-06T16:13:34+08:00",
+        "completed_at": "2026-12-06T16:14:46+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows（PowerShell 7.6.4），按 backup-manifest-v121.json 清单经 Invoke-WebRequest 下载 23 个文件（根目录版本化 HTML 与全角 README，其余 21 个入 v1.21.0-reports 并保留 evidence/regression 子目录），用 Get-FileHash -Algorithm SHA256 与字节数同云端清单逐项比对一致（23/23 OK）；校验报告见 v1.21.0-reports/windows-backup-hashes-v121.txt，清单副本留存 v1.21.0-reports/backup-manifest-v121.json。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.21.0.html",
+            "bytes": 3406958,
+            "sha256": "9c30a5aae1841a233f01d876a8020239fd60fb0caf7c152fbf8aac28182d1f49"
+          },
+          {
+            "path": "readme-（v1.21.0）.md",
+            "bytes": 9138,
+            "sha256": "6da65a152d81e4d0d08f94b640160a28a917a7508e28ab36bfd5c540b08570a1"
+          },
+          {
+            "path": "v1.21.0-reports\\verification-report.md",
+            "bytes": 6017,
+            "sha256": "36a8c45802dc249df92841b9dc71cefd886cca43055f1682cf3e8dae694772db"
+          },
+          {
+            "path": "v1.21.0-reports\\implementation-notes.md",
+            "bytes": 9901,
+            "sha256": "07b02e818bece0273a1f54ad6b946d1b9a735a40a48af216e7b4b2d150a32701"
+          },
+          {
+            "path": "v1.21.0-reports\\upgrade-plan.md",
+            "bytes": 9029,
+            "sha256": "7431ec36d8377535bfd61622e2d9d40c29494ac0747e3d96deed4fb30d3c6ba4"
+          },
+          {
+            "path": "v1.21.0-reports\\manifest.json",
+            "bytes": 1151,
+            "sha256": "132fad3e5825ff36adc3371c8f0e239bc291dccdedb9cfa6f54c1c4e8c74d75e"
+          },
+          {
+            "path": "v1.21.0-reports\\e2e-v121-default-random-hint.py",
+            "bytes": 6813,
+            "sha256": "ae799931dd3b7b860b4f277776857926a9c465167cdf99d29a115d5bc887f898"
+          },
+          {
+            "path": "v1.21.0-reports\\e2e-v121-output.txt",
+            "bytes": 1055,
+            "sha256": "3ed8722ae85fe0b7e01138f39c13ab52bbb27be024fa906dd97e5c80972c9214"
+          },
+          {
+            "path": "v1.21.0-reports\\static-check.py",
+            "bytes": 2351,
+            "sha256": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22"
+          },
+          {
+            "path": "v1.21.0-reports\\static-check-output.txt",
+            "bytes": 534,
+            "sha256": "1d40370d7def39827fcddb998b8a71e50381ebf139df3ef1df1b4e69db355273"
+          },
+          {
+            "path": "v1.21.0-reports\\evidence\\apply-v121.py",
+            "bytes": 6095,
+            "sha256": "bdca49b4344da3900eb03d0cae9522acda3ab0ae2298e81ace61274bf67f928c"
+          },
+          {
+            "path": "v1.21.0-reports\\evidence\\adapt-regression.py",
+            "bytes": 2868,
+            "sha256": "3fff414ca6acd177608db6ddbceece283ee2cfe61fe66e1e9754ea91683cf7e8"
+          },
+          {
+            "path": "v1.21.0-reports\\evidence\\diag-cancel.py",
+            "bytes": 3543,
+            "sha256": "18f215c92efccd5410ecc9465992761cf18e1488acc0504f7631e36ce03be102"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\e2e-v120-permissions-refactor.py",
+            "bytes": 10561,
+            "sha256": "6192ec833569f90222f4271eccc933da5823806e0608a77552c0b7b5cb0c1317"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\e2e-v119-random-owner.py",
+            "bytes": 12854,
+            "sha256": "5d30b013e2ddd2e244edbd4711bdf615862c79ddb73607043136e5034bc2cfee"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\e2e-v116.py",
+            "bytes": 11972,
+            "sha256": "98105c5543fddcab09f08b271083349f995a619d0d08a011a442f644396fb8ca"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\e2e-v116-edge.py",
+            "bytes": 3968,
+            "sha256": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\regression-smoke-v121.py",
+            "bytes": 12792,
+            "sha256": "36c747ef2cfc569be59612facee83e5ca82fd99c76460a5743fa3b5cbcafc8fa"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\reg-v120-output.txt",
+            "bytes": 3965,
+            "sha256": "3f9ed5a1127d46b162c27e424fc71472f9c79654fc83811aa08dee9e37b43367"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\reg-v119-output.txt",
+            "bytes": 3731,
+            "sha256": "e0a6b9a2a5502be05723fd743ada1b323af20474b8098878aae00200f706ee35"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\reg-v116-output.txt",
+            "bytes": 3631,
+            "sha256": "028edfaed33e7ac308494be03aa5133b349028a8b7b473dbdce6e1ec7ad435ee"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\reg-edge-output.txt",
+            "bytes": 598,
+            "sha256": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c"
+          },
+          {
+            "path": "v1.21.0-reports\\regression\\reg-smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.21.0.html": "9c30a5aae1841a233f01d876a8020239fd60fb0caf7c152fbf8aac28182d1f49",
+          "readme-（v1.21.0）.md": "6da65a152d81e4d0d08f94b640160a28a917a7508e28ab36bfd5c540b08570a1",
+          "v1.21.0-reports\\verification-report.md": "36a8c45802dc249df92841b9dc71cefd886cca43055f1682cf3e8dae694772db",
+          "v1.21.0-reports\\implementation-notes.md": "07b02e818bece0273a1f54ad6b946d1b9a735a40a48af216e7b4b2d150a32701",
+          "v1.21.0-reports\\upgrade-plan.md": "7431ec36d8377535bfd61622e2d9d40c29494ac0747e3d96deed4fb30d3c6ba4",
+          "v1.21.0-reports\\manifest.json": "132fad3e5825ff36adc3371c8f0e239bc291dccdedb9cfa6f54c1c4e8c74d75e",
+          "v1.21.0-reports\\e2e-v121-default-random-hint.py": "ae799931dd3b7b860b4f277776857926a9c465167cdf99d29a115d5bc887f898",
+          "v1.21.0-reports\\e2e-v121-output.txt": "3ed8722ae85fe0b7e01138f39c13ab52bbb27be024fa906dd97e5c80972c9214",
+          "v1.21.0-reports\\static-check.py": "5d95217d651205278b6ceeaad17991ed5b0cb81893e5c49d84f922162632ac22",
+          "v1.21.0-reports\\static-check-output.txt": "1d40370d7def39827fcddb998b8a71e50381ebf139df3ef1df1b4e69db355273",
+          "v1.21.0-reports\\evidence\\apply-v121.py": "bdca49b4344da3900eb03d0cae9522acda3ab0ae2298e81ace61274bf67f928c",
+          "v1.21.0-reports\\evidence\\adapt-regression.py": "3fff414ca6acd177608db6ddbceece283ee2cfe61fe66e1e9754ea91683cf7e8",
+          "v1.21.0-reports\\evidence\\diag-cancel.py": "18f215c92efccd5410ecc9465992761cf18e1488acc0504f7631e36ce03be102",
+          "v1.21.0-reports\\regression\\e2e-v120-permissions-refactor.py": "6192ec833569f90222f4271eccc933da5823806e0608a77552c0b7b5cb0c1317",
+          "v1.21.0-reports\\regression\\e2e-v119-random-owner.py": "5d30b013e2ddd2e244edbd4711bdf615862c79ddb73607043136e5034bc2cfee",
+          "v1.21.0-reports\\regression\\e2e-v116.py": "98105c5543fddcab09f08b271083349f995a619d0d08a011a442f644396fb8ca",
+          "v1.21.0-reports\\regression\\e2e-v116-edge.py": "dd4865a691503afa69b89f2cf424a5eabf1b788bad77729fffd63fe81d245b48",
+          "v1.21.0-reports\\regression\\regression-smoke-v121.py": "36c747ef2cfc569be59612facee83e5ca82fd99c76460a5743fa3b5cbcafc8fa",
+          "v1.21.0-reports\\regression\\reg-v120-output.txt": "3f9ed5a1127d46b162c27e424fc71472f9c79654fc83811aa08dee9e37b43367",
+          "v1.21.0-reports\\regression\\reg-v119-output.txt": "e0a6b9a2a5502be05723fd743ada1b323af20474b8098878aae00200f706ee35",
+          "v1.21.0-reports\\regression\\reg-v116-output.txt": "028edfaed33e7ac308494be03aa5133b349028a8b7b473dbdce6e1ec7ad435ee",
+          "v1.21.0-reports\\regression\\reg-edge-output.txt": "734c9ee4e64d41bf6cdfd01f8477962e40f21b42c8f974fbd257e804233d8f4c",
+          "v1.21.0-reports\\regression\\reg-smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "trigger_number": 1,
+      "triggered_at": "2026-11-29T23:07:21+08:00",
+      "completed_at": "2026-11-29T23:19:06+08:00",
+      "version": "v1.9.0",
+      "title": "批量可靠性与操作效率增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.9.0",
+      "selected_schemes": [
+        "失败项一键重试",
+        "批量进度明细",
+        "文件列表搜索与排序",
+        "失败错误复制诊断",
+        "深色模式"
+      ],
+      "note": "第 1 次定时触发；以最新成功版本 v1.8.0 为基线，未回退覆盖手动试运行版本。"
+    },
+    {
+      "trigger_number": 2,
+      "triggered_at": "2026-11-30T23:05:26+08:00",
+      "completed_at": "2026-11-30T23:21:11+08:00",
+      "version": "v1.10.0",
+      "title": "批量控制、结果定位与移动无障碍增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.10.0",
+      "selected_schemes": [
+        "结果列表筛选与关键词搜索",
+        "键盘无障碍与快捷键帮助",
+        "移动端触控与响应式增强",
+        "协作式批量取消",
+        "导入预检与跳过明细"
+      ],
+      "note": "第 2 次定时触发；以最新成功版本 v1.9.0 为基线，候选 10 个并选出最优 5 个组合实施；静态检查与 Playwright 冒烟通过。"
+    },
+    {
+      "trigger_number": 3,
+      "triggered_at": "2026-12-01T23:07:44+08:00",
+      "completed_at": "2026-12-01T23:30:30+08:00",
+      "version": "v1.11.0",
+      "title": "结果选择、冲突策略、运行历史与查看器增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.11.0",
+      "candidate_count": 10,
+      "selected_schemes": [
+        "一键恢复全部本地设置",
+        "结果勾选与选中项 ZIP",
+        "批内输出冲突策略",
+        "本地运行历史",
+        "图片查看器翻页与缩放"
+      ],
+      "local_backup": {
+        "version": "v1.11.0",
+        "attempted_at": "2026-12-01T23:27:30+08:00",
+        "completed_at": "2026-12-01T23:30:00+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载并使用 Get-FileHash 校验；HTML、README 和报告字节数与 SHA-256 均一致。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.11.0.html",
+            "bytes": 3228774,
+            "sha256": "166370e507dcaf5089fc4960ba343c119df38ce2a369117225641fcf32695254"
+          },
+          {
+            "path": "readme-（v1.11.0）.md",
+            "bytes": 10789,
+            "sha256": "c308bc6235bb8224f385c5db4bb1c8807ead110407037a5dca1c80cecae11eae"
+          },
+          {
+            "path": "v1.11.0-reports/verification-report.md",
+            "bytes": 5854,
+            "sha256": "b97ded7e188271d90f2a852e059cb56f6a9acbc58916af015fa1f09dc26939d4"
+          },
+          {
+            "path": "v1.11.0-reports/implementation-notes.md",
+            "bytes": 6704,
+            "sha256": "a867dae367efd3f6fa65798ad169edfb03b1e5d9132c923166d8710ee0de1480"
+          },
+          {
+            "path": "v1.11.0-reports/smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.11.0-reports/regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.11.0.html": "166370e507dcaf5089fc4960ba343c119df38ce2a369117225641fcf32695254",
+          "readme-（v1.11.0）.md": "c308bc6235bb8224f385c5db4bb1c8807ead110407037a5dca1c80cecae11eae",
+          "v1.11.0-reports/verification-report.md": "b97ded7e188271d90f2a852e059cb56f6a9acbc58916af015fa1f09dc26939d4",
+          "v1.11.0-reports/implementation-notes.md": "a867dae367efd3f6fa65798ad169edfb03b1e5d9132c923166d8710ee0de1480",
+          "v1.11.0-reports/smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.11.0-reports/regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+        }
+      },
+      "note": "第 3 次定时触发；以最新成功版本 v1.10.0 为基线，候选 10 个并选出最优 5 个组合实施；专项冒烟、v1.10 回归和静态检查均通过；本地 F 盘备份已校验成功。"
+    },
+    {
+      "trigger_number": 4,
+      "triggered_at": "2026-12-02T23:06:46+08:00",
+      "completed_at": "2026-12-02T23:27:26+08:00",
+      "version": "v1.12.0",
+      "title": "队列控制、预检透明与结果回看增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.12.0",
+      "candidate_count": 11,
+      "selected_schemes": [
+        "文件队列手动上移/下移排序",
+        "批量暂停/继续（文件边界安全暂停）",
+        "处理前队列体检摘要",
+        "结果详情弹窗",
+        "应用内输出 PDF 预览器"
+      ],
+      "local_backup": {
+        "version": "v1.12.0",
+        "attempted_at": "2026-12-02T23:26:15+08:00",
+        "completed_at": "2026-12-02T23:27:26+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载；HTML、README 和报告均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 比对一致。首次下载的验证报告因补充备份记录产生哈希差异，按规则保留为 verification-report.md，最终版另存为 verification-report_retry.md。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.12.0.html",
+            "bytes": 3257844,
+            "sha256": "72220a8dd0786266cb58a4ac7be21bfd7300647ad727a5d39518cdfca0d26328"
+          },
+          {
+            "path": "readme-（v1.12.0）.md",
+            "bytes": 9225,
+            "sha256": "eff741b65fb6368c617a5856388beba40041a3f46f2d076eb3728dfa7e641e5b"
+          },
+          {
+            "path": "v1.12.0-reports/verification-report.md",
+            "bytes": 4628,
+            "sha256": "13c67f169f141618190b18bb0f811a31727ce36cf302a0081d8228893969a619"
+          },
+          {
+            "path": "v1.12.0-reports/verification-report_retry.md",
+            "bytes": 5803,
+            "sha256": "1682272ba914fbce06bee6e8fa74bbc901609ca8bc8b9857acc0f29d1ce6791b"
+          },
+          {
+            "path": "v1.12.0-reports/implementation-notes.md",
+            "bytes": 8056,
+            "sha256": "40a1fa86ad35e4bb2c03c19dcc466cb7fee39860419b9e5145ee2fa62ebc88d7"
+          },
+          {
+            "path": "v1.12.0-reports/smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.12.0-reports/regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.12.0-reports/manifest.json",
+            "bytes": 1224,
+            "sha256": "6754b85af1bcdfad4132c84ebe85421ec8944a10d50cdf64f25bc92141f97c08"
+          },
+          {
+            "path": "v1.12.0-reports/upgrade-plan.md",
+            "bytes": 11696,
+            "sha256": "2c79cf1ab2277afc466f3e308f9dde52daf12f36b5027fac84b7e8f20bd634f0"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.12.0.html": "72220a8dd0786266cb58a4ac7be21bfd7300647ad727a5d39518cdfca0d26328",
+          "readme-（v1.12.0）.md": "eff741b65fb6368c617a5856388beba40041a3f46f2d076eb3728dfa7e641e5b",
+          "v1.12.0-reports/verification-report.md": "13c67f169f141618190b18bb0f811a31727ce36cf302a0081d8228893969a619",
+          "v1.12.0-reports/verification-report_retry.md": "1682272ba914fbce06bee6e8fa74bbc901609ca8bc8b9857acc0f29d1ce6791b",
+          "v1.12.0-reports/implementation-notes.md": "40a1fa86ad35e4bb2c03c19dcc466cb7fee39860419b9e5145ee2fa62ebc88d7",
+          "v1.12.0-reports/smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.12.0-reports/regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.12.0-reports/manifest.json": "6754b85af1bcdfad4132c84ebe85421ec8944a10d50cdf64f25bc92141f97c08",
+          "v1.12.0-reports/upgrade-plan.md": "2c79cf1ab2277afc466f3e308f9dde52daf12f36b5027fac84b7e8f20bd634f0"
+        }
+      },
+      "note": "第 4 次定时触发；专项 Playwright 冒烟与 v1.11.0 回归冒烟均通过。未生成一周总结，第 7 次触发后再汇总。"
+    },
+    {
+      "trigger_number": 5,
+      "triggered_at": "2026-12-03T23:06:54+08:00",
+      "completed_at": "2026-12-03T23:28:44+08:00",
+      "version": "v1.13.0",
+      "title": "命名预检、多页预览与健壮性增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.13.0",
+      "candidate_count": 11,
+      "selected_schemes": [
+        "逐文件输出命名预览与冲突预检",
+        "弹窗统一焦点陷阱与 aria-live 增强",
+        "结果 CSV 字段增强",
+        "Blob URL 生命周期清理",
+        "水印预览多页选择与缩放"
+      ],
+      "local_backup": {
+        "version": "v1.13.0",
+        "attempted_at": "2026-12-03T23:26:00+08:00",
+        "completed_at": "2026-12-03T23:28:44+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载并使用 Get-FileHash -Algorithm SHA256 校验；HTML 与首次 README 哈希一致。首次下载的 README、验证报告和实施记录因补充备份记录产生哈希差异，按冲突保护规则保留首次文件，最终版另存为 _retry 文件并再次校验一致。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.13.0.html",
+            "bytes": 3277389,
+            "sha256": "1063c7fca9b40b745d720a18d22888df8c977b198f009cf2b755067014af1d1d"
+          },
+          {
+            "path": "readme-（v1.13.0）.md",
+            "bytes": 6893,
+            "sha256": "6ae2d3a6349de3b4b8fb0d39fca95f0da27252f35248a604de02a9dbe40b0ac3"
+          },
+          {
+            "path": "readme-（v1.13.0）_retry.md",
+            "bytes": 7710,
+            "sha256": "f035487ce0f5b96d8e024ac25002617b6374b76677d7ccf011f3754935e532b9"
+          },
+          {
+            "path": "v1.13.0-reports/verification-report.md",
+            "bytes": 4702,
+            "sha256": "8d6c4241dd7baa12729294d7b69711f7c7dfe7f98970fca3dacb3f157fdd3ae1"
+          },
+          {
+            "path": "v1.13.0-reports/verification-report_retry.md",
+            "bytes": 6294,
+            "sha256": "b897fe4a8205e16888d384646cfd19029d21bc8f5f57abcdc5723601354e1c9e"
+          },
+          {
+            "path": "v1.13.0-reports/implementation-notes.md",
+            "bytes": 8059,
+            "sha256": "8011e258f88fa8838081d1655666ed11b6448257238fe1f350038243695f5c28"
+          },
+          {
+            "path": "v1.13.0-reports/implementation-notes_retry.md",
+            "bytes": 8238,
+            "sha256": "4a45c278477f57ba6e52508d2a377ce5d82af108bca6d8365ea9b2c605298545"
+          },
+          {
+            "path": "v1.13.0-reports/smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.13.0-reports/regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.13.0-reports/static-check-output.txt",
+            "bytes": 136,
+            "sha256": "eef7a968f3467d796877e7c12d21996b84b42a08335109a65d61bfed2ee31769"
+          },
+          {
+            "path": "v1.13.0-reports/manifest.json",
+            "bytes": 1537,
+            "sha256": "cc753b739674753f4de3a42d059aada476c599c6ad7b201b170e1231869737fc"
+          },
+          {
+            "path": "v1.13.0-reports/upgrade-plan.md",
+            "bytes": 11783,
+            "sha256": "c33c7d938f217630f7f06e29f6ce160bf16cce25172373d94adbbb9d5a4e7366"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.13.0.html": "1063c7fca9b40b745d720a18d22888df8c977b198f009cf2b755067014af1d1d",
+          "readme-（v1.13.0）.md": "6ae2d3a6349de3b4b8fb0d39fca95f0da27252f35248a604de02a9dbe40b0ac3",
+          "readme-（v1.13.0）_retry.md": "f035487ce0f5b96d8e024ac25002617b6374b76677d7ccf011f3754935e532b9",
+          "v1.13.0-reports/verification-report.md": "8d6c4241dd7baa12729294d7b69711f7c7dfe7f98970fca3dacb3f157fdd3ae1",
+          "v1.13.0-reports/verification-report_retry.md": "b897fe4a8205e16888d384646cfd19029d21bc8f5f57abcdc5723601354e1c9e",
+          "v1.13.0-reports/implementation-notes.md": "8011e258f88fa8838081d1655666ed11b6448257238fe1f350038243695f5c28",
+          "v1.13.0-reports/implementation-notes_retry.md": "4a45c278477f57ba6e52508d2a377ce5d82af108bca6d8365ea9b2c605298545",
+          "v1.13.0-reports/smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.13.0-reports/regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.13.0-reports/static-check-output.txt": "eef7a968f3467d796877e7c12d21996b84b42a08335109a65d61bfed2ee31769",
+          "v1.13.0-reports/manifest.json": "cc753b739674753f4de3a42d059aada476c599c6ad7b201b170e1231869737fc",
+          "v1.13.0-reports/upgrade-plan.md": "c33c7d938f217630f7f06e29f6ce160bf16cce25172373d94adbbb9d5a4e7366"
+        }
+      },
+      "note": "第 5 次定时触发；以最新成功版本 v1.12.0 为基线，候选 11 个并选出最优 5 个组合实施；静态检查、专项 Playwright 冒烟和 v1.12.0 回归冒烟均通过。未生成一周总结，第 7 次触发后再汇总。"
+    },
+    {
+      "trigger_number": 6,
+      "triggered_at": "2026-12-04T23:05:11+08:00",
+      "completed_at": "2026-12-04T23:28:54+08:00",
+      "version": "v1.14.0",
+      "title": "历史统计、进度ETA、ZIP扁平化、拖拽排序与勾选生成",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.14.0",
+      "candidate_count": 11,
+      "selected_schemes": [
+        "本地运行历史统计仪表盘",
+        "批量进度 ETA 与处理速率",
+        "ZIP 扁平化目录选项",
+        "文件队列拖拽排序",
+        "输入队列勾选与仅处理选中文件"
+      ],
+      "local_backup": {
+        "version": "v1.14.0",
+        "attempted_at": "2026-12-04T23:24:56+08:00",
+        "completed_at": "2026-12-04T23:26:09+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载；HTML、README、报告、manifest 和方案均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 比对一致。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.14.0.html",
+            "bytes": 3291852,
+            "sha256": "cf9d6fef6bc0e0c466707211a2c891570827913a7fad586c67010566af2c3edd"
+          },
+          {
+            "path": "readme-（v1.14.0）.md",
+            "bytes": 10945,
+            "sha256": "3c3478ebd6ae7d2d6c9a110eb24e5bdc284e14e94c7d483569f5512efc86e769"
+          },
+          {
+            "path": "v1.14.0-reports/verification-report.md",
+            "bytes": 5876,
+            "sha256": "7f4038383af10dbb7327366c7fc75b3f3fefb83cc69460e27e66550818126662"
+          },
+          {
+            "path": "v1.14.0-reports/implementation-notes.md",
+            "bytes": 8324,
+            "sha256": "6d16204fa932f8b63836666d0db80ceec0b76cf42c053c92b9b9b3d04a116273"
+          },
+          {
+            "path": "v1.14.0-reports/smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.14.0-reports/regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.14.0-reports/static-check-output.txt",
+            "bytes": 465,
+            "sha256": "625091cdeefaacf3ea91d8a7e2de0c39f091d96ad3d51422931e804486f46b93"
+          },
+          {
+            "path": "v1.14.0-reports/manifest.json",
+            "bytes": 1519,
+            "sha256": "83a0bc129e931b69181c727a063d598bfd5feb2c14ff25011ac8cbdfc9b366f6"
+          },
+          {
+            "path": "v1.14.0-reports/upgrade-plan.md",
+            "bytes": 12567,
+            "sha256": "8c202aa21523618e342b87a86af811d4efaf2c45ecf5a30ef1d2909e354c6322"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.14.0.html": "cf9d6fef6bc0e0c466707211a2c891570827913a7fad586c67010566af2c3edd",
+          "readme-（v1.14.0）.md": "3c3478ebd6ae7d2d6c9a110eb24e5bdc284e14e94c7d483569f5512efc86e769",
+          "v1.14.0-reports/verification-report.md": "7f4038383af10dbb7327366c7fc75b3f3fefb83cc69460e27e66550818126662",
+          "v1.14.0-reports/implementation-notes.md": "6d16204fa932f8b63836666d0db80ceec0b76cf42c053c92b9b9b3d04a116273",
+          "v1.14.0-reports/smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.14.0-reports/regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.14.0-reports/static-check-output.txt": "625091cdeefaacf3ea91d8a7e2de0c39f091d96ad3d51422931e804486f46b93",
+          "v1.14.0-reports/manifest.json": "83a0bc129e931b69181c727a063d598bfd5feb2c14ff25011ac8cbdfc9b366f6",
+          "v1.14.0-reports/upgrade-plan.md": "8c202aa21523618e342b87a86af811d4efaf2c45ecf5a30ef1d2909e354c6322"
+        }
+      },
+      "note": "第 6 次定时触发；以最新成功版本 v1.13.0 为基线，候选 11 个并选出最优 5 个组合实施；静态检查、专项 Playwright 冒烟和 v1.13.0 回归冒烟均通过。未生成一周总结，第 7 次触发后再汇总。"
+    },
+    {
+      "trigger_number": 7,
+      "triggered_at": "2026-12-05T23:04:57+08:00",
+      "completed_at": "2026-12-05T23:25:22+08:00",
+      "version": "v1.15.0",
+      "title": "ZIP清单、键盘排序、失败自动重试、完成通知与重复内容指纹",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.15.0",
+      "candidate_count": 11,
+      "selected_schemes": [
+        "ZIP 输出清单 manifest.json",
+        "文件队列键盘排序 Alt+↑/↓",
+        "失败自动重试与指数退避",
+        "完成后本地通知",
+        "重复文件内容指纹 SHA-256 检测"
+      ],
+      "local_backup": {
+        "version": "v1.15.0",
+        "attempted_at": "2026-12-05T23:21:00+08:00",
+        "completed_at": "2026-12-05T23:29:57+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档后切换本地 Windows，通过 Invoke-WebRequest 下载；HTML、README、报告、manifest、方案和测试资产均使用 Get-FileHash -Algorithm SHA256 与云端 sha256sum 比对一致。最终 README 和验证报告在首次下载后补充备份状态，云端哈希变化，按冲突保护规则保留旧副本并将最终文件另存为 _retry 文件。",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.15.0.html",
+            "bytes": 3305849,
+            "sha256": "a1e1ab6ddb5905d692c637d5a1c2a0380d35feb5e7cdaf307022a09c51aa6da6"
+          },
+          {
+            "path": "readme-（v1.15.0）_retry-20261205232910.md",
+            "bytes": 9939,
+            "sha256": "1d7efdb73039d24f0b07c5f22b8d7ce704538f9415c9c01d08e306fc0d70dbc9"
+          },
+          {
+            "path": "v1.15.0-reports\\verification-report_retry-20261205232911.md",
+            "bytes": 6452,
+            "sha256": "6a06f7963f6243473af76894289d264ceb25028388d3074a0fa9c7c570cae2b6"
+          },
+          {
+            "path": "v1.15.0-reports\\implementation-notes.md",
+            "bytes": 8129,
+            "sha256": "44306112072d2d0b53f78a9b9a4f9d4d8b0c55f63e8e389ec6825443e9cc3669"
+          },
+          {
+            "path": "v1.15.0-reports\\manifest.json",
+            "bytes": 1168,
+            "sha256": "5855dce5a9a51210809d8038883d3fe0239a5e7965c4389d4fbc7eb9ae611287"
+          },
+          {
+            "path": "v1.15.0-reports\\upgrade-plan.md",
+            "bytes": 10813,
+            "sha256": "ec054346c1e674da6e2d0408108dc6de26dc67b457c6365ca48d161eda4adf3e"
+          },
+          {
+            "path": "v1.15.0-reports\\smoke_test.py",
+            "bytes": 11476,
+            "sha256": "a335e3cb471e5be350d924ea5125b8816c7615fc19a20f57f728021eb5748117"
+          },
+          {
+            "path": "v1.15.0-reports\\regression-smoke_test.py",
+            "bytes": 12631,
+            "sha256": "e790016ebf78c5cbe311b8d87018a5d799d7ff794029a0b71ac273db2d4e70c3"
+          },
+          {
+            "path": "v1.15.0-reports\\smoke-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.15.0-reports\\regression-output.txt",
+            "bytes": 18,
+            "sha256": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0"
+          },
+          {
+            "path": "v1.15.0-reports\\static-check-output.txt",
+            "bytes": 153,
+            "sha256": "5723c60d36cee342389ed2c5dbd8c8c2f8ae3d68f0787a18d9a374c1df2b1010"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.15.0.html": "a1e1ab6ddb5905d692c637d5a1c2a0380d35feb5e7cdaf307022a09c51aa6da6",
+          "readme-（v1.15.0）_retry-20261205232910.md": "1d7efdb73039d24f0b07c5f22b8d7ce704538f9415c9c01d08e306fc0d70dbc9",
+          "v1.15.0-reports\\verification-report_retry-20261205232911.md": "6a06f7963f6243473af76894289d264ceb25028388d3074a0fa9c7c570cae2b6",
+          "v1.15.0-reports\\implementation-notes.md": "44306112072d2d0b53f78a9b9a4f9d4d8b0c55f63e8e389ec6825443e9cc3669",
+          "v1.15.0-reports\\manifest.json": "5855dce5a9a51210809d8038883d3fe0239a5e7965c4389d4fbc7eb9ae611287",
+          "v1.15.0-reports\\upgrade-plan.md": "ec054346c1e674da6e2d0408108dc6de26dc67b457c6365ca48d161eda4adf3e",
+          "v1.15.0-reports\\smoke_test.py": "a335e3cb471e5be350d924ea5125b8816c7615fc19a20f57f728021eb5748117",
+          "v1.15.0-reports\\regression-smoke_test.py": "e790016ebf78c5cbe311b8d87018a5d799d7ff794029a0b71ac273db2d4e70c3",
+          "v1.15.0-reports\\smoke-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.15.0-reports\\regression-output.txt": "e69fd31251079d01f18cc667c3a127cdb2dfb4d54df084943c9d6ef29abc77a0",
+          "v1.15.0-reports\\static-check-output.txt": "5723c60d36cee342389ed2c5dbd8c8c2f8ae3d68f0787a18d9a374c1df2b1010"
+        },
+        "conflict_handling": {
+          "retained_readme_initial": "readme-（v1.15.0）.md",
+          "readme_initial_sha256": "3b1cbc8996d717c4acf40f434863aa3bb885ce637ca76ea302286ba92cba7d4f",
+          "final_readme": "readme-（v1.15.0）_retry-20261205232910.md",
+          "final_readme_sha256": "1d7efdb73039d24f0b07c5f22b8d7ce704538f9415c9c01d08e306fc0d70dbc9",
+          "retained_report_initial": "v1.15.0-reports\\verification-report.md",
+          "report_initial_sha256": "174bafbdac937d47cf1a7beb9a1c27694a0f7bd1fd2fe22c057a51a5211620a0",
+          "retained_report_first_retry": "v1.15.0-reports\\verification-report_retry-20261205232434.md",
+          "report_first_retry_sha256": "719e047fe4dd9272cbcb985aa40f25685b3762d0ab47c30c58fd45299b9272ef",
+          "final_report": "v1.15.0-reports\\verification-report_retry-20261205232911.md",
+          "final_report_sha256": "6a06f7963f6243473af76894289d264ceb25028388d3074a0fa9c7c570cae2b6",
+          "note": "未覆盖旧文件；最终 README 与验证报告以最新 _retry 文件为准。"
+        }
+      },
+      "note": "第 7 次定时触发，也是计划内最后一次；以最新成功版本 v1.14.0 为基线，候选 11 个并选出最优 5 个组合实施；静态检查、专项 Playwright 冒烟和 v1.14.0 回归冒烟均通过。已生成全角括号版本 README、Windows F 盘备份和一周升级总结。"
+    },
+    {
+      "trigger_number": 8,
+      "cycle": 2,
+      "cycle_local": 1,
+      "triggered_at": "2026-12-06T23:06:00+08:00",
+      "completed_at": "2026-12-06T23:44:33+08:00",
+      "version": "v1.22.0",
+      "title": "水印布局与占位符多行、生成离开保护、表单ARIA、队列键盘增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.22.0",
+      "candidate_count": 11,
+      "selected_schemes": [
+        "G 水印布局平铺/居中单条",
+        "K 水印占位符与多行（{date}/{time}/{index}/{original}/{name}）",
+        "O 生成进行中 beforeunload 离开保护",
+        "R 表单校验错误 aria-invalid/describedby 联动",
+        "S 文件队列 Delete 移除与 Ctrl/⌘+A 全选"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外链）",
+        "special_e2e": "23/23 PASS",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41"
+        }
+      },
+      "local_backup": {
+        "version": "v1.22.0",
+        "attempted_at": "2026-12-06T23:46:24+08:00",
+        "completed_at": "2026-12-06T23:47:42+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与 README 均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致，报告类文件下载完整并记录哈希。F 盘此前无 v1.22.0 文件，无哈希冲突、未产生 _retry 副本。本地备份为副本，回滚优先使用云端版本目录或版本化 HTML。",
+        "sha256": "a9ec0f056e418d497817e0d2ea5e7ffe077381dcd33c82f81e5c2ba3bada11d6",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.22.0.html",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.22.0.html",
+            "status": "success",
+            "sha256": "A9EC0F056E418D497817E0D2EA5E7FFE077381DCD33C82F81E5C2BA3BADA11D6",
+            "bytes": 3415516,
+            "verified_against_cloud": true
+          },
+          {
+            "path": "readme-（v1.22.0）.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.22.0）.md",
+            "status": "success",
+            "sha256": "F779CEDC693715B17CD968B8D80EAE0ED04E70B455F8548F86995EA05515C5E4",
+            "bytes": 9392,
+            "verified_against_cloud": true
+          },
+          {
+            "path": "v1.22.0-reports/verification-report.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.22.0-reports\\verification-report.md",
+            "status": "success_downloaded",
+            "sha256": "171552BCAE02FF466C71AD3F02ED5531144D18E3832DFEE6481967A33F349D17",
+            "bytes": 7226,
+            "verified_against_cloud": false
+          },
+          {
+            "path": "v1.22.0-reports/implementation-notes.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.22.0-reports\\implementation-notes.md",
+            "status": "success_downloaded",
+            "sha256": "EAB5FD30781BA76A0278FC05EC6AA5E48E3BA7F1EEFB83D407C696756C9175DE",
+            "bytes": 11253,
+            "verified_against_cloud": false
+          },
+          {
+            "path": "v1.22.0-reports/manifest.json",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.22.0-reports\\manifest.json",
+            "status": "success_downloaded",
+            "sha256": "7F9AF90152435C09D0916F3F5946852DA0E921210FF1C5147D3F906E85705E7B",
+            "bytes": 1169,
+            "verified_against_cloud": false
+          }
+        ]
+      }
+    },
+    {
+      "trigger_number": 9,
+      "cycle": 2,
+      "cycle_local": 2,
+      "triggered_at": "2026-12-07T23:06:00+08:00",
+      "completed_at": "2026-12-07T23:42:18+08:00",
+      "version": "v1.23.0",
+      "title": "结果排序与队列去重、水印命名录入效率、结果区无障碍增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.23.0",
+      "candidate_count": 12,
+      "selected_schemes": [
+        "A 结果列表6种排序+筛选统计联动（localStorage 持久化）",
+        "E 水印/命名占位符点击插入助手",
+        "C 结果区无障碍（勾选 aria-label/list 语义/live）",
+        "G 水印角度快捷预设 0/45/-45/90°",
+        "F 体检重复内容一键去重勾选（仅改勾选，不删文件）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外链，select=11，版本标识5处）",
+        "special_e2e": "23/23 PASS",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41"
+        }
+      },
+      "local_backup": {
+        "version": "v1.23.0",
+        "attempted_at": "2026-12-07T23:37:18+08:00",
+        "completed_at": "2026-12-07T23:42:18+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与 README 均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致，报告类文件下载完整（Windows 端未对报告单独跑哈希，故 verified_against_cloud=false，其 sha256/字节取自云端版本目录）。F 盘此前无 v1.23.0 文件，无哈希冲突、未产生 _retry 副本。本地备份为副本，回滚优先使用云端版本目录或版本化 HTML。",
+        "sha256": "fbf2128731fe988536ebf20d0a91c80f8ebe94c7f10ee27e728fd1effa86d245",
+        "files": [
+          {
+            "path": "pdf-watermark-tool_v1.23.0.html",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.23.0.html",
+            "status": "success",
+            "sha256": "FBF2128731FE988536EBF20D0A91C80F8EBE94C7F10EE27E728FD1EFFA86D245",
+            "bytes": 3428838,
+            "verified_against_cloud": true
+          },
+          {
+            "path": "readme-（v1.23.0）.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.23.0）.md",
+            "status": "success",
+            "sha256": "9DE74AD9DAE3BAB8455A557B1FB7727A5411F6BD3730A9E22EFBF830A74A9042",
+            "bytes": 11745,
+            "verified_against_cloud": true
+          },
+          {
+            "path": "v1.23.0-reports/verification-report.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.23.0-reports\\verification-report.md",
+            "status": "success_downloaded",
+            "sha256": "5E358BFFB4755F771727DA557329DF497E35E44EA829FF7FAB670CAF4AC4AF9C",
+            "bytes": 10338,
+            "verified_against_cloud": false
+          },
+          {
+            "path": "v1.23.0-reports/implementation-notes.md",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.23.0-reports\\implementation-notes.md",
+            "status": "success_downloaded",
+            "sha256": "FE9ED031B71D1572D8031A8905E9FE324420DF9BD5EE0AF41B04685DB4484AD5",
+            "bytes": 11168,
+            "verified_against_cloud": false
+          },
+          {
+            "path": "v1.23.0-reports/manifest.json",
+            "local_path": "F:\\我的小程序\\pdf-watermark-tool\\v1.23.0-reports\\manifest.json",
+            "status": "success_downloaded",
+            "sha256": "E4E243DA6E918AB82CA4F7F1F548B6D650FAFDB2AF1C970DB922F7FF51B48374",
+            "bytes": 1166,
+            "verified_against_cloud": false
+          }
+        ]
+      }
+    },
+    {
+      "trigger_number": 10,
+      "cycle": 2,
+      "cycle_local": 3,
+      "triggered_at": "2026-12-08T23:00:00+08:00",
+      "completed_at": "2026-12-09T00:13:38+08:00",
+      "version": "v1.24.0",
+      "title": "PDF页面范围与输出元数据、体检可定位与全局异常兜底、ZIP条目排序增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.24.0",
+      "candidate_count": 10,
+      "selected_schemes": [
+        "M 输出PDF元数据自定义+Producer清理（89）",
+        "P PDF页面范围选择 1-3,5 越界友好失败（89）",
+        "I 体检重复文案修正+点击定位队列行 不删文件（88）",
+        "U 全局未捕获异常兜底+脱敏诊断（84）",
+        "Z ZIP条目名称排序 manifest固定末尾（80）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外部 http(s) 引用，68 符号齐全，v1.24.0 9 处/残留 v1.23.0 仅 1 处 CSS 历史注释）",
+        "special_e2e": "32/32 PASS（V3/P6/M6/I5/U5/Z7）",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41"
+        }
+      },
+      "local_backup": {
+        "version": "v1.24.0",
+        "attempted_at": "2026-12-09T00:10:28+08:00",
+        "completed_at": "2026-12-09T00:12:02+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与 README 均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致，报告类文件下载完整并置于 v1.24.0-reports 子目录。本地备份为副本，回滚优先使用云端版本目录或版本化 HTML。",
+        "files": [
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.24.0.html",
+            "bytes": 3452077,
+            "sha256": "47b79fb944efe554c92e3fa2f0dc4184aac79049f3b1fe4e701e3259e745f15a"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.24.0）.md",
+            "bytes": 13952,
+            "sha256": "6a083d4a933521902eadd3a3786ef60643e5e4ed763a97f124c7ca638d4debf5"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.24.0-reports\\verification-report.md",
+            "bytes": 8542
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.24.0-reports\\implementation-notes.md",
+            "bytes": 15101
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.24.0-reports\\manifest.json",
+            "bytes": 1272
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.24.0.html": "47b79fb944efe554c92e3fa2f0dc4184aac79049f3b1fe4e701e3259e745f15a",
+          "readme-（v1.24.0）.md": "6a083d4a933521902eadd3a3786ef60643e5e4ed763a97f124c7ca638d4debf5"
+        }
+      }
+    },
+    {
+      "trigger_number": 11,
+      "cycle": 2,
+      "cycle_local": 4,
+      "triggered_at": "2026-12-09T23:00:00+08:00",
+      "completed_at": "2026-12-09T23:41:57+08:00",
+      "version": "v1.25.0",
+      "title": "NAS受限环境加密降级与取文件引导、批次失败汇总、移动拍照导入、i18n门禁增强包",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.25.0",
+      "candidate_count": 12,
+      "selected_schemes": [
+        "A 非安全上下文加密自动降级+前置可读提示（94）",
+        "Z NAS/SMB/File Station 取文件前端引导（91）",
+        "Y zh/en i18n 键一致性与引用完整性静态门禁（88）",
+        "C 批次失败分类汇总+一键复制全部诊断（85）",
+        "S 手机拍照/相册快捷导入（84）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外部 http(s) 引用，42 符号齐全，v1.25.0 11 处/残留 v1.24.0 0、v1.23.0 仅 1 处 CSS 历史注释；i18n zh=en=472 键、384 引用 missing=0，preflight. 动态前缀白名单+6 键支撑）",
+        "special_e2e": "31/31 PASS（V3/A1 3/A2 6/Z5/C5/S4/Y5）",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41",
+          "v124": "32/32"
+        }
+      },
+      "local_backup": {
+        "version": "v1.25.0",
+        "attempted_at": "2026-12-09T23:41:57+08:00",
+        "completed_at": "2026-12-09T23:41:57+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与全角 README 及 3 份报告均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致（5/5 downloaded_verified），报告类文件置于 v1.25.0-reports 子目录。本地备份为副本，回滚优先使用云端版本目录、根目录版本化 HTML 或 F 盘对应版本 HTML。",
+        "files": [
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.25.0.html",
+            "bytes": 3464748,
+            "sha256": "7583c137a0dfc2def72896268980a983855e8f04e380424928ad19e7ba9f18bb"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.25.0）.md",
+            "bytes": 10462,
+            "sha256": "68756109cbf11497c7d83128c3f093504226d94e87beb609a136f0a58160078e"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.25.0-reports\\verification-report.md",
+            "bytes": 9207,
+            "sha256": "44c14be206bca36152cf1e07b7da22a208b9511b472a0cdd92f5564c72fe0646"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.25.0-reports\\implementation-notes.md",
+            "bytes": 11367,
+            "sha256": "d42a92e581191c53c090db4a02d822acd684e85863e069e2caf64c5b24c420ea"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.25.0-reports\\manifest.json",
+            "bytes": 1181,
+            "sha256": "9b047d0e0827036a05ccd27727d8fef7a112b386dc6b45070f9fe779f4958bee"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.25.0.html": "7583c137a0dfc2def72896268980a983855e8f04e380424928ad19e7ba9f18bb",
+          "readme-（v1.25.0）.md": "68756109cbf11497c7d83128c3f093504226d94e87beb609a136f0a58160078e"
+        },
+        "cloud_readme_final_sha256": "7e4981820cc430a40d10694cc7c4c7151ac6027e01ac6661a65d070599e10e3c",
+        "readme_snapshot_note": "F 盘 readme-（v1.25.0）.md 为下载校验时点快照（sha256 68756109cbf11497c7d83128c3f093504226d94e87beb609a136f0a58160078e，10462 字节，与下载时云端字节一致、Get-FileHash 校验通过）；云端版本 README 在备份哈希校验通过后回填 local_backup.status=success，回填后云端最终 README sha256 见 cloud_readme_final_sha256；按“同版本哈希不一致不得覆盖”规则未回写 F 盘，F 盘副本不替代云端 upgrade-versions/versions/v1.25.0 归档。"
+      }
+    },
+    {
+      "trigger_number": 12,
+      "cycle": 2,
+      "cycle_local": 5,
+      "triggered_at": "2026-12-10T23:00:00+08:00",
+      "completed_at": "2026-12-10T23:47:02+08:00",
+      "version": "v1.26.0",
+      "title": "手动重试接入自动重试、浏览器环境自检面板、运行历史JSON导出导入、生成期屏幕常亮、结果详情前后导航",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.26.0",
+      "candidate_count": 14,
+      "selected_schemes": [
+        "C 手动重试失败项接入自动重试（92）",
+        "E 浏览器运行环境自检面板（89）",
+        "B 运行历史 JSON 导出/导入备份（88）",
+        "S 生成期间屏幕常亮 Wake Lock（84）",
+        "W 结果详情上一条/下一条导航（83）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外部 http(s) 引用，77 符号齐全，v1.26.0 13 处/残留 v1.25.0 0、v1.23.0 仅 1 处 CSS 历史注释；i18n zh=en=517 键、429 引用 missing=0，preflight. 动态前缀白名单+6 键支撑）",
+        "special_e2e": "39/39 PASS（V3/C4/B8/S4/E7/W7/Y4）",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41",
+          "v124": "32/32",
+          "v125": "31/31"
+        }
+      },
+      "local_backup": {
+        "version": "v1.26.0",
+        "attempted_at": "2026-12-10T23:47:02+08:00",
+        "completed_at": "2026-12-10T23:47:02+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与全角 README 及 3 份报告均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致（5/5 downloaded_verified），报告类文件置于 v1.26.0-reports 子目录。本地备份为副本，回滚优先使用云端版本目录、根目录版本化 HTML 或 F 盘对应版本 HTML。",
+        "files": [
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.26.0.html",
+            "bytes": 3488595,
+            "sha256": "640264ab538a68fbd1abafc0f71ad734d1d787e7a313b0cd991a93bc19c0af23"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.26.0）.md",
+            "bytes": 12596,
+            "sha256": "dae0b409900da14e32d7afa334dbe281a1ee068f782f9e52cd2b8ba344437645"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.26.0-reports\\verification-report.md",
+            "bytes": 7960,
+            "sha256": "528a7a3feb52247b25e97f9b229fe118300ecc90fba0c93b9ee710e10fb4657d"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.26.0-reports\\implementation-notes.md",
+            "bytes": 13141,
+            "sha256": "47b8e6fc325c9ad351baf81dd3434319d1819258a331113872a198a55e653b17"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.26.0-reports\\manifest.json",
+            "bytes": 1210,
+            "sha256": "294265694b6b0975089f22b6ec75a66d822007cc4afe9e6593b8b8bfcca979c3"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.26.0.html": "640264ab538a68fbd1abafc0f71ad734d1d787e7a313b0cd991a93bc19c0af23",
+          "readme-（v1.26.0）.md": "dae0b409900da14e32d7afa334dbe281a1ee068f782f9e52cd2b8ba344437645"
+        },
+        "cloud_readme_final_sha256": "8ccd2bfaa3a902982edad7540581584fa40f9c084292205ec716b01f37981a55",
+        "readme_snapshot_note": "F 盘 readme-（v1.26.0）.md 为下载校验时点快照（sha256 dae0b409900da14e32d7afa334dbe281a1ee068f782f9e52cd2b8ba344437645，12596 字节，与下载时云端字节一致、Get-FileHash 校验通过）；云端版本 README 在备份哈希校验通过后回填 local_backup.status=success，回填后云端最终 README sha256 见 cloud_readme_final_sha256（8ccd2bfaa3a902982edad7540581584fa40f9c084292205ec716b01f37981a55，13742 字节）；按“同版本哈希不一致不得覆盖”规则未回写 F 盘，F 盘副本不替代云端 upgrade-versions/versions/v1.26.0 归档。"
+      }
+    },
+    {
+      "trigger_number": 13,
+      "cycle": 2,
+      "cycle_local": 6,
+      "triggered_at": "2026-12-11T23:04:00+08:00",
+      "completed_at": "2026-12-11T23:33:34+08:00",
+      "version": "v1.27.0",
+      "title": "运行历史CSV与单条删除、详情复制、配置导入预览闸门、队列清理、预览导出PNG",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.27.0",
+      "candidate_count": 12,
+      "selected_schemes": [
+        "P 运行历史单条删除 + 历史 CSV 导出（90）",
+        "Q 结果详情一键复制 SHA/输出名（88）",
+        "N 配置导入预览确认 + 字段级校验（87）",
+        "X 队列批量清理已成功源文件（82）",
+        "J 水印预览当前页导出 PNG（82）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外部 http(s) 引用，120 符号齐全，v1.27.0 14 处/残留 v1.26.0 0、v1.23.0 仅 1 处 CSS 历史注释；i18n zh=en=550 键、452 引用 missing=0）",
+        "special_e2e": "41/41 PASS（V3/P9/Q5/N11/X6/J4/Y3）",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41",
+          "v124": "32/32",
+          "v125": "31/31"
+        },
+        "note": "首轮 v116 两脚本因 /tmp/pdf-encrypt-check 夹具随重启清空而 FileNotFoundError，重建 reportlab 样本后复跑全过；属环境夹具问题，产品代码未因回归失败改动。"
+      },
+      "local_backup": {
+        "version": "v1.27.0",
+        "attempted_at": "2026-12-11T23:33:34+08:00",
+        "completed_at": "2026-12-11T23:33:34+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与全角 README 扁平放置，3 份报告置于 v1.27.0-reports 子目录；5/5 均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致。本地备份为副本，回滚优先使用云端版本目录、根目录版本化 HTML 或 F 盘对应版本 HTML。",
+        "files": [
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.27.0.html",
+            "bytes": 3507811,
+            "sha256": "d8b9d0d290c138f395cb92e65ae7e58d71b6bdb698fcd1956bbe9f2865e4951e"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.27.0）.md",
+            "bytes": 8246,
+            "sha256": "84f55fb0e975979ba2b77fdd31768aac008a8d2256f0b75515bd42e39888e52e"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.27.0-reports\\verification-report.md",
+            "bytes": 6226,
+            "sha256": "d1bc4f2d91c5848b15fc444eabb3228f28d1118dc49308efa7a94083e97d67a8"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.27.0-reports\\implementation-notes.md",
+            "bytes": 8005,
+            "sha256": "cba1c27541c3f49280c6610b54a5079dd0b910db24ea9c5ae88eff1f27572fe8"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.27.0-reports\\manifest.json",
+            "bytes": 1241,
+            "sha256": "4177b82c3f8a279f2b178718c5131ea55067587340cce8b6c9971c5bb0a4e3cd"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.27.0.html": "d8b9d0d290c138f395cb92e65ae7e58d71b6bdb698fcd1956bbe9f2865e4951e",
+          "readme-（v1.27.0）.md": "84f55fb0e975979ba2b77fdd31768aac008a8d2256f0b75515bd42e39888e52e",
+          "verification-report.md": "d1bc4f2d91c5848b15fc444eabb3228f28d1118dc49308efa7a94083e97d67a8",
+          "implementation-notes.md": "cba1c27541c3f49280c6610b54a5079dd0b910db24ea9c5ae88eff1f27572fe8",
+          "manifest.json": "4177b82c3f8a279f2b178718c5131ea55067587340cce8b6c9971c5bb0a4e3cd"
+        }
+      }
+    },
+    {
+      "trigger_number": 14,
+      "cycle": 2,
+      "cycle_local": 7,
+      "triggered_at": "2026-12-12T23:07:00+08:00",
+      "completed_at": "2026-12-12T23:37:51+08:00",
+      "version": "v1.28.0",
+      "title": "水印字数预警、详情弹窗下载、完成自动定位焦点、reduced-motion降级、历史筛选搜索",
+      "status": "completed",
+      "test_result": "pass",
+      "version_dir": "upgrade-versions/versions/v1.28.0",
+      "candidate_count": 12,
+      "selected_schemes": [
+        "C 水印文字实时字数 + 超长视觉预警（89）",
+        "B 结果详情弹窗内下载此结果（88）",
+        "A 生成完成自动滚动结果区 + 焦点管理（84）",
+        "D prefers-reduced-motion 动效降级（84）",
+        "E 运行历史状态筛选 + 关键词搜索（82）"
+      ],
+      "verification": {
+        "static_check": "PASS（14 个内联 script 块 node --check 通过，真实标签零外部 http(s) 引用，143 符号齐全，v1.28.0 15 处/残留 v1.27.0 0、v1.23.0 仅 1 处 CSS 历史注释；i18n zh=en=561 键、463 引用 missing=0）",
+        "special_e2e": "36/36 PASS（V3/C8/B3/A3/D4/E11/Y4）",
+        "regression": {
+          "smoke": "SMOKE_TEST_PASSED",
+          "edge": "4/4",
+          "v116": "34/34",
+          "v119": "38/38",
+          "v120": "41/41",
+          "v124": "32/32",
+          "v125": "31/31"
+        },
+        "note": "首轮 E2E 暴露 C 函数误嵌 bindEvents 作用域致初始化 ReferenceError（阶段4上移 IIFE 外层修复），并修正版本号补丁仅替换首处的事务脚本缺陷（静态检查拦截后全局补换）；另修正 E2E 自身 localStorage 时序与 C 初始计数断言。e2e-v125 本地 HTTP 服务器 BrokenPipe 为客户端断开收尾噪声，脚本 EXIT=0、31/31。"
+      },
+      "local_backup": {
+        "version": "v1.28.0",
+        "attempted_at": "2026-12-12T23:37:51+08:00",
+        "completed_at": "2026-12-12T23:37:51+08:00",
+        "env_name": "MYREMOTEPC",
+        "target_path": "F:\\我的小程序\\pdf-watermark-tool",
+        "status": "success",
+        "reason": "云端归档完成后切换本地 Windows（MYREMOTEPC，PowerShell 7.6.4），通过 Invoke-WebRequest 下载至 F:\\我的小程序\\pdf-watermark-tool；HTML 与全角 README 扁平放置，3 份报告置于 v1.28.0-reports 子目录；5/5 均用 Get-FileHash -Algorithm SHA256 与云端 sha256sum/字节数比对一致（ALL_MATCH=True）。本地备份为副本，回滚优先使用云端版本目录、根目录版本化 HTML 或 F 盘对应版本 HTML。",
+        "files": [
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\pdf-watermark-tool_v1.28.0.html",
+            "bytes": 3514422,
+            "sha256": "56a3d87b5e772da104c39b754128045b3b5a8faa9e71c86959f1097fa9edc84e"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\readme-（v1.28.0）.md",
+            "bytes": 8344,
+            "sha256": "9adedd7b7625ff3e8309a21f7b4a1231245ac737cc1750a333cf05ede3fdfcdf"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.28.0-reports\\verification-report.md",
+            "bytes": 6445,
+            "sha256": "52ab05b75390ff0c4b1b795ef79671d7926708f508cd4e0a5e1c5d0e74f3fc2a"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.28.0-reports\\implementation-notes.md",
+            "bytes": 10364,
+            "sha256": "fd0dfa8059a354d22878699809d8620a666d0ed9be2b7e460e12e0b6c6066fd0"
+          },
+          {
+            "path": "F:\\我的小程序\\pdf-watermark-tool\\v1.28.0-reports\\manifest.json",
+            "bytes": 1288,
+            "sha256": "13da94e0cf76ac2b76727dc6c1c93b1c9496a01bc61e6aac5079e2878fca4294"
+          }
+        ],
+        "sha256": {
+          "pdf-watermark-tool_v1.28.0.html": "56a3d87b5e772da104c39b754128045b3b5a8faa9e71c86959f1097fa9edc84e",
+          "readme-（v1.28.0）.md": "9adedd7b7625ff3e8309a21f7b4a1231245ac737cc1750a333cf05ede3fdfcdf",
+          "verification-report.md": "52ab05b75390ff0c4b1b795ef79671d7926708f508cd4e0a5e1c5d0e74f3fc2a",
+          "implementation-notes.md": "fd0dfa8059a354d22878699809d8620a666d0ed9be2b7e460e12e0b6c6066fd0",
+          "manifest.json": "13da94e0cf76ac2b76727dc6c1c93b1c9496a01bc61e6aac5079e2878fca4294"
+        }
+      }
+    }
+  ],
+  "cycle_2": {
+    "cycle_index": 2,
+    "title": "PDF水印工具每日自主升级（第二个7天周期）",
+    "planned_runs": 7,
+    "baseline_version": "v1.21.0",
+    "current_version": "v1.28.0",
+    "completed_count": 7,
+    "completed_trigger_numbers": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "runs": [
+      {
+        "trigger_number": 8,
+        "cycle_local": 1,
+        "version": "v1.22.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-06T23:44:33+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 9,
+        "cycle_local": 2,
+        "version": "v1.23.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-07T23:42:18+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 10,
+        "cycle_local": 3,
+        "version": "v1.24.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-09T00:13:38+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 11,
+        "cycle_local": 4,
+        "version": "v1.25.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-09T23:41:57+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 12,
+        "cycle_local": 5,
+        "version": "v1.26.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-10T23:47:02+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 13,
+        "cycle_local": 6,
+        "version": "v1.27.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-11T23:33:34+08:00",
+        "local_backup": "success"
+      },
+      {
+        "trigger_number": 14,
+        "cycle_local": 7,
+        "version": "v1.28.0",
+        "status": "completed",
+        "test_result": "pass",
+        "completed_at": "2026-12-12T23:37:51+08:00",
+        "local_backup": "success"
+      }
+    ],
+    "note": "第二周期 2026-12-06 至 2026-12-12 每日 23:00；顶层 completed_triggers=7 / last_completed_trigger_number=7 为第一周期（v1.9.0-v1.15.0）计数，不重置。"
+  }
+}

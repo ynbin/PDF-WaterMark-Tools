@@ -1,0 +1,48 @@
+inline script blocks: 14
+  block_00 OK (466 chars)
+  block_01 OK (319991 chars)
+  block_02 OK (1087183 chars)
+  block_03 OK (639125 chars)
+  block_04 OK (197784 chars)
+  block_05 OK (525032 chars)
+  block_06 OK (59168 chars)
+  block_07 OK (533 chars)
+  block_08 OK (67842 chars)
+  block_09 OK (4780 chars)
+  block_10 OK (12926 chars)
+  block_11 OK (6871 chars)
+  block_12 OK (3540 chars)
+  block_13 OK (227492 chars)
+tag counts: {'script': 14, 'link': 1, 'textarea': 1, 'select': 13, 'label': 37, 'em': 13, 'details': 2}
+external http(s) refs in real tags: 0
+symbol check done: 143 symbols
+v1.28.0 occurrences: 15; residual v1.27.0: 0; residual v1.26.0: 0; residual v1.23.0: 1; residual v1.22.0: 0
+textarea wmText present: True
+details metadata present: True
+details nas-help present: True
+failureSummary present: True
+cameraInput present: True
+v1.26 envCheckModal present: True
+v1.26 historyInput present: True
+v1.26 detailPrevBtn present: True
+v1.26 envCheckList present: True
+v1.27 exportHistoryCsvBtn present: True
+v1.27 configPreviewModal present: True
+v1.27 detailCopyShaBtn present: True
+v1.27 cleanDoneFilesBtn present: True
+v1.27 previewExportPngBtn present: True
+v1.28 wmTextCount present: True
+v1.28 detailDownloadBtn present: True
+v1.28 historyFilter present: True
+v1.28 historySearch present: True
+v1.28 reduced-motion present: True
+v1.28 results tabindex present: True
+i18n keys: zh=561 en=561
+i18n references: html=252 tr=201 I18n.t=22 total=463; missing=0
+dynamic literal prefixes (excluded from static missing check): ['preflight.']
+  dynamic prefix 'preflight.' supported by 6 dict keys: ['preflight.clear', 'preflight.count', 'preflight.duplicate', 'preflight.empty', 'preflight.ignored', 'preflight.unsupported']
+dynamic/variable tr() calls (not statically checked): 13
+
+SHA256: 56a3d87b5e772da104c39b754128045b3b5a8faa9e71c86959f1097fa9edc84e
+
+=== STATIC CHECK PASS ===

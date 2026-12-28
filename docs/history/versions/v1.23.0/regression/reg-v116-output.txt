@@ -1,0 +1,71 @@
+[PASS] default-not-encrypted bytes=130143
+[PASS] default-sha256-format cc53d61d0f69f84e
+[PASS] default-detail-sha256-match detail=cc53d61d0f69f84e
+[PASS] default-detail-plain-label 未加密（图片化水印）
+[PASS] default-csv-has-sha-column 
+[PASS] default-csv-plain-label 
+[PASS] default-no-external-request ext=[]
+[PASS] default-no-pageerror []
+[PASS] open-is-encrypted 
+[PASS] open-correct-password code=1
+[PASS] open-wrong-password-rejected code=0
+[PASS] open-aes256-v5r6 V=5 R=6 L=256
+[PASS] open-no-preview-buttons view=0 open=0
+[PASS] open-detail-sha256-match 43e714281ff8a5a1
+[PASS] open-detail-encrypted-label 已加密（AES-256 打开密码）
+[PASS] open-csv-encrypted-row 
+[PASS] open-csv-no-password 
+[PASS] open-zip-manifest-meta {"encrypted": true, "encryptionMode": "open-password", "encryptionAlgorithm": "AES-256", "sha256": "43e714281ff8a5a1b4792c89317165c4f9a5ddc873d24c0b4dc5f99e8e47
+[PASS] open-zip-not-encrypted-container 
+[PASS] open-manifest-no-password 
+[PASS] open-localstorage-no-password 
+[PASS] open-no-external-request ext=[]
+[PASS] open-no-pageerror []
+[PASS] validate-short-password-blocks 密码至少 6 个字符
+[PASS] validate-mismatch-blocks 两次输入的密码不一致
+[PASS] validate-owner-short-blocks 密码至少 6 个字符
+[PASS] validate-no-pageerror []
+[PASS] perm-is-encrypted 
+[PASS] perm-empty-user-password-opens code=1
+[PASS] perm-flags-modify-copy-denied Permissions(accessibility=False, extract=False, modify_annotation=False, modify_assembly=False, modify_form=False, modify_other=False, print_lowres=True, print_highres=True)
+[PASS] perm-print-allowed 
+[PASS] perm-owner-password-opens 
+[PASS] perm-detail-label 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+[PASS] perm-no-pageerror []
+
+==== SUMMARY ====
+PASS default-not-encrypted - bytes=130143
+PASS default-sha256-format - cc53d61d0f69f84e
+PASS default-detail-sha256-match - detail=cc53d61d0f69f84e
+PASS default-detail-plain-label - 未加密（图片化水印）
+PASS default-csv-has-sha-column - 
+PASS default-csv-plain-label - 
+PASS default-no-external-request - ext=[]
+PASS default-no-pageerror - []
+PASS open-is-encrypted - 
+PASS open-correct-password - code=1
+PASS open-wrong-password-rejected - code=0
+PASS open-aes256-v5r6 - V=5 R=6 L=256
+PASS open-no-preview-buttons - view=0 open=0
+PASS open-detail-sha256-match - 43e714281ff8a5a1
+PASS open-detail-encrypted-label - 已加密（AES-256 打开密码）
+PASS open-csv-encrypted-row - 
+PASS open-csv-no-password - 
+PASS open-zip-manifest-meta - {"encrypted": true, "encryptionMode": "open-password", "encryptionAlgorithm": "AES-256", "sha256": "43e714281ff8a5a1b4792c89317165c4f9a5ddc873d24c0b4dc5f99e8e47
+PASS open-zip-not-encrypted-container - 
+PASS open-manifest-no-password - 
+PASS open-localstorage-no-password - 
+PASS open-no-external-request - ext=[]
+PASS open-no-pageerror - []
+PASS validate-short-password-blocks - 密码至少 6 个字符
+PASS validate-mismatch-blocks - 两次输入的密码不一致
+PASS validate-owner-short-blocks - 密码至少 6 个字符
+PASS validate-no-pageerror - []
+PASS perm-is-encrypted - 
+PASS perm-empty-user-password-opens - code=1
+PASS perm-flags-modify-copy-denied - Permissions(accessibility=False, extract=False, modify_annotation=False, modify_assembly=False, modify_form=False, modify_other=False, print_lowres=True, print_highres=True)
+PASS perm-print-allowed - 
+PASS perm-owner-password-opens - 
+PASS perm-detail-label - 已加密（AES-256 权限声明，打开免密；编辑等操作需所有者密码）
+PASS perm-no-pageerror - []
+total=34 passed=34 failed=0

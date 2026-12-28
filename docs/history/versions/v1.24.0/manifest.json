@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": "v1.24.0",
+  "title": "PDF页面范围与输出元数据、体检可定位与全局异常兜底、ZIP条目排序增强包",
+  "summary": "10候选评分选M/P/I/U/Z：PDF页面范围选择(1-3,5越界友好失败)、输出PDF元数据自定义+Producer清理、体检重复文案修正+点击定位队列行(不删文件)、全局未捕获异常兜底+脱敏诊断、ZIP条目名称排序(manifest固定末尾)。专项E2E 32/32，smoke/edge4/v116 34/v119 38/v120 41全绿，静态检查通过。",
+  "created_at": "2026-12-09T00:06:15+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.24.0.html",
+    "readme-（v1.24.0）.md"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.24.0/static-check.py; python3 upgrade-versions/versions/v1.24.0/e2e-v124-output-queue-guard.py; regression: smoke/edge/v116/v119/v120",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

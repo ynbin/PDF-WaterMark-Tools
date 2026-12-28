@@ -1,0 +1,37 @@
+inline script blocks: 14
+  block_00 OK (466 chars)
+  block_01 OK (319991 chars)
+  block_02 OK (1087183 chars)
+  block_03 OK (639125 chars)
+  block_04 OK (197784 chars)
+  block_05 OK (525032 chars)
+  block_06 OK (59168 chars)
+  block_07 OK (533 chars)
+  block_08 OK (63713 chars)
+  block_09 OK (4780 chars)
+  block_10 OK (12926 chars)
+  block_11 OK (6871 chars)
+  block_12 OK (3540 chars)
+  block_13 OK (212718 chars)
+tag counts: {'script': 14, 'link': 1, 'textarea': 1, 'select': 12, 'label': 37, 'em': 13, 'details': 2}
+external http(s) refs in real tags: 0
+symbol check done: 77 symbols
+v1.26.0 occurrences: 13; residual v1.25.0: 0; residual v1.24.0: 0; residual v1.23.0: 1; residual v1.22.0: 0
+textarea wmText present: True
+details metadata present: True
+details nas-help present: True
+failureSummary present: True
+cameraInput present: True
+v1.26 envCheckModal present: True
+v1.26 historyInput present: True
+v1.26 detailPrevBtn present: True
+v1.26 envCheckList present: True
+i18n keys: zh=517 en=517
+i18n references: html=234 tr=185 I18n.t=22 total=429; missing=0
+dynamic literal prefixes (excluded from static missing check): ['preflight.']
+  dynamic prefix 'preflight.' supported by 6 dict keys: ['preflight.clear', 'preflight.count', 'preflight.duplicate', 'preflight.empty', 'preflight.ignored', 'preflight.unsupported']
+dynamic/variable tr() calls (not statically checked): 13
+
+SHA256: 640264ab538a68fbd1abafc0f71ad734d1d787e7a313b0cd991a93bc19c0af23
+
+=== STATIC CHECK PASS ===

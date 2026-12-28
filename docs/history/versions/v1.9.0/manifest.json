@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "version": "v1.9.0",
+  "title": "批量可靠性与操作效率增强包",
+  "summary": "组合实施失败项一键重试、批量进度明细、文件搜索排序、失败诊断复制和深色模式；已通过静态检查与 Playwright 冒烟。",
+  "created_at": "2026-11-29T23:20:36+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.9.0.html",
+    "README.md",
+    "schedule-plan.json",
+    "upgrade-versions/run-log.json",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/versions/v1.9.0/upgrade-plan.md",
+    "upgrade-versions/versions/v1.9.0/implementation-notes.md",
+    "upgrade-versions/versions/v1.9.0/verification-report.md",
+    "upgrade-versions/versions/v1.9.0/smoke_test.py"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.9.0/smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

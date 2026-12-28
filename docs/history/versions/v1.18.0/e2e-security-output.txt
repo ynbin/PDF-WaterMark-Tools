@@ -1,0 +1,77 @@
+[PASS] open-mobile-hint-visible 
+[PASS] open-note-mentions-owner 
+[PASS] open-encrypted 
+[PASS] open-empty-pw-rejected 
+[PASS] open-wrong-pw-rejected 
+[PASS] open-user-pw-ok code=1
+[PASS] open-aes256-v5r6 V=5 R=6 L=256
+[PASS] open-owner-neq-user O=48B U=48B
+[PASS] open-allow-print print_lowres=True
+[PASS] open-deny-modify modify_other=False
+[PASS] open-deny-extract extract=False
+[PASS] open-deny-annotate modify_annotation=False
+[PASS] open-deny-assemble modify_assembly=False
+[PASS] open-no-pageerror []
+[PASS] open-no-external-request 
+[PASS] random-pw-format len=16
+[PASS] random-encrypted 
+[PASS] random-empty-pw-rejected 
+[PASS] random-wrong-pw-rejected 
+[PASS] random-user-pw-ok code=1
+[PASS] random-aes256-v5r6 V=5 R=6 L=256
+[PASS] random-owner-neq-user O=48B U=48B
+[PASS] random-allow-print print_lowres=True
+[PASS] random-deny-modify modify_other=False
+[PASS] random-deny-extract extract=False
+[PASS] random-deny-annotate modify_annotation=False
+[PASS] random-deny-assemble modify_assembly=False
+[PASS] random-csv-no-owner-column ['序号', '原始文件名', '输出文件名', '打开密码', 'SHA-256指纹', '生成时间']
+[PASS] random-localstorage-no-pw 
+[PASS] random-no-pageerror []
+[PASS] random-no-external-request 
+[PASS] perm-options-field-visible {'fieldHidden': False, 'display': 'block', 'box': '13x13'}
+[PASS] perm-modify-bit-set P=0xfffffadc
+[PASS] perm-copy-bit-set P=0xfffffadc
+[PASS] perm-print-bit-set P=0xfffffadc
+[PASS] perm-wrong-owner-rejected 
+[PASS] perm-no-pageerror []
+
+==== SUMMARY ====
+PASS open-mobile-hint-visible - 
+PASS open-note-mentions-owner - 
+PASS open-encrypted - 
+PASS open-empty-pw-rejected - 
+PASS open-wrong-pw-rejected - 
+PASS open-user-pw-ok - code=1
+PASS open-aes256-v5r6 - V=5 R=6 L=256
+PASS open-owner-neq-user - O=48B U=48B
+PASS open-allow-print - print_lowres=True
+PASS open-deny-modify - modify_other=False
+PASS open-deny-extract - extract=False
+PASS open-deny-annotate - modify_annotation=False
+PASS open-deny-assemble - modify_assembly=False
+PASS open-no-pageerror - []
+PASS open-no-external-request - 
+PASS random-pw-format - len=16
+PASS random-encrypted - 
+PASS random-empty-pw-rejected - 
+PASS random-wrong-pw-rejected - 
+PASS random-user-pw-ok - code=1
+PASS random-aes256-v5r6 - V=5 R=6 L=256
+PASS random-owner-neq-user - O=48B U=48B
+PASS random-allow-print - print_lowres=True
+PASS random-deny-modify - modify_other=False
+PASS random-deny-extract - extract=False
+PASS random-deny-annotate - modify_annotation=False
+PASS random-deny-assemble - modify_assembly=False
+PASS random-csv-no-owner-column - ['序号', '原始文件名', '输出文件名', '打开密码', 'SHA-256指纹', '生成时间']
+PASS random-localstorage-no-pw - 
+PASS random-no-pageerror - []
+PASS random-no-external-request - 
+PASS perm-options-field-visible - {'fieldHidden': False, 'display': 'block', 'box': '13x13'}
+PASS perm-modify-bit-set - P=0xfffffadc
+PASS perm-copy-bit-set - P=0xfffffadc
+PASS perm-print-bit-set - P=0xfffffadc
+PASS perm-wrong-owner-rejected - 
+PASS perm-no-pageerror - []
+total=37 passed=37 failed=0

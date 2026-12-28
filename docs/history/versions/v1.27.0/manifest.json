@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "v1.27.0",
+  "title": "运行历史CSV与单条删除、详情复制、配置导入预览闸门、队列清理、预览导出PNG",
+  "summary": "第二周期第6次触发：12候选评分选P/Q/N/X/J五项——历史单条删除+CSV导出、详情一键复制SHA/文件名、配置导入预览确认闸门、队列批量清理已成功源文件(不删磁盘/结果)、预览当前页导出PNG；静态PASS(zh=en550,452引用零缺失)、专项E2E41/41、7脚本回归全过(v116夹具重建后34/34、edge4/4)。",
+  "created_at": "2026-12-11T23:30:29+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.27.0/static-check.py && python3 upgrade-versions/versions/v1.27.0/e2e-v127-pqn-xj.py && bash upgrade-versions/versions/v1.27.0/regression/scripts/run-all.sh",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

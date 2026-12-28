@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": "v1.20.0",
+  "title": "加密权限模型收敛重构与 permissions 详情文案修正",
+  "summary": "抽取 buildEncryptionOptions 统一 open/random/permissions 三分支（产物 /P 与 v1.19 逐位等价）；新增 encryptionStatusKey 与 zh/en detail.encryptedPermissions，修正 permissions 模式误显打开密码文案；加密库权限位映射经 /P 矩阵复核正确、不改库；v1.20 专项 41/41、v1.19 回归 38/38、v1.16 34/34、edge 4/4、smoke 通过、14 块 node --check 全过。",
+  "created_at": "2026-12-06T15:10:25+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.20.0.html",
+    "readme-（v1.20.0）.md"
+  ],
+  "tests": {
+    "command": "node --check 14 inline blocks; e2e-v120-permissions-refactor.py 41/41; e2e-v119 38/38; e2e-v116 34/34; e2e-v116-edge 4/4; regression-smoke v1.20 pass",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

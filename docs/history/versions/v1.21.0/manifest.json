@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": "v1.21.0",
+  "title": "默认加密方式改为每文件随机权限密码并增加生成后导出强提示",
+  "summary": "默认选中第4项 random（打开/打印免密、编辑需随机owner），zh/en文案默认标记同步；random批次完成后显示强提示条引导立即导出CSV（不自动下载），复用现有导出管线；版本号4处更新。专项17/17，v1.20 41/41、v1.19 38/38、v1.16 34/34、edge 4/4、smoke PASS，14块静态检查全过。",
+  "created_at": "2026-12-06T16:09:31+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.21.0.html"
+  ],
+  "tests": {
+    "command": "python3 e2e-v121-default-random-hint.py; 复跑 e2e-v120/e2e-v119/e2e-v116/e2e-v116-edge/regression-smoke",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

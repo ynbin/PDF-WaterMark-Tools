@@ -1,0 +1,50 @@
+[PASS] V-version-v123 version=v1.23.0
+[PASS] G-angle-minus45 value=-45 class=angle-preset-btn is-active pressed=true
+[PASS] G-angle-90 value=90 active90=True active-45=False
+[PASS] E-wm-chip-insert wmText='ABC{date}'
+[PASS] E-name-chip-insert nameTpl='{original}.pdf{index}'
+[PASS] C-check-aria-label aria='选择结果 zebra.pdf'
+[PASS] C-list-roles list=list row=listitem
+[PASS] C-summary-live aria-live=polite
+[PASS] A-default-order sort=order names=['zebra.pdf', 'alpha.pdf', 'mango.pdf']
+[PASS] A-name-asc names=['alpha.pdf', 'mango.pdf', 'zebra.pdf']
+[PASS] A-name-desc names=['zebra.pdf', 'mango.pdf', 'alpha.pdf']
+[PASS] A-switch-sizeDesc rows=3
+[PASS] A-switch-durationDesc rows=3
+[PASS] A-switch-failFirst rows=3
+[PASS] A-sort-persist-reload after reload sort=nameDesc
+[PASS] F-three-files-loaded rows=3
+[PASS] F-initial-all-unchecked before={'dup-a.pdf': False, 'dup-b.pdf': False, 'other.pdf': False}
+[PASS] F-duplicate-group-shown dupItems=1
+[PASS] F-files-not-deleted rows after dedupe=3
+[PASS] F-dedupe-checkboxes after={'dup-a.pdf': True, 'dup-b.pdf': False, 'other.pdf': True}
+[PASS] F-dedupe-button-rebuilt button present after renderQueueHealth
+[PASS] Z-no-pageerror errors=[]
+[PASS] Z-no-external-request ext=[]
+
+==== SUMMARY ====
+[PASS] V-version-v123 version=v1.23.0
+[PASS] G-angle-minus45 value=-45 class=angle-preset-btn is-active pressed=true
+[PASS] G-angle-90 value=90 active90=True active-45=False
+[PASS] E-wm-chip-insert wmText='ABC{date}'
+[PASS] E-name-chip-insert nameTpl='{original}.pdf{index}'
+[PASS] C-check-aria-label aria='选择结果 zebra.pdf'
+[PASS] C-list-roles list=list row=listitem
+[PASS] C-summary-live aria-live=polite
+[PASS] A-default-order sort=order names=['zebra.pdf', 'alpha.pdf', 'mango.pdf']
+[PASS] A-name-asc names=['alpha.pdf', 'mango.pdf', 'zebra.pdf']
+[PASS] A-name-desc names=['zebra.pdf', 'mango.pdf', 'alpha.pdf']
+[PASS] A-switch-sizeDesc rows=3
+[PASS] A-switch-durationDesc rows=3
+[PASS] A-switch-failFirst rows=3
+[PASS] A-sort-persist-reload after reload sort=nameDesc
+[PASS] F-three-files-loaded rows=3
+[PASS] F-initial-all-unchecked before={'dup-a.pdf': False, 'dup-b.pdf': False, 'other.pdf': False}
+[PASS] F-duplicate-group-shown dupItems=1
+[PASS] F-files-not-deleted rows after dedupe=3
+[PASS] F-dedupe-checkboxes after={'dup-a.pdf': True, 'dup-b.pdf': False, 'other.pdf': True}
+[PASS] F-dedupe-button-rebuilt button present after renderQueueHealth
+[PASS] Z-no-pageerror errors=[]
+[PASS] Z-no-external-request ext=[]
+
+23/23 passed

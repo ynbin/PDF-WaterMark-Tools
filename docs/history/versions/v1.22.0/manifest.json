@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": "v1.22.0",
+  "title": "水印布局与占位符多行、生成离开保护、表单ARIA、队列键盘增强包",
+  "summary": "组合实施5个入选方案：G水印平铺/居中布局、K占位符与多行、O生成中beforeunload保护、R表单校验ARIA联动、S文件队列Delete/Ctrl+A快捷键；专项E2E 23/23，回归smoke/edge4/v116 34/v119 38/v120 41全通过。",
+  "created_at": "2026-12-06T23:42:19+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "readme-（v1.22.0）.md"
+  ],
+  "tests": {
+    "command": "python3 static-check.py; python3 e2e-v122-watermark-guard-a11y-keys.py; python3 regression-smoke-v121.py; python3 e2e-v116-edge.py; python3 e2e-v116.py; python3 e2e-v119-random-owner.py; python3 e2e-v120-permissions-refactor.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

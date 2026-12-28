@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": "v1.8.0",
+  "title": "效率与可移植性增强包",
+  "summary": "组合实施配置导入导出、结果CSV与统计、自定义水印模板、快捷键/Esc、粘贴导入五项能力，并完成浏览器冒烟验证。",
+  "created_at": "2026-11-29T22:28:04+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.8.0.html",
+    "README.md",
+    "upgrade-versions/CHANGELOG.md",
+    "upgrade-versions/versions/v1.8.0/smoke_test.py"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.8.0/smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

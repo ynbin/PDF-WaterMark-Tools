@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>pdf-encrypt file:// test</title>
+</head>
+<body>
+  <script src="./node_modules/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="./node_modules/@pdfsmaller/pdf-encrypt/dist/pdf-encrypt.umd.js"></script>
+  <script>
+    window.__test = async function () {
+      const doc = await PDFLib.PDFDocument.create();
+      doc.addPage([300, 200]).drawText('browser encrypt test', { x: 20, y: 100, size: 14 });
+      const plain = await doc.save();
+      const enc = await PDFEncrypt.encryptPDF(plain, 'browser-pass-123', {
+        ownerPassword: 'owner-pass-123',
+        algorithm: 'AES-256',
+        allowPrinting: true,
+        allowModifying: false,
+        allowCopying: false,
+        allowAnnotating: false,
+        allowFillingForms: false,
+        allowExtraction: false,
+        allowAssembly: false,
+        allowHighQualityPrint: true
+      });
+      let binary = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < enc.length; i += chunkSize) {
+        binary += String.fromCharCode.apply(null, enc.subarray(i, i + chunkSize));
+      }
+      return {
+        b64: btoa(binary),
+        bytes: enc.length,
+        subtle: !!(window.crypto && window.crypto.subtle),
+        secureContext: window.isSecureContext,
+        globalName: typeof window.PDFEncrypt
+      };
+    };
+  </script>
+</body>
+</html>

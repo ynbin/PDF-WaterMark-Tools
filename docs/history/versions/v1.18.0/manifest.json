@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": "v1.18.0",
+  "title": "手机端加密只读加固、移动浅色修复与占位符优化",
+  "summary": "open/随机加密统一只读+打印并使用独立随机owner不保存；修复手机浅色模式（默认浅色+color-scheme+触控布局）；占位符修正original/ext语义、支持index补零与重复扩展名去重；专项75项+回归74项+冒烟+静态检查全过；深度重构拆v1.19",
+  "created_at": "2026-12-06T04:03:01+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.18.0.html",
+    "readme-（v1.18.0）.md"
+  ],
+  "tests": {
+    "command": "python3 static-check.py; python3 e2e-v118-security.py; python3 e2e-v118-theme.py; python3 e2e-v118-naming.py; python3 e2e-v117-random.py; python3 e2e-v116.py; python3 e2e-v116-edge.py; python3 regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

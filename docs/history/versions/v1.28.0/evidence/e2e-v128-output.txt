@@ -1,0 +1,76 @@
+[PASS] V-version-v128 version=v1.28.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] C-init-render init='6/120 字' taLen=6
+[PASS] C-count-10 count='10/120 字'
+[PASS] C-no-warn-under-limit warnHidden=True
+[PASS] C-warn-over-limit visible=True isWarn=True text='文字较长，斜向平铺可能溢出，建议缩短或减小字号'
+[PASS] C-warn-cleared hidden=True isWarn=False
+[PASS] C-no-pageerror errors=[]
+[PASS] C-en-chars text='5/120 chars'
+[PASS] C-en-no-pageerror errors=[]
+[PASS] B-btn-visible-blob visible=True href=blob:null/bc92bd10-2e30- download='sample1.pdf'
+[PASS] B-download-pdf head=b'%PDF-' size=131036 name='sample1.pdf'
+[PASS] B-no-pageerror errors=[]
+[PASS] A-results-visible visible=True
+[PASS] A-focus-results activeElement='results'
+[PASS] A-no-pageerror errors=[]
+[PASS] D-media-matches matches=True
+[PASS] D-transition-overridden transitionDuration=1e-06s
+[PASS] D-focus-still-works active='results'
+[PASS] D-no-pageerror errors=[]
+[PASS] E-filter-bar-visible filter+search visible
+[PASS] E-seed-4 ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-filter-success ids=['h1', 'h3']
+[PASS] E-filter-failed ids=['h2']
+[PASS] E-filter-cancelled ids=['h4']
+[PASS] E-filter-all ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-search-version ids=['h2']
+[PASS] E-search-zip ids=['h1', 'h3']
+[PASS] E-search-empty-state empty='没有符合筛选条件的历史记录'
+[PASS] E-reset-restore ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-no-pageerror errors=[]
+[PASS] Y-en-filter-all 'All statuses'
+[PASS] Y-en-search-placeholder 'Search version / time / ZIP'
+[PASS] Y-en-detail-download 'Download this result'
+[PASS] Y-no-pageerror errors=[]
+
+==== SUMMARY ====
+[PASS] V-version-v128 version=v1.28.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] C-init-render init='6/120 字' taLen=6
+[PASS] C-count-10 count='10/120 字'
+[PASS] C-no-warn-under-limit warnHidden=True
+[PASS] C-warn-over-limit visible=True isWarn=True text='文字较长，斜向平铺可能溢出，建议缩短或减小字号'
+[PASS] C-warn-cleared hidden=True isWarn=False
+[PASS] C-no-pageerror errors=[]
+[PASS] C-en-chars text='5/120 chars'
+[PASS] C-en-no-pageerror errors=[]
+[PASS] B-btn-visible-blob visible=True href=blob:null/bc92bd10-2e30- download='sample1.pdf'
+[PASS] B-download-pdf head=b'%PDF-' size=131036 name='sample1.pdf'
+[PASS] B-no-pageerror errors=[]
+[PASS] A-results-visible visible=True
+[PASS] A-focus-results activeElement='results'
+[PASS] A-no-pageerror errors=[]
+[PASS] D-media-matches matches=True
+[PASS] D-transition-overridden transitionDuration=1e-06s
+[PASS] D-focus-still-works active='results'
+[PASS] D-no-pageerror errors=[]
+[PASS] E-filter-bar-visible filter+search visible
+[PASS] E-seed-4 ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-filter-success ids=['h1', 'h3']
+[PASS] E-filter-failed ids=['h2']
+[PASS] E-filter-cancelled ids=['h4']
+[PASS] E-filter-all ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-search-version ids=['h2']
+[PASS] E-search-zip ids=['h1', 'h3']
+[PASS] E-search-empty-state empty='没有符合筛选条件的历史记录'
+[PASS] E-reset-restore ids=['h1', 'h2', 'h3', 'h4']
+[PASS] E-no-pageerror errors=[]
+[PASS] Y-en-filter-all 'All statuses'
+[PASS] Y-en-search-placeholder 'Search version / time / ZIP'
+[PASS] Y-en-detail-download 'Download this result'
+[PASS] Y-no-pageerror errors=[]
+
+36/36 passed

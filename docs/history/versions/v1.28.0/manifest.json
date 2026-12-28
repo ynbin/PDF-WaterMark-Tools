@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "v1.28.0",
+  "title": "水印字数预警、详情弹窗下载、完成自动定位焦点、reduced-motion降级、历史筛选搜索",
+  "summary": "第二周期第7次(收官)触发：12候选评分选C/B/A/D/E五项——水印文字实时字数+超长预警、结果详情弹窗内下载此结果、生成完成自动滚动结果区+焦点管理、prefers-reduced-motion动效降级、运行历史状态筛选+关键词搜索；静态PASS(143符号,zh=en561,463引用零缺失,14块node检查,零外链)、专项E2E36/36、7脚本回归180项+smoke全过。",
+  "created_at": "2026-12-12T23:34:22+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html"
+  ],
+  "tests": {
+    "command": "python3 upgrade-versions/versions/v1.28.0/static-check.py && python3 upgrade-versions/versions/v1.28.0/e2e-v128-cbaed.py && bash upgrade-versions/versions/v1.28.0/regression/scripts/run-all.sh",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

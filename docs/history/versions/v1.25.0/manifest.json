@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": "v1.25.0",
+  "title": "NAS受限环境加密降级与取文件引导、批次失败汇总、移动拍照导入、i18n门禁增强包",
+  "summary": "A非安全上下文加密自动降级+提示(94);Z NAS/SMB/FileStation取文件引导(91);Y zh/en i18n键一致性静态门禁(88);C批次失败分类汇总+一键复制全部诊断(85);S手机拍照/相册快捷导入(84)。专项E2E31/31,回归smoke/edge4/v116 34/v119 38/v120 41/v124 32全过,静态检查PASS(zh=en472键,384引用零缺失)。",
+  "created_at": "2026-12-09T23:36:07+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "pdf-watermark-tool_v1.25.0.html"
+  ],
+  "tests": {
+    "command": "python3 static-check.py; python3 e2e-v125-nas-failure-camera-i18n.py; regression smoke/edge/v116/v119/v120/v124",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

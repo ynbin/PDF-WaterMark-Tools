@@ -1,0 +1,75 @@
+[PASS] random-ui-fields 
+[PASS] random-run-enabled-without-manual-pw 
+[PASS] random-two-success-rows 
+[PASS] random-export-btn-visible 
+[PASS] pw0-format len=17
+[PASS] pw1-format len=16
+[PASS] pw0-four-classes 
+[PASS] pw1-four-classes 
+[PASS] pw-distinct-per-file 
+[PASS] pdf0-encrypted 
+[PASS] pdf0-correct-password code=1
+[PASS] pdf0-wrong-password-rejected code=0
+[PASS] pdf0-aes256-v5r6 V=5 R=6 L=256
+[PASS] pdf1-encrypted 
+[PASS] pdf1-correct-password code=1
+[PASS] pdf1-wrong-password-rejected code=0
+[PASS] pdf1-aes256-v5r6 V=5 R=6 L=256
+[PASS] list-csv-header ['序号', '原始文件名', '输出文件名', '打开密码', 'SHA-256指纹', '生成时间']
+[PASS] list-csv-two-rows rows=2
+[PASS] list-matches-detail-pw0 list=['C?n7', 'fM0D']
+[PASS] list-matches-detail-pw1 
+[PASS] list-sha-matches-file0 
+[PASS] list-sha-matches-file1 
+[PASS] list-row-fields-nonempty ['sample-a.pdf', 'sample-b.pdf']
+[PASS] localstorage-no-pw0 
+[PASS] result-csv-no-passwords 
+[PASS] result-csv-encrypted-label 
+[PASS] zip-manifest-no-passwords 
+[PASS] zip-manifest-random-meta [{"encrypted": true, "encryptionMode": "random", "sha256": "a6b9932cfe2510c940325627277c710e69baf5e6b5ec9e3f71562076f51702f5"}, {"encrypted": true, "encryptionMode": "random", "sha256": "5d50eccdc4c50
+[PASS] zip-container-not-encrypted 
+[PASS] no-preview-buttons 
+[PASS] no-external-request ext=[]
+[PASS] no-pageerror []
+[PASS] empty-export-btn-hidden 
+[PASS] switch-back-none-hides-random 
+[PASS] case2-no-pageerror []
+
+==== SUMMARY ====
+PASS random-ui-fields - 
+PASS random-run-enabled-without-manual-pw - 
+PASS random-two-success-rows - 
+PASS random-export-btn-visible - 
+PASS pw0-format - len=17
+PASS pw1-format - len=16
+PASS pw0-four-classes - 
+PASS pw1-four-classes - 
+PASS pw-distinct-per-file - 
+PASS pdf0-encrypted - 
+PASS pdf0-correct-password - code=1
+PASS pdf0-wrong-password-rejected - code=0
+PASS pdf0-aes256-v5r6 - V=5 R=6 L=256
+PASS pdf1-encrypted - 
+PASS pdf1-correct-password - code=1
+PASS pdf1-wrong-password-rejected - code=0
+PASS pdf1-aes256-v5r6 - V=5 R=6 L=256
+PASS list-csv-header - ['序号', '原始文件名', '输出文件名', '打开密码', 'SHA-256指纹', '生成时间']
+PASS list-csv-two-rows - rows=2
+PASS list-matches-detail-pw0 - list=['C?n7', 'fM0D']
+PASS list-matches-detail-pw1 - 
+PASS list-sha-matches-file0 - 
+PASS list-sha-matches-file1 - 
+PASS list-row-fields-nonempty - ['sample-a.pdf', 'sample-b.pdf']
+PASS localstorage-no-pw0 - 
+PASS result-csv-no-passwords - 
+PASS result-csv-encrypted-label - 
+PASS zip-manifest-no-passwords - 
+PASS zip-manifest-random-meta - [{"encrypted": true, "encryptionMode": "random", "sha256": "a6b9932cfe2510c940325627277c710e69baf5e6b5ec9e3f71562076f51702f5"}, {"encrypted": true, "encryptionMode": "random", "sha256": "5d50eccdc4c50
+PASS zip-container-not-encrypted - 
+PASS no-preview-buttons - 
+PASS no-external-request - ext=[]
+PASS no-pageerror - []
+PASS empty-export-btn-hidden - 
+PASS switch-back-none-hides-random - 
+PASS case2-no-pageerror - []
+total=36 passed=36 failed=0

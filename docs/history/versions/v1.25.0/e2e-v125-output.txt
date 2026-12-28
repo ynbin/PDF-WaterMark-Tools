@@ -1,0 +1,94 @@
+[PASS] V-version-v125 version=v1.25.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] A1-file-secure-context env={'secure': True, 'subtle': True, 'mode': 'random', 'randomDisabled': False, 'hintHidden': True}
+[PASS] A1-random-selectable-default mode=random
+[PASS] A1-hint-hidden hintHidden=True
+9.138.14.244 - - [09/Dec/2026 23:28:56] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+  http server on 0.0.0.0:45155, chosen non-loopback host = 9.138.14.244
+----------------------------------------
+Exception occurred during processing of request from ('9.138.14.244', 34512)
+Traceback (most recent call last):
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/opt/python3.12/lib/python3.12/http/server.py", line 878, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/opt/python3.12/lib/python3.12/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "/opt/python3.12/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+9.138.14.244 - - [09/Dec/2026 23:28:56] "GET /pdf-watermark-tool.html HTTP/1.1" 200 -
+[PASS] A2-http-is-insecure env={'secure': False, 'subtle': False, 'mode': 'none', 'dis': [{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}], 'hintHidden': False, 'hintText': '当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已自动切换为「不加密」以保证 PDF 正常生成。如需 AES-'}
+[PASS] A2-secure-options-disabled dis=[{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}]
+[PASS] A2-auto-none mode=none
+[PASS] A2-hint-visible hintHidden=False text='当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已'
+[PASS] A2-http-generate-success ok=1 fail=0
+[PASS] A2-no-pageerror errors=[]
+[PASS] Z-details-present count=1
+[PASS] Z-summary-nas summary='在 NAS / 局域网服务器上选择文件？'
+[PASS] Z-expand-body open=True
+[PASS] Z-smb-guidance body='\n            浏览器安全沙箱只允许网页选择「当前运行浏览器的这台设备」上的文件，不能直接浏览 NAS 目录，这是浏览器限制而非工具故障。可按下面任一方式把 NAS 文件交给本工具；文件仍在本机浏览器处理，不会上传。\n      '
+[PASS] Z-no-external-request ext=[]
+[PASS] C-summary-visible-on-failure visible=True
+[PASS] C-group-rendered groups=1
+[PASS] C-group-contains-source list='页面范围超出 PDF 总页数（共 1 页）×1sample1.pdf'
+[PASS] C-copy-all-diagnostics clip='PDF 水印工具 v1.25.0 批次失败诊断\n时间: 2026-12-09T15:29:01.452Z\n失败文件数: 1\n\n[1] sample1.pdf\n  输出文件: sample1.pdf\n  错误: 页面范围超出 PDF 总页数（共 1 页）'
+[PASS] C-summary-hidden-on-success hidden=True
+[PASS] S-desktop-camera-hidden display='none'
+[PASS] S-mobile-camera-visible display='flex'
+[PASS] S-camera-input-capture capture='environment'
+[PASS] S-mobile-filechooser-import before=0 after=1
+[PASS] Y-en-camera cam='Camera / Photos'
+[PASS] Y-en-failure fail='Batch failure summary'
+[PASS] Y-en-nas nas='Selecting files on a NAS / LAN server?'
+[PASS] Y-zh-camera cam='拍照 / 相册'
+[PASS] Y-zh-failure fail='批次失败汇总'
+
+==== SUMMARY ====
+[PASS] V-version-v125 version=v1.25.0
+[PASS] V-no-external-request ext=[]
+[PASS] V-no-pageerror errors=[]
+[PASS] A1-file-secure-context env={'secure': True, 'subtle': True, 'mode': 'random', 'randomDisabled': False, 'hintHidden': True}
+[PASS] A1-random-selectable-default mode=random
+[PASS] A1-hint-hidden hintHidden=True
+[PASS] A2-http-is-insecure env={'secure': False, 'subtle': False, 'mode': 'none', 'dis': [{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}], 'hintHidden': False, 'hintText': '当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已自动切换为「不加密」以保证 PDF 正常生成。如需 AES-'}
+[PASS] A2-secure-options-disabled dis=[{'v': 'open-password', 'd': True}, {'v': 'permissions', 'd': True}, {'v': 'random', 'd': True}]
+[PASS] A2-auto-none mode=none
+[PASS] A2-hint-visible hintHidden=False text='当前通过非加密 HTTP 访问（如 http://NAS-IP:端口），浏览器禁用了本地加密能力，已'
+[PASS] A2-http-generate-success ok=1 fail=0
+[PASS] A2-no-pageerror errors=[]
+[PASS] Z-details-present count=1
+[PASS] Z-summary-nas summary='在 NAS / 局域网服务器上选择文件？'
+[PASS] Z-expand-body open=True
+[PASS] Z-smb-guidance body='\n            浏览器安全沙箱只允许网页选择「当前运行浏览器的这台设备」上的文件，不能直接浏览 NAS 目录，这是浏览器限制而非工具故障。可按下面任一方式把 NAS 文件交给本工具；文件仍在本机浏览器处理，不会上传。\n      '
+[PASS] Z-no-external-request ext=[]
+[PASS] C-summary-visible-on-failure visible=True
+[PASS] C-group-rendered groups=1
+[PASS] C-group-contains-source list='页面范围超出 PDF 总页数（共 1 页）×1sample1.pdf'
+[PASS] C-copy-all-diagnostics clip='PDF 水印工具 v1.25.0 批次失败诊断\n时间: 2026-12-09T15:29:01.452Z\n失败文件数: 1\n\n[1] sample1.pdf\n  输出文件: sample1.pdf\n  错误: 页面范围超出 PDF 总页数（共 1 页）'
+[PASS] C-summary-hidden-on-success hidden=True
+[PASS] S-desktop-camera-hidden display='none'
+[PASS] S-mobile-camera-visible display='flex'
+[PASS] S-camera-input-capture capture='environment'
+[PASS] S-mobile-filechooser-import before=0 after=1
+[PASS] Y-en-camera cam='Camera / Photos'
+[PASS] Y-en-failure fail='Batch failure summary'
+[PASS] Y-en-nas nas='Selecting files on a NAS / LAN server?'
+[PASS] Y-zh-camera cam='拍照 / 相册'
+[PASS] Y-zh-failure fail='批次失败汇总'
+
+31/31 passed

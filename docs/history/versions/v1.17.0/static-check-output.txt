@@ -1,0 +1,18 @@
+PASS block 0 (463 chars)
+PASS block 1 (319991 chars)
+PASS block 2 (1087183 chars)
+PASS block 3 (639125 chars)
+PASS block 4 (197784 chars)
+PASS block 5 (525032 chars)
+PASS block 6 (59168 chars)
+PASS block 7 (533 chars)
+PASS block 8 (45221 chars)
+PASS block 9 (3798 chars)
+PASS block 10 (10254 chars)
+PASS block 11 (6871 chars)
+PASS block 12 (3540 chars)
+PASS block 13 (167717 chars)
+TOTAL inline_script_blocks=14 node_check_fail=0
+script_src_matches(含注释示例)=[]
+external_http_link_tags=0 []
+count_v1.17.0=6  count_v1.16.0=2

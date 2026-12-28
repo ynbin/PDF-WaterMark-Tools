@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": "v1.12.0",
+  "title": "队列控制、预检透明与结果回看增强包",
+  "summary": "新增文件手动排序、文件边界暂停继续、队列体检、结果详情和应用内PDF预览；专项与回归冒烟通过。",
+  "created_at": "2026-12-02T23:22:07+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "pdf-watermark-tool.html",
+    "upgrade-versions/versions/v1.12.0/upgrade-plan.md",
+    "upgrade-versions/versions/v1.12.0/implementation-notes.md",
+    "upgrade-versions/versions/v1.12.0/verification-report.md",
+    "upgrade-versions/versions/v1.12.0/smoke_test.py",
+    "upgrade-versions/versions/v1.12.0/regression-smoke_test.py"
+  ],
+  "tests": {
+    "command": "node --check all inline scripts; python3 upgrade-versions/versions/v1.12.0/smoke_test.py; python3 upgrade-versions/versions/v1.12.0/regression-smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": "v1.6.0",
+  "title": "水印预设模板与参数记忆",
+  "summary": "新增内部使用、机密、草稿、归档四类水印模板，支持参数本地记忆、手动修改转自定义和一键恢复默认；Playwright 冒烟通过。",
+  "created_at": "2026-11-29T21:40:15+08:00",
+  "status": "completed",
+  "project": "/home/user/Doubao/chats/38457240721665538/图片型PDF水印工具_离线版",
+  "changed_files": [
+    "图片型PDF水印工具_离线版.html",
+    "图片型PDF水印工具_离线版_v1.6.0.html",
+    "README.md",
+    "upgrade-versions/versions/v1.6.0/smoke_test.py"
+  ],
+  "tests": {
+    "command": "node --check 13 extracted inline scripts; python3 upgrade-versions/versions/v1.6.0/smoke_test.py",
+    "result": "pass"
+  },
+  "git": {
+    "commit": "",
+    "tag": ""
+  },
+  "files": {
+    "plan": "upgrade-plan.md",
+    "notes": "implementation-notes.md",
+    "report": "verification-report.md",
+    "snapshot": "code-snapshot.tar.gz"
+  }
+}
