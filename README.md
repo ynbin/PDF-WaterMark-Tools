@@ -150,7 +150,7 @@ pdf-watermark-tool/
 ├─ CHANGELOG.md                     规范化变更日志（本仓库维护）
 ├─ SECURITY.md                      安全模型与报告渠道
 ├─ CONTRIBUTING.md                  贡献与发布约定
-└─ LICENSE                          MIT
+└─ LICENSE                          内部专有（保留所有权利）
 ```
 
 说明：`docs/history/versions/` 保留了每版的原始测试脚本与补丁脚本，路径常量按当时运行环境写死；`tests/` 下是本仓库整理后的可直接运行副本。
@@ -192,4 +192,4 @@ python3 tests/static-check.py path/to.html  # 也可指定文件
 
 ## 许可
 
-[MIT](LICENSE)。
+内部专有许可，版权人保留所有权利。本软件仅限授权组织内部办公使用，未经书面许可不得对外分发、公开发布或用于商业服务。全文见 [LICENSE](LICENSE)。

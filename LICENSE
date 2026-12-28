@@ -1,21 +1,35 @@
-MIT License
+内部使用许可 / Proprietary Internal License
+版权所有 (c) 2026 ynrencn。保留所有权利。 / Copyright (c) 2026 ynrencn. All rights reserved.
 
-Copyright (c) 2026 ynrencn
+一、适用范围
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本许可适用于本仓库中的全部内容，包括源代码、文档、构建产物与随附的版本文件（以下统称"本软件"）。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、授权范围
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+在版权人所属组织内部，为办公用途安装、运行、复制备份本软件，无需另行取得书面授权。
+
+三、禁止事项
+
+未经版权人事先书面许可，任何个人或组织不得实施下列行为：
+
+1. 将本软件的全部或部分对外分发、公开发布，或上传至公开代码托管平台、应用商店；
+2. 将本软件用于商业销售、有偿服务，或对外提供托管、代处理服务；
+3. 修改本软件后以任何形式对外传播，或去除、隐匿本许可与版权声明；
+4. 以本软件名义对外作出承诺、授权或背书。
+
+四、无担保
+
+本软件按"现状"提供，不附带任何明示或默示担保，包括但不限于适销性、特定用途适用性与不侵权担保。因使用或无法使用本软件产生的任何直接、间接、附带或后果性损失，版权人均不承担责任。
+
+五、第三方组件
+
+本软件内联的 pdf.js、pdf-lib、@pdfsmaller/pdf-encrypt 等第三方组件，依其原有许可（如 Apache-2.0、MIT）使用，其许可条款不受本声明影响；相关声明见各版本实施记录与 `docs/history/`。
+
+六、许可变更
+
+版权人保留随时修订本许可的权利。修订后的许可自仓库更新之日起适用于后续版本。
+
+---
+
+Redistribution, publication, sublicensing, or commercial use of this software, in whole or in part, without prior written permission from the copyright holder is prohibited. The software is provided "as is", without warranty of any kind.
